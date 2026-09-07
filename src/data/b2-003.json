@@ -8,7 +8,10 @@
     "tr": "inşa etmek, döşemek (yol, park)",
     "en": "to construct, to lay out",
     "ar": "يُنشئ، يمدّ (طريقاً)",
-    "fr": "aménager, construire"
+    "fr": "aménager, construire",
+    "zinnen": [
+      "vrb9erg3"
+    ]
   },
   {
     "nl": "aanschaffen",
@@ -19,7 +22,10 @@
     "tr": "satın almak, edinmek",
     "en": "to purchase, to acquire",
     "ar": "يقتني، يشتري",
-    "fr": "acquérir, acheter"
+    "fr": "acquérir, acheter",
+    "zinnen": [
+      "y66aqhlj"
+    ]
   },
   {
     "nl": "behouden",
@@ -27,11 +33,16 @@
     "perfectum": "behouden",
     "imperfectum": "behield",
     "def": "bewaren; niet laten verdwijnen",
-    "syn": ["houden"],
+    "syn": [
+      "houden"
+    ],
     "tr": "korumak, elde tutmak",
     "en": "to retain, to preserve",
     "ar": "يحتفظ بـ، يحافظ على",
-    "fr": "conserver, garder"
+    "fr": "conserver, garder",
+    "zinnen": [
+      "rsg9i36e"
+    ]
   },
   {
     "nl": "bestuderen",
@@ -42,29 +53,42 @@
     "tr": "incelemek, üzerine çalışmak",
     "en": "to study, to examine",
     "ar": "يدرس، يبحث في",
-    "fr": "étudier, examiner"
+    "fr": "étudier, examiner",
+    "zinnen": [
+      "ss6i7fqw"
+    ]
   },
   {
     "nl": "autonomie",
     "article": "de",
     "type": "noun",
     "def": "het recht van een land om zelf de regels en de wetten te bepalen",
-    "syn": ["het zelfbestuur"],
+    "syn": [
+      "het zelfbestuur"
+    ],
     "tr": "özerklik",
     "en": "autonomy",
     "ar": "الحكم الذاتي، الاستقلالية",
-    "fr": "autonomie"
+    "fr": "autonomie",
+    "zinnen": [
+      "jaofz6kf"
+    ]
   },
   {
     "nl": "beweging",
     "article": "de",
     "type": "noun",
     "def": "een groep mensen die hetzelfde willen bereiken",
-    "syn": ["de groepering"],
+    "syn": [
+      "de groepering"
+    ],
     "tr": "hareket (toplumsal)",
     "en": "movement (social)",
     "ar": "حركة (اجتماعية)",
-    "fr": "mouvement (social)"
+    "fr": "mouvement (social)",
+    "zinnen": [
+      "du87qkpe"
+    ]
   },
   {
     "nl": "bij",
@@ -74,7 +98,10 @@
     "tr": "arı",
     "en": "bee",
     "ar": "نحلة",
-    "fr": "abeille"
+    "fr": "abeille",
+    "zinnen": [
+      "cligpaf4"
+    ]
   },
   {
     "nl": "golf",
@@ -84,7 +111,10 @@
     "tr": "dalga (artış)",
     "en": "wave, surge",
     "ar": "موجة، تصاعد مفاجئ",
-    "fr": "vague (afflux)"
+    "fr": "vague (afflux)",
+    "zinnen": [
+      "iq8v4i6u"
+    ]
   },
   {
     "nl": "huisvesting",
@@ -94,7 +124,10 @@
     "tr": "barınma, konut",
     "en": "housing, accommodation",
     "ar": "الإسكان، السكن",
-    "fr": "logement"
+    "fr": "logement",
+    "zinnen": [
+      "hpfhil3v"
+    ]
   },
   {
     "nl": "initiatiefnemer",
@@ -104,7 +137,10 @@
     "tr": "girişimi başlatan kişi",
     "en": "initiator",
     "ar": "صاحب المبادرة",
-    "fr": "initiateur"
+    "fr": "initiateur",
+    "zinnen": [
+      "kyejy66m"
+    ]
   },
   {
     "nl": "klasse",
@@ -114,7 +150,10 @@
     "tr": "sınıf, kategori",
     "en": "class, category",
     "ar": "فئة، صنف",
-    "fr": "classe, catégorie"
+    "fr": "classe, catégorie",
+    "zinnen": [
+      "4k2etvfp"
+    ]
   },
   {
     "nl": "moestuin",
@@ -124,7 +163,10 @@
     "tr": "sebze bahçesi",
     "en": "vegetable garden",
     "ar": "حديقة خضروات",
-    "fr": "potager"
+    "fr": "potager",
+    "zinnen": [
+      "4jpujrig"
+    ]
   },
   {
     "nl": "problematiek",
@@ -134,7 +176,10 @@
     "tr": "sorunlar bütünü, problematik",
     "en": "problems, issues (as a whole)",
     "ar": "الإشكالية، مجمل المشكلات",
-    "fr": "problématique"
+    "fr": "problématique",
+    "zinnen": [
+      "ss6i7fqw"
+    ]
   },
   {
     "nl": "verduurzaming",
@@ -144,7 +189,10 @@
     "tr": "sürdürülebilir hâle getirme",
     "en": "making sustainable, sustainability transition",
     "ar": "التحول نحو الاستدامة",
-    "fr": "transition vers la durabilité"
+    "fr": "transition vers la durabilité",
+    "zinnen": [
+      "ojxheebx"
+    ]
   },
   {
     "nl": "vertegenwoordiger",
@@ -154,18 +202,26 @@
     "tr": "temsilci",
     "en": "representative",
     "ar": "ممثل، مندوب",
-    "fr": "représentant"
+    "fr": "représentant",
+    "zinnen": [
+      "pa8b0x5r"
+    ]
   },
   {
     "nl": "vervuiling",
     "article": "de",
     "type": "noun",
     "def": "de toestand dat iets, vooral het milieu, erg vuil gemaakt is",
-    "syn": ["de verontreiniging"],
+    "syn": [
+      "de verontreiniging"
+    ],
     "tr": "kirlilik",
     "en": "pollution",
     "ar": "تلوّث",
-    "fr": "pollution"
+    "fr": "pollution",
+    "zinnen": [
+      "e58ad1h1"
+    ]
   },
   {
     "nl": "vorst",
@@ -175,18 +231,26 @@
     "tr": "don, ayaz",
     "en": "frost, freezing weather",
     "ar": "صقيع",
-    "fr": "gel, gelée"
+    "fr": "gel, gelée",
+    "zinnen": [
+      "3qfcvte6"
+    ]
   },
   {
     "nl": "gif",
     "article": "het",
     "type": "noun",
     "def": "een stof waarvan je ernstig ziek wordt en soms doodgaat",
-    "syn": ["het vergif"],
+    "syn": [
+      "het vergif"
+    ],
     "tr": "zehir",
     "en": "poison, toxin",
     "ar": "سمّ",
-    "fr": "poison"
+    "fr": "poison",
+    "zinnen": [
+      "4g4vqo29"
+    ]
   },
   {
     "nl": "ideaal",
@@ -196,7 +260,10 @@
     "tr": "ideal, ülkü",
     "en": "ideal",
     "ar": "مثل أعلى، غاية منشودة",
-    "fr": "idéal"
+    "fr": "idéal",
+    "zinnen": [
+      "iav0ga8u"
+    ]
   },
   {
     "nl": "plantsoen",
@@ -206,18 +273,26 @@
     "tr": "küçük park, yeşil alan",
     "en": "small public park, green",
     "ar": "حديقة صغيرة عامة",
-    "fr": "square, petit jardin public"
+    "fr": "square, petit jardin public",
+    "zinnen": [
+      "d6wx6k70"
+    ]
   },
   {
     "nl": "protest",
     "article": "het",
     "type": "noun",
     "def": "de keer dat mensen laten merken dat ze iets niet aanvaarden",
-    "syn": ["het verzet"],
+    "syn": [
+      "het verzet"
+    ],
     "tr": "protesto",
     "en": "protest",
     "ar": "احتجاج",
-    "fr": "protestation"
+    "fr": "protestation",
+    "zinnen": [
+      "1g1b0g7v"
+    ]
   },
   {
     "nl": "huidig",
@@ -226,7 +301,10 @@
     "tr": "şimdiki, mevcut",
     "en": "current, present",
     "ar": "الحالي، الراهن",
-    "fr": "actuel"
+    "fr": "actuel",
+    "zinnen": [
+      "fihhoqa0"
+    ]
   },
   {
     "nl": "invloedrijk",
@@ -235,7 +313,10 @@
     "tr": "etkili, nüfuzlu",
     "en": "influential",
     "ar": "ذو نفوذ، مؤثر",
-    "fr": "influent"
+    "fr": "influent",
+    "zinnen": [
+      "54yw883c"
+    ]
   },
   {
     "nl": "ironisch",
@@ -244,7 +325,10 @@
     "tr": "ironik, alaycı",
     "en": "ironic",
     "ar": "ساخر، تهكمي",
-    "fr": "ironique"
+    "fr": "ironique",
+    "zinnen": [
+      "gsomni7s"
+    ]
   },
   {
     "nl": "isoleren",
@@ -255,7 +339,10 @@
     "tr": "yalıtmak, izole etmek",
     "en": "to insulate",
     "ar": "يعزل (حرارياً أو صوتياً)",
-    "fr": "isoler"
+    "fr": "isoler",
+    "zinnen": [
+      "cc0orhe9"
+    ]
   },
   {
     "nl": "kapitalistisch",
@@ -264,7 +351,10 @@
     "tr": "kapitalist",
     "en": "capitalist",
     "ar": "رأسمالي",
-    "fr": "capitaliste"
+    "fr": "capitaliste",
+    "zinnen": [
+      "92j241j7"
+    ]
   },
   {
     "nl": "kleinschalig",
@@ -273,7 +363,10 @@
     "tr": "küçük ölçekli",
     "en": "small-scale",
     "ar": "صغير النطاق",
-    "fr": "à petite échelle"
+    "fr": "à petite échelle",
+    "zinnen": [
+      "r4413r4s"
+    ]
   },
   {
     "nl": "lokaal",
@@ -282,7 +375,10 @@
     "tr": "yerel",
     "en": "local",
     "ar": "محلي",
-    "fr": "local"
+    "fr": "local",
+    "zinnen": [
+      "18jaf9lq"
+    ]
   },
   {
     "nl": "uitwerken",
@@ -293,7 +389,10 @@
     "tr": "ayrıntılandırmak, geliştirmek (plan)",
     "en": "to work out, to elaborate",
     "ar": "يفصّل، يبلور (خطة)",
-    "fr": "élaborer, détailler"
+    "fr": "élaborer, détailler",
+    "zinnen": [
+      "2vovbc2n"
+    ]
   },
   {
     "nl": "vegen",
@@ -304,7 +403,10 @@
     "tr": "süpürmek",
     "en": "to sweep",
     "ar": "يكنس",
-    "fr": "balayer"
+    "fr": "balayer",
+    "zinnen": [
+      "13w5yng8"
+    ]
   },
   {
     "nl": "winstgevend",
@@ -313,7 +415,10 @@
     "tr": "kârlı",
     "en": "profitable",
     "ar": "مربح",
-    "fr": "rentable"
+    "fr": "rentable",
+    "zinnen": [
+      "ss6atlld"
+    ]
   },
   {
     "nl": "zaaien",
@@ -324,7 +429,10 @@
     "tr": "ekmek (tohum)",
     "en": "to sow",
     "ar": "يبذر، يزرع البذور",
-    "fr": "semer"
+    "fr": "semer",
+    "zinnen": [
+      "8yoob5nc"
+    ]
   },
   {
     "nl": "zwerf-",
@@ -333,7 +441,10 @@
     "tr": "sokağa atılmış, başıboş (çöp vb.)",
     "en": "stray-, litter- (as in litter waste)",
     "ar": "متناثر، مُلقى في غير مكانه",
-    "fr": "sauvage, abandonné (déchets)"
+    "fr": "sauvage, abandonné (déchets)",
+    "zinnen": [
+      "d6wx6k70"
+    ]
   },
   {
     "nl": "beweren",
@@ -341,11 +452,16 @@
     "perfectum": "beweerd",
     "imperfectum": "beweerde",
     "def": "iets zeggen zonder dat het bewezen is",
-    "syn": ["stellen"],
+    "syn": [
+      "stellen"
+    ],
     "tr": "iddia etmek",
     "en": "to claim, to assert",
     "ar": "يزعم، يدّعي",
-    "fr": "affirmer, prétendre"
+    "fr": "affirmer, prétendre",
+    "zinnen": [
+      "wc6ujmzt"
+    ]
   },
   {
     "nl": "bijeenbrengen",
@@ -356,7 +472,10 @@
     "tr": "bir araya getirmek",
     "en": "to bring together, to assemble",
     "ar": "يجمع، يضم معاً",
-    "fr": "rassembler, réunir"
+    "fr": "rassembler, réunir",
+    "zinnen": [
+      "0tu5lyk5"
+    ]
   },
   {
     "nl": "activist",
@@ -366,7 +485,10 @@
     "tr": "aktivist, eylemci",
     "en": "activist",
     "ar": "ناشط",
-    "fr": "militant, activiste"
+    "fr": "militant, activiste",
+    "zinnen": [
+      "55kx26uf"
+    ]
   },
   {
     "nl": "bioloog",
@@ -376,18 +498,26 @@
     "tr": "biyolog",
     "en": "biologist",
     "ar": "عالم أحياء",
-    "fr": "biologiste"
+    "fr": "biologiste",
+    "zinnen": [
+      "ls4hj9at"
+    ]
   },
   {
     "nl": "bron",
     "article": "de",
     "type": "noun",
     "def": "iets waaruit iets komt of ontstaat",
-    "syn": ["de oorsprong"],
+    "syn": [
+      "de oorsprong"
+    ],
     "tr": "kaynak",
     "en": "source",
     "ar": "مصدر",
-    "fr": "source"
+    "fr": "source",
+    "zinnen": [
+      "275i5byq"
+    ]
   },
   {
     "nl": "buis",
@@ -397,7 +527,10 @@
     "tr": "boru",
     "en": "tube, pipe",
     "ar": "أنبوب",
-    "fr": "tube, tuyau"
+    "fr": "tube, tuyau",
+    "zinnen": [
+      "arxwtj8z"
+    ]
   },
   {
     "nl": "criticus",
@@ -407,7 +540,10 @@
     "tr": "eleştirmen",
     "en": "critic",
     "ar": "ناقد",
-    "fr": "critique (personne)"
+    "fr": "critique (personne)",
+    "zinnen": [
+      "u9kb8mfz"
+    ]
   },
   {
     "nl": "donatie",
@@ -417,7 +553,10 @@
     "tr": "bağış",
     "en": "donation",
     "ar": "تبرّع",
-    "fr": "don, donation"
+    "fr": "don, donation",
+    "zinnen": [
+      "j19rt33l"
+    ]
   },
   {
     "nl": "fabrikant",
@@ -427,7 +566,10 @@
     "tr": "imalatçı, üretici firma",
     "en": "manufacturer",
     "ar": "مُصنِّع، شركة تصنيع",
-    "fr": "fabricant"
+    "fr": "fabricant",
+    "zinnen": [
+      "8zo4o7eu"
+    ]
   },
   {
     "nl": "haven",
@@ -437,18 +579,26 @@
     "tr": "liman",
     "en": "harbour, port",
     "ar": "ميناء",
-    "fr": "port"
+    "fr": "port",
+    "zinnen": [
+      "6v20pu8o"
+    ]
   },
   {
     "nl": "hoeveelheid",
     "article": "de",
     "type": "noun",
     "def": "een deel met betrekking tot het aantal of de grootte (een grote hoeveelheid plastic)",
-    "syn": ["de kwantiteit"],
+    "syn": [
+      "de kwantiteit"
+    ],
     "tr": "miktar",
     "en": "amount, quantity",
     "ar": "كمية",
-    "fr": "quantité"
+    "fr": "quantité",
+    "zinnen": [
+      "3xqf1dlf"
+    ]
   },
   {
     "nl": "installatie",
@@ -458,7 +608,10 @@
     "tr": "tesisat, sistem",
     "en": "installation, system (of devices)",
     "ar": "منظومة أجهزة، تركيبات",
-    "fr": "installation, dispositif"
+    "fr": "installation, dispositif",
+    "zinnen": [
+      "lnlk00b6"
+    ]
   },
   {
     "nl": "massa",
@@ -468,7 +621,10 @@
     "tr": "yığın, büyük miktar",
     "en": "mass, large amount",
     "ar": "كتلة، كمية ضخمة",
-    "fr": "masse, grande quantité"
+    "fr": "masse, grande quantité",
+    "zinnen": [
+      "gw5xfjrh"
+    ]
   },
   {
     "nl": "oprichter",
@@ -478,18 +634,26 @@
     "tr": "kurucu",
     "en": "founder",
     "ar": "مؤسّس",
-    "fr": "fondateur"
+    "fr": "fondateur",
+    "zinnen": [
+      "nq0viaen"
+    ]
   },
   {
     "nl": "redenering",
     "article": "de",
     "type": "noun",
     "def": "de redenen die je bedenkt om tot een mening te komen",
-    "syn": ["de argumentatie"],
+    "syn": [
+      "de argumentatie"
+    ],
     "tr": "akıl yürütme, gerekçelendirme",
     "en": "reasoning, line of argument",
     "ar": "استدلال، حجاج",
-    "fr": "raisonnement"
+    "fr": "raisonnement",
+    "zinnen": [
+      "fsbe4vwy"
+    ]
   },
   {
     "nl": "dineren",
@@ -500,7 +664,10 @@
     "tr": "akşam yemeği yemek",
     "en": "to dine",
     "ar": "يتعشّى",
-    "fr": "dîner"
+    "fr": "dîner",
+    "zinnen": [
+      "u7ostujp"
+    ]
   },
   {
     "nl": "drijven",
@@ -511,7 +678,10 @@
     "tr": "yüzmek (batmamak)",
     "en": "to float",
     "ar": "يطفو",
-    "fr": "flotter"
+    "fr": "flotter",
+    "zinnen": [
+      "u88ryzhc"
+    ]
   },
   {
     "nl": "duiken",
@@ -522,7 +692,10 @@
     "tr": "dalmak (suya)",
     "en": "to dive",
     "ar": "يغطس، يغوص",
-    "fr": "plonger"
+    "fr": "plonger",
+    "zinnen": [
+      "dj8naxvn"
+    ]
   },
   {
     "nl": "erkennen",
@@ -533,7 +706,10 @@
     "tr": "kabul etmek, itiraf etmek",
     "en": "to acknowledge, to admit",
     "ar": "يعترف، يقرّ بـ",
-    "fr": "reconnaître, admettre"
+    "fr": "reconnaître, admettre",
+    "zinnen": [
+      "xvrzn6me"
+    ]
   },
   {
     "nl": "genaamd",
@@ -542,7 +718,10 @@
     "tr": "adında, isimli",
     "en": "named, called",
     "ar": "المسمّى، يُدعى",
-    "fr": "nommé, dénommé"
+    "fr": "nommé, dénommé",
+    "zinnen": [
+      "up840gw1"
+    ]
   },
   {
     "nl": "grootschalig",
@@ -551,7 +730,10 @@
     "tr": "büyük ölçekli",
     "en": "large-scale",
     "ar": "واسع النطاق",
-    "fr": "à grande échelle"
+    "fr": "à grande échelle",
+    "zinnen": [
+      "rpxnahoq"
+    ]
   },
   {
     "nl": "hergebruiken",
@@ -559,11 +741,16 @@
     "perfectum": "hergebruikt",
     "imperfectum": "hergebruikte",
     "def": "het opnieuw gebruiken van stoffen en voorwerpen die mensen niet meer nodig hebben, vooral omdat dat beter is voor het milieu",
-    "syn": ["de recycling"],
+    "syn": [
+      "de recycling"
+    ],
     "tr": "yeniden kullanmak, geri dönüştürmek",
     "en": "to reuse, to recycle",
     "ar": "يعيد الاستخدام، يعيد التدوير",
-    "fr": "réutiliser, recycler"
+    "fr": "réutiliser, recycler",
+    "zinnen": [
+      "1u9aawd7"
+    ]
   },
   {
     "nl": "materiaal",
@@ -573,7 +760,10 @@
     "tr": "malzeme",
     "en": "material",
     "ar": "مادة، خامة",
-    "fr": "matériau, matériel"
+    "fr": "matériau, matériel",
+    "zinnen": [
+      "3o85x6pv"
+    ]
   },
   {
     "nl": "net",
@@ -583,18 +773,26 @@
     "tr": "ağ (balık ağı)",
     "en": "net",
     "ar": "شبكة (صيد)",
-    "fr": "filet"
+    "fr": "filet",
+    "zinnen": [
+      "xsdrsk9z"
+    ]
   },
   {
     "nl": "ontwerp",
     "article": "het",
     "type": "noun",
     "def": "een tekening van hoe iets eruit moet gaan zien",
-    "syn": ["de schets"],
+    "syn": [
+      "de schets"
+    ],
     "tr": "tasarım",
     "en": "design, draft",
     "ar": "تصميم، مخطط",
-    "fr": "conception, projet"
+    "fr": "conception, projet",
+    "zinnen": [
+      "kas7x7f2"
+    ]
   },
   {
     "nl": "sprookje",
@@ -604,18 +802,26 @@
     "tr": "masal (masalsı durum)",
     "en": "fairy tale",
     "ar": "حكاية خرافية، وضع أشبه بالحلم",
-    "fr": "conte de fées"
+    "fr": "conte de fées",
+    "zinnen": [
+      "5vyqhvsi"
+    ]
   },
   {
     "nl": "voorwerp",
     "article": "het",
     "type": "noun",
     "def": "het ding",
-    "syn": ["het object"],
+    "syn": [
+      "het object"
+    ],
     "tr": "nesne, eşya",
     "en": "object, item",
     "ar": "شيء، غرض",
-    "fr": "objet"
+    "fr": "objet",
+    "zinnen": [
+      "v3de888n"
+    ]
   },
   {
     "nl": "omschrijven",
@@ -626,7 +832,10 @@
     "tr": "tarif etmek, tanımlamak",
     "en": "to describe, to define",
     "ar": "يصف بالكلمات، يُعرّف",
-    "fr": "décrire, définir"
+    "fr": "décrire, définir",
+    "zinnen": [
+      "7xg0v3pw"
+    ]
   },
   {
     "nl": "opvangen",
@@ -637,27 +846,40 @@
     "tr": "havada yakalamak, tutmak",
     "en": "to catch (before it falls)",
     "ar": "يلتقط قبل السقوط",
-    "fr": "attraper, recueillir"
+    "fr": "attraper, recueillir",
+    "zinnen": [
+      "aj1mschi"
+    ]
   },
   {
     "nl": "potentieel",
     "type": "adj",
     "def": "een potentiële klant is iemand die klant zou kunnen worden; een potentieel gevaar is een gevaar dat zou kunnen optreden",
-    "syn": ["mogelijk"],
+    "syn": [
+      "mogelijk"
+    ],
     "tr": "potansiyel, olası",
     "en": "potential",
     "ar": "محتمل، كامن",
-    "fr": "potentiel"
+    "fr": "potentiel",
+    "zinnen": [
+      "w14kscaq"
+    ]
   },
   {
     "nl": "teleurstellend",
     "type": "adj",
     "def": "minder goed, mooi enz. zijn dan je verwachtte",
-    "syn": ["tegenvallen"],
+    "syn": [
+      "tegenvallen"
+    ],
     "tr": "hayal kırıklığı yaratan",
     "en": "disappointing",
     "ar": "مخيّب للآمال",
-    "fr": "décevant"
+    "fr": "décevant",
+    "zinnen": [
+      "k1niw80p"
+    ]
   },
   {
     "nl": "toejuichen",
@@ -668,7 +890,10 @@
     "tr": "memnuniyetle karşılamak, desteklemek",
     "en": "to welcome, to applaud (a plan)",
     "ar": "يرحّب بـ، يشيد بـ",
-    "fr": "saluer, applaudir (une idée)"
+    "fr": "saluer, applaudir (une idée)",
+    "zinnen": [
+      "0buylf5d"
+    ]
   },
   {
     "nl": "wegwerp-",
@@ -677,7 +902,10 @@
     "tr": "tek kullanımlık",
     "en": "disposable, single-use",
     "ar": "للاستعمال مرة واحدة",
-    "fr": "jetable, à usage unique"
+    "fr": "jetable, à usage unique",
+    "zinnen": [
+      "y76zz0j8"
+    ]
   },
   {
     "nl": "aantasten",
@@ -688,7 +916,10 @@
     "tr": "zarar vermek, aşındırmak",
     "en": "to affect adversely, to damage",
     "ar": "يضرّ بـ، ينال من",
-    "fr": "porter atteinte à, altérer"
+    "fr": "porter atteinte à, altérer",
+    "zinnen": [
+      "gfdpp48x"
+    ]
   },
   {
     "nl": "aanvallen",
@@ -696,11 +927,16 @@
     "perfectum": "aangevallen",
     "imperfectum": "viel aan",
     "def": "een actie uitvoeren om voordeel te krijgen, waar iemand anders nadeel van heeft",
-    "syn": ["attaqueren"],
+    "syn": [
+      "attaqueren"
+    ],
     "tr": "saldırmak",
     "en": "to attack",
     "ar": "يهاجم",
-    "fr": "attaquer"
+    "fr": "attaquer",
+    "zinnen": [
+      "48g884n4"
+    ]
   },
   {
     "nl": "beheren",
@@ -711,7 +947,10 @@
     "tr": "yönetmek, idare etmek (emanet)",
     "en": "to manage, to administer",
     "ar": "يدير، يتولى إدارة",
-    "fr": "gérer, administrer"
+    "fr": "gérer, administrer",
+    "zinnen": [
+      "0e7mfom5"
+    ]
   },
   {
     "nl": "beschadigen",
@@ -722,7 +961,10 @@
     "tr": "hasar vermek, bozmak",
     "en": "to damage",
     "ar": "يُتلف، يُلحق ضرراً",
-    "fr": "endommager, abîmer"
+    "fr": "endommager, abîmer",
+    "zinnen": [
+      "lia16zbt"
+    ]
   },
   {
     "nl": "bezitten",
@@ -733,7 +975,10 @@
     "tr": "sahip olmak",
     "en": "to own, to possess",
     "ar": "يمتلك",
-    "fr": "posséder"
+    "fr": "posséder",
+    "zinnen": [
+      "33a9o3wl"
+    ]
   },
   {
     "nl": "hectare",
@@ -743,7 +988,10 @@
     "tr": "hektar",
     "en": "hectare",
     "ar": "هكتار",
-    "fr": "hectare"
+    "fr": "hectare",
+    "zinnen": [
+      "o19aptrm"
+    ]
   },
   {
     "nl": "heide",
@@ -753,7 +1001,10 @@
     "tr": "fundalık, çalılık arazi",
     "en": "heath, moor",
     "ar": "أرض الخلنج، سهل عشبي رملي",
-    "fr": "lande, bruyère"
+    "fr": "lande, bruyère",
+    "zinnen": [
+      "yo438zhp"
+    ]
   },
   {
     "nl": "infrastructuur",
@@ -763,7 +1014,10 @@
     "tr": "altyapı",
     "en": "infrastructure",
     "ar": "البنية التحتية",
-    "fr": "infrastructure"
+    "fr": "infrastructure",
+    "zinnen": [
+      "0qlebkqp"
+    ]
   },
   {
     "nl": "jager",
@@ -773,7 +1027,10 @@
     "tr": "avcı",
     "en": "hunter",
     "ar": "صيّاد",
-    "fr": "chasseur"
+    "fr": "chasseur",
+    "zinnen": [
+      "v6kinsbi"
+    ]
   },
   {
     "nl": "muis",
@@ -783,7 +1040,10 @@
     "tr": "fare",
     "en": "mouse",
     "ar": "فأر",
-    "fr": "souris"
+    "fr": "souris",
+    "zinnen": [
+      "wvjevb9o"
+    ]
   },
   {
     "nl": "populatie",
@@ -793,7 +1053,10 @@
     "tr": "popülasyon, nüfus",
     "en": "population",
     "ar": "التعداد السكاني، الجماعة الحيوانية",
-    "fr": "population"
+    "fr": "population",
+    "zinnen": [
+      "ls4hj9at"
+    ]
   },
   {
     "nl": "stikstof",
@@ -803,7 +1066,10 @@
     "tr": "azot",
     "en": "nitrogen",
     "ar": "نيتروجين",
-    "fr": "azote"
+    "fr": "azote",
+    "zinnen": [
+      "z32v2m1h"
+    ]
   },
   {
     "nl": "vlakte",
@@ -813,7 +1079,10 @@
     "tr": "ova, düzlük",
     "en": "plain, flat area",
     "ar": "سهل، منطقة مستوية",
-    "fr": "plaine"
+    "fr": "plaine",
+    "zinnen": [
+      "6wvw4ife"
+    ]
   },
   {
     "nl": "vos",
@@ -823,7 +1092,10 @@
     "tr": "tilki",
     "en": "fox",
     "ar": "ثعلب",
-    "fr": "renard"
+    "fr": "renard",
+    "zinnen": [
+      "id6enepu"
+    ]
   },
   {
     "nl": "wolf",
@@ -833,7 +1105,10 @@
     "tr": "kurt",
     "en": "wolf",
     "ar": "ذئب",
-    "fr": "loup"
+    "fr": "loup",
+    "zinnen": [
+      "9tzoj5ca"
+    ]
   },
   {
     "nl": "doormidden",
@@ -842,7 +1117,10 @@
     "tr": "ikiye, ortadan",
     "en": "in two, in half",
     "ar": "إلى نصفين",
-    "fr": "en deux"
+    "fr": "en deux",
+    "zinnen": [
+      "78s8bla4"
+    ]
   },
   {
     "nl": "handhaven",
@@ -853,18 +1131,26 @@
     "tr": "sürdürmek, muhafaza etmek",
     "en": "to maintain, to uphold",
     "ar": "يحافظ على، يُبقي قائماً",
-    "fr": "maintenir"
+    "fr": "maintenir",
+    "zinnen": [
+      "9j0kot8g"
+    ]
   },
   {
     "nl": "evenwicht",
     "article": "het",
     "type": "noun",
     "def": "een situatie van rust omdat verschillende krachten of invloeden even sterk zijn",
-    "syn": ["de balans"],
+    "syn": [
+      "de balans"
+    ],
     "tr": "denge",
     "en": "balance, equilibrium",
     "ar": "توازن",
-    "fr": "équilibre"
+    "fr": "équilibre",
+    "zinnen": [
+      "bwyl54rm"
+    ]
   },
   {
     "nl": "gewas",
@@ -874,7 +1160,10 @@
     "tr": "ekin, tarım bitkisi",
     "en": "crop",
     "ar": "محصول زراعي",
-    "fr": "culture, plante cultivée"
+    "fr": "culture, plante cultivée",
+    "zinnen": [
+      "knjfgfs5"
+    ]
   },
   {
     "nl": "nest",
@@ -884,7 +1173,10 @@
     "tr": "yuva (kuş)",
     "en": "nest",
     "ar": "عشّ",
-    "fr": "nid"
+    "fr": "nid",
+    "zinnen": [
+      "ylrhlksf"
+    ]
   },
   {
     "nl": "rund",
@@ -894,7 +1186,10 @@
     "tr": "sığır",
     "en": "cattle animal, bovine",
     "ar": "بقري، من فصيلة الأبقار",
-    "fr": "bovin"
+    "fr": "bovin",
+    "zinnen": [
+      "6se85jz7"
+    ]
   },
   {
     "nl": "varken",
@@ -904,7 +1199,10 @@
     "tr": "domuz",
     "en": "pig",
     "ar": "خنزير",
-    "fr": "cochon, porc"
+    "fr": "cochon, porc",
+    "zinnen": [
+      "ptsgzqjf"
+    ]
   },
   {
     "nl": "zoogdier",
@@ -914,28 +1212,41 @@
     "tr": "memeli hayvan",
     "en": "mammal",
     "ar": "ثديي",
-    "fr": "mammifère"
+    "fr": "mammifère",
+    "zinnen": [
+      "l7hsn9pv"
+    ]
   },
   {
     "nl": "zwijn",
     "article": "het",
     "type": "noun",
     "def": "een soort varken",
-    "syn": ["het varken"],
+    "syn": [
+      "het varken"
+    ],
     "tr": "yaban domuzu",
     "en": "swine, boar",
     "ar": "خنزير بري",
-    "fr": "sanglier, porc"
+    "fr": "sanglier, porc",
+    "zinnen": [
+      "jxhnd65x"
+    ]
   },
   {
     "nl": "immers",
     "type": "adv",
     "def": "dit woord gebruik je als je een reden geeft",
-    "syn": ["toch"],
+    "syn": [
+      "toch"
+    ],
     "tr": "nitekim, zira",
     "en": "after all, indeed",
     "ar": "فـ، إذ إن، على أي حال",
-    "fr": "en effet, après tout"
+    "fr": "en effet, après tout",
+    "zinnen": [
+      "bbamlpos"
+    ]
   },
   {
     "nl": "ingrijpen",
@@ -946,7 +1257,10 @@
     "tr": "müdahale etmek",
     "en": "to intervene",
     "ar": "يتدخّل",
-    "fr": "intervenir"
+    "fr": "intervenir",
+    "zinnen": [
+      "blke2ldv"
+    ]
   },
   {
     "nl": "jagen",
@@ -957,7 +1271,10 @@
     "tr": "avlamak",
     "en": "to hunt",
     "ar": "يصطاد",
-    "fr": "chasser"
+    "fr": "chasser",
+    "zinnen": [
+      "vdua8dp3"
+    ]
   },
   {
     "nl": "nadelig",
@@ -966,7 +1283,10 @@
     "tr": "olumsuz, dezavantajlı",
     "en": "disadvantageous, adverse",
     "ar": "ضارّ، غير مؤاتٍ",
-    "fr": "désavantageux, néfaste"
+    "fr": "désavantageux, néfaste",
+    "zinnen": [
+      "5964jvrt"
+    ]
   },
   {
     "nl": "overleven",
@@ -977,17 +1297,25 @@
     "tr": "hayatta kalmak",
     "en": "to survive",
     "ar": "ينجو، يبقى على قيد الحياة",
-    "fr": "survivre"
+    "fr": "survivre",
+    "zinnen": [
+      "dcdluoaw"
+    ]
   },
   {
     "nl": "particulier",
     "type": "adj",
     "def": "iets wat particulier is, is niet georganiseerd vanuit de overheid maar vanuit een persoon",
-    "syn": ["privé"],
+    "syn": [
+      "privé"
+    ],
     "tr": "özel (devlete ait olmayan)",
     "en": "private (non-governmental)",
     "ar": "خاص، غير حكومي",
-    "fr": "privé, particulier"
+    "fr": "privé, particulier",
+    "zinnen": [
+      "3w7501xd"
+    ]
   },
   {
     "nl": "schieten",
@@ -998,7 +1326,10 @@
     "tr": "ateş etmek",
     "en": "to shoot",
     "ar": "يطلق النار",
-    "fr": "tirer"
+    "fr": "tirer",
+    "zinnen": [
+      "o4oe8q6m"
+    ]
   },
   {
     "nl": "uitstoten",
@@ -1009,7 +1340,10 @@
     "tr": "salmak (emisyon)",
     "en": "to emit (emissions)",
     "ar": "يطلق انبعاثات",
-    "fr": "émettre, rejeter"
+    "fr": "émettre, rejeter",
+    "zinnen": [
+      "i9x5gj6h"
+    ]
   },
   {
     "nl": "verstoren",
@@ -1020,7 +1354,10 @@
     "tr": "bozmak, rahatsız etmek",
     "en": "to disturb, to disrupt",
     "ar": "يخلّ بـ، يزعج",
-    "fr": "perturber, troubler"
+    "fr": "perturber, troubler",
+    "zinnen": [
+      "7x4bnz64"
+    ]
   },
   {
     "nl": "zich voortplanten",
@@ -1031,6 +1368,9 @@
     "tr": "üremek, çoğalmak",
     "en": "to reproduce, to propagate",
     "ar": "يتكاثر، يتناسل",
-    "fr": "se reproduire"
+    "fr": "se reproduire",
+    "zinnen": [
+      "kdpxxdzq"
+    ]
   }
 ]

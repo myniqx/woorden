@@ -8,7 +8,10 @@
     "tr": "dava açmak, şikayet etmek",
     "en": "to accuse, to sue",
     "ar": "يتهم، يرفع دعوى",
-    "fr": "accuser, porter plainte contre"
+    "fr": "accuser, porter plainte contre",
+    "zinnen": [
+      "6l7qhcn3"
+    ]
   },
   {
     "nl": "bekennen",
@@ -19,7 +22,10 @@
     "tr": "itiraf etmek",
     "en": "to confess, to admit",
     "ar": "يعترف",
-    "fr": "avouer"
+    "fr": "avouer",
+    "zinnen": [
+      "4wuqtev1"
+    ]
   },
   {
     "nl": "gevangenis",
@@ -29,7 +35,10 @@
     "tr": "hapishane",
     "en": "prison",
     "ar": "سجن",
-    "fr": "prison"
+    "fr": "prison",
+    "zinnen": [
+      "x1vs3ue0"
+    ]
   },
   {
     "nl": "kliniek",
@@ -39,7 +48,10 @@
     "tr": "klinik",
     "en": "clinic",
     "ar": "عيادة",
-    "fr": "clinique"
+    "fr": "clinique",
+    "zinnen": [
+      "w076lvab"
+    ]
   },
   {
     "nl": "mishandeling",
@@ -49,7 +61,10 @@
     "tr": "kötü muamele, darp",
     "en": "abuse, assault",
     "ar": "إساءة معاملة، اعتداء",
-    "fr": "maltraitance"
+    "fr": "maltraitance",
+    "zinnen": [
+      "psl8uzvr"
+    ]
   },
   {
     "nl": "moord",
@@ -59,7 +74,10 @@
     "tr": "cinayet",
     "en": "murder",
     "ar": "جريمة قتل",
-    "fr": "meurtre"
+    "fr": "meurtre",
+    "zinnen": [
+      "8cmo3hpi"
+    ]
   },
   {
     "nl": "officier van justitie",
@@ -69,7 +87,10 @@
     "tr": "savcı",
     "en": "public prosecutor",
     "ar": "المدعي العام",
-    "fr": "procureur"
+    "fr": "procureur",
+    "zinnen": [
+      "62x0oe95"
+    ]
   },
   {
     "nl": "overtreding",
@@ -79,7 +100,10 @@
     "tr": "ihlal, kural ihlali",
     "en": "violation, offence",
     "ar": "مخالفة",
-    "fr": "infraction"
+    "fr": "infraction",
+    "zinnen": [
+      "vlhl9o8q"
+    ]
   },
   {
     "nl": "paragraaf",
@@ -89,7 +113,10 @@
     "tr": "paragraf, bölüm",
     "en": "paragraph, section",
     "ar": "فقرة",
-    "fr": "paragraphe"
+    "fr": "paragraphe",
+    "zinnen": [
+      "cbmqun5w"
+    ]
   },
   {
     "nl": "plicht",
@@ -99,7 +126,10 @@
     "tr": "görev, yükümlülük",
     "en": "duty, obligation",
     "ar": "واجب",
-    "fr": "devoir, obligation"
+    "fr": "devoir, obligation",
+    "zinnen": [
+      "nnffr5zx"
+    ]
   },
   {
     "nl": "rechtbank",
@@ -109,7 +139,10 @@
     "tr": "mahkeme (bina)",
     "en": "court (building)",
     "ar": "محكمة",
-    "fr": "tribunal"
+    "fr": "tribunal",
+    "zinnen": [
+      "3u0p87lu"
+    ]
   },
   {
     "nl": "rechter",
@@ -119,18 +152,26 @@
     "tr": "hakim, yargıç",
     "en": "judge",
     "ar": "قاضٍ",
-    "fr": "juge"
+    "fr": "juge",
+    "zinnen": [
+      "nlt08ays"
+    ]
   },
   {
     "nl": "rechtszaak",
     "article": "de",
     "type": "noun",
     "def": "een gelegenheid waarbij een rechter onderzoekt of iemand zich aan de wet heeft gehouden en welke straf hij of zij eventueel moet hebben",
-    "syn": ["het proces"],
+    "syn": [
+      "het proces"
+    ],
     "tr": "dava, duruşma",
     "en": "trial, lawsuit",
     "ar": "قضية، محاكمة",
-    "fr": "procès"
+    "fr": "procès",
+    "zinnen": [
+      "akqq2w36"
+    ]
   },
   {
     "nl": "taakstraf",
@@ -140,7 +181,10 @@
     "tr": "kamu hizmeti cezası",
     "en": "community service (sentence)",
     "ar": "عقوبة الخدمة المجتمعية",
-    "fr": "travail d'intérêt général"
+    "fr": "travail d'intérêt général",
+    "zinnen": [
+      "zpeswbg1"
+    ]
   },
   {
     "nl": "verdachte",
@@ -150,7 +194,10 @@
     "tr": "şüpheli, sanık",
     "en": "suspect, defendant",
     "ar": "المشتبه به، المتهم",
-    "fr": "suspect, prévenu"
+    "fr": "suspect, prévenu",
+    "zinnen": [
+      "2f6xiaxw"
+    ]
   },
   {
     "nl": "vergunning",
@@ -160,7 +207,10 @@
     "tr": "ruhsat, izin belgesi",
     "en": "permit, licence",
     "ar": "ترخيص",
-    "fr": "permis, autorisation"
+    "fr": "permis, autorisation",
+    "zinnen": [
+      "ft2ii09c"
+    ]
   },
   {
     "nl": "vrijspraak",
@@ -170,7 +220,10 @@
     "tr": "beraat",
     "en": "acquittal",
     "ar": "البراءة",
-    "fr": "acquittement"
+    "fr": "acquittement",
+    "zinnen": [
+      "hulam3fv"
+    ]
   },
   {
     "nl": "formuleren",
@@ -181,18 +234,26 @@
     "tr": "ifade etmek, formüle etmek",
     "en": "to formulate, to word",
     "ar": "يصوغ",
-    "fr": "formuler"
+    "fr": "formuler",
+    "zinnen": [
+      "qydna0o0"
+    ]
   },
   {
     "nl": "parlement",
     "article": "het",
     "type": "noun",
     "def": "alle vertegenwoordigers van het volk die het land besturen",
-    "syn": ["de volksvertegenwoordiging"],
+    "syn": [
+      "de volksvertegenwoordiging"
+    ],
     "tr": "parlamento",
     "en": "parliament",
     "ar": "البرلمان",
-    "fr": "parlement"
+    "fr": "parlement",
+    "zinnen": [
+      "w8xc6jkf"
+    ]
   },
   {
     "nl": "pleidooi",
@@ -202,7 +263,10 @@
     "tr": "savunma, savunu",
     "en": "plea, argument (in favour)",
     "ar": "مرافعة",
-    "fr": "plaidoyer"
+    "fr": "plaidoyer",
+    "zinnen": [
+      "7yoae8un"
+    ]
   },
   {
     "nl": "strafblad",
@@ -212,7 +276,10 @@
     "tr": "sabıka kaydı",
     "en": "criminal record",
     "ar": "السجل الجنائي",
-    "fr": "casier judiciaire"
+    "fr": "casier judiciaire",
+    "zinnen": [
+      "lttpkwrp"
+    ]
   },
   {
     "nl": "vandalisme",
@@ -222,17 +289,25 @@
     "tr": "vandallık",
     "en": "vandalism",
     "ar": "تخريب الممتلكات",
-    "fr": "vandalisme"
+    "fr": "vandalisme",
+    "zinnen": [
+      "0ratzntx"
+    ]
   },
   {
     "nl": "illegaal",
     "type": "adj",
     "def": "iets wat illegaal is, mag niet volgens de wet (tegenstelling: legaal)",
-    "syn": ["onwettig"],
+    "syn": [
+      "onwettig"
+    ],
     "tr": "yasa dışı",
     "en": "illegal",
     "ar": "غير قانوني",
-    "fr": "illégal"
+    "fr": "illégal",
+    "zinnen": [
+      "si1x1xq2"
+    ]
   },
   {
     "nl": "ondervragen",
@@ -243,7 +318,10 @@
     "tr": "sorgulamak",
     "en": "to interrogate, to question",
     "ar": "يستجوب",
-    "fr": "interroger"
+    "fr": "interroger",
+    "zinnen": [
+      "rmdq7aav"
+    ]
   },
   {
     "nl": "onpartijdig",
@@ -252,7 +330,10 @@
     "tr": "tarafsız",
     "en": "impartial",
     "ar": "محايد، غير متحيز",
-    "fr": "impartial"
+    "fr": "impartial",
+    "zinnen": [
+      "txmtfsal"
+    ]
   },
   {
     "nl": "onrechtvaardig",
@@ -261,7 +342,10 @@
     "tr": "adaletsiz",
     "en": "unjust, unfair",
     "ar": "ظالم، جائر",
-    "fr": "injuste"
+    "fr": "injuste",
+    "zinnen": [
+      "hq4truvh"
+    ]
   },
   {
     "nl": "oordelen",
@@ -272,7 +356,10 @@
     "tr": "hüküm vermek, yargılamak",
     "en": "to judge",
     "ar": "يحكم، يصدر حكماً",
-    "fr": "juger"
+    "fr": "juger",
+    "zinnen": [
+      "8goqy29q"
+    ]
   },
   {
     "nl": "opleggen",
@@ -283,17 +370,25 @@
     "tr": "dayatmak, (ceza) vermek",
     "en": "to impose",
     "ar": "يفرض",
-    "fr": "imposer, infliger"
+    "fr": "imposer, infliger",
+    "zinnen": [
+      "ho259ypv"
+    ]
   },
   {
     "nl": "strafbaar",
     "type": "adj",
     "def": "voor strafbare dingen krijg je straf",
-    "syn": ["verboden"],
+    "syn": [
+      "verboden"
+    ],
     "tr": "cezalandırılabilir, suç teşkil eden",
     "en": "punishable, criminal",
     "ar": "يعاقب عليه القانون",
-    "fr": "punissable"
+    "fr": "punissable",
+    "zinnen": [
+      "vd10506z"
+    ]
   },
   {
     "nl": "toekennen",
@@ -304,7 +399,10 @@
     "tr": "vermek, tahsis etmek (ödül, ceza)",
     "en": "to award, to grant (a prize, a penalty)",
     "ar": "يمنح، يوقع (جائزة أو عقوبة)",
-    "fr": "attribuer, infliger"
+    "fr": "attribuer, infliger",
+    "zinnen": [
+      "wkmt26id"
+    ]
   },
   {
     "nl": "verlenen",
@@ -315,7 +413,10 @@
     "tr": "vermek, bahşetmek (izin, hizmet)",
     "en": "to grant, to provide",
     "ar": "يمنح، يقدّم",
-    "fr": "accorder, octroyer"
+    "fr": "accorder, octroyer",
+    "zinnen": [
+      "naigdmdm"
+    ]
   },
   {
     "nl": "veroordelen",
@@ -326,7 +427,10 @@
     "tr": "mahkum etmek",
     "en": "to convict, to sentence",
     "ar": "يدين، يحكم على",
-    "fr": "condamner"
+    "fr": "condamner",
+    "zinnen": [
+      "j8mz42og"
+    ]
   },
   {
     "nl": "vervolgen",
@@ -334,11 +438,16 @@
     "perfectum": "vervolgd",
     "imperfectum": "vervolgde",
     "def": "voor de rechter brengen",
-    "syn": ["aanklagen"],
+    "syn": [
+      "aanklagen"
+    ],
     "tr": "kovuşturmak, hakkında dava açmak",
     "en": "to prosecute",
     "ar": "يلاحق قضائياً",
-    "fr": "poursuivre (en justice)"
+    "fr": "poursuivre (en justice)",
+    "zinnen": [
+      "uugk3e5p"
+    ]
   },
   {
     "nl": "vrijspreken",
@@ -349,7 +458,10 @@
     "tr": "beraat ettirmek",
     "en": "to acquit",
     "ar": "يبرّئ",
-    "fr": "acquitter"
+    "fr": "acquitter",
+    "zinnen": [
+      "fqtc63nh"
+    ]
   },
   {
     "nl": "absurd",
@@ -358,7 +470,10 @@
     "tr": "saçma, akıl almaz",
     "en": "absurd",
     "ar": "سخيف، عبثي",
-    "fr": "absurde"
+    "fr": "absurde",
+    "zinnen": [
+      "x37slzt7"
+    ]
   },
   {
     "nl": "berucht",
@@ -367,7 +482,10 @@
     "tr": "kötü şöhretli",
     "en": "notorious",
     "ar": "سيئ السمعة",
-    "fr": "tristement célèbre"
+    "fr": "tristement célèbre",
+    "zinnen": [
+      "y4p0rhl1"
+    ]
   },
   {
     "nl": "buitengewoon",
@@ -376,7 +494,10 @@
     "tr": "olağanüstü",
     "en": "extraordinary",
     "ar": "استثنائي",
-    "fr": "extraordinaire"
+    "fr": "extraordinaire",
+    "zinnen": [
+      "x4j9q6um"
+    ]
   },
   {
     "nl": "consequent",
@@ -385,7 +506,10 @@
     "tr": "tutarlı",
     "en": "consistent",
     "ar": "متسق، ثابت على مبدئه",
-    "fr": "cohérent"
+    "fr": "cohérent",
+    "zinnen": [
+      "541b0us0"
+    ]
   },
   {
     "nl": "afweging",
@@ -395,7 +519,10 @@
     "tr": "değerlendirme, tartma",
     "en": "consideration, trade-off",
     "ar": "موازنة، اعتبار",
-    "fr": "considération, mise en balance"
+    "fr": "considération, mise en balance",
+    "zinnen": [
+      "sw6koatm"
+    ]
   },
   {
     "nl": "agressie",
@@ -405,40 +532,58 @@
     "tr": "saldırganlık",
     "en": "aggression",
     "ar": "عدوانية",
-    "fr": "agressivité"
+    "fr": "agressivité",
+    "zinnen": [
+      "ahm6al1e"
+    ]
   },
   {
     "nl": "bekeuring",
     "article": "de",
     "type": "noun",
     "def": "een papier waarop staat dat je geld moet betalen omdat je een fout hebt gemaakt in het verkeer",
-    "syn": ["de boete"],
+    "syn": [
+      "de boete"
+    ],
     "tr": "trafik cezası",
     "en": "traffic ticket, fine",
     "ar": "مخالفة مرورية",
-    "fr": "contravention"
+    "fr": "contravention",
+    "zinnen": [
+      "urhqcqz3"
+    ]
   },
   {
     "nl": "beleving",
     "article": "de",
     "type": "noun",
     "def": "de manier waarop je iets beleeft",
-    "syn": ["de ervaring"],
+    "syn": [
+      "de ervaring"
+    ],
     "tr": "deneyimleme, algılama biçimi",
     "en": "experience (subjective)",
     "ar": "تجربة شعورية",
-    "fr": "vécu, ressenti"
+    "fr": "vécu, ressenti",
+    "zinnen": [
+      "1vc2r02h"
+    ]
   },
   {
     "nl": "flauwekul",
     "article": "de",
     "type": "noun",
     "def": "de onzin",
-    "syn": ["de nonsens"],
+    "syn": [
+      "de nonsens"
+    ],
     "tr": "saçmalık, zırva",
     "en": "nonsense",
     "ar": "هراء",
-    "fr": "bêtises"
+    "fr": "bêtises",
+    "zinnen": [
+      "83yrrogo"
+    ]
   },
   {
     "nl": "jurist",
@@ -448,7 +593,10 @@
     "tr": "hukukçu",
     "en": "jurist, legal expert",
     "ar": "حقوقي",
-    "fr": "juriste"
+    "fr": "juriste",
+    "zinnen": [
+      "8a69g7dm"
+    ]
   },
   {
     "nl": "kras",
@@ -458,7 +606,10 @@
     "tr": "çizik",
     "en": "scratch",
     "ar": "خدش",
-    "fr": "rayure"
+    "fr": "rayure",
+    "zinnen": [
+      "59kvyl33"
+    ]
   },
   {
     "nl": "openbare orde",
@@ -468,7 +619,10 @@
     "tr": "kamu düzeni",
     "en": "public order",
     "ar": "النظام العام",
-    "fr": "ordre public"
+    "fr": "ordre public",
+    "zinnen": [
+      "upbnpnt0"
+    ]
   },
   {
     "nl": "ophef",
@@ -478,29 +632,42 @@
     "tr": "gürültü kopması, yaygara",
     "en": "fuss, commotion",
     "ar": "ضجة",
-    "fr": "tapage, remous"
+    "fr": "tapage, remous",
+    "zinnen": [
+      "636u5esi"
+    ]
   },
   {
     "nl": "prullenbak",
     "article": "de",
     "type": "noun",
     "def": "een bak om dingen in weg te gooien",
-    "syn": ["de vuilnisbak"],
+    "syn": [
+      "de vuilnisbak"
+    ],
     "tr": "çöp kutusu",
     "en": "wastebasket, bin",
     "ar": "سلة المهملات",
-    "fr": "poubelle"
+    "fr": "poubelle",
+    "zinnen": [
+      "9925e0oa"
+    ]
   },
   {
     "nl": "schemering",
     "article": "de",
     "type": "noun",
     "def": "de tijd dat het buiten donker wordt of licht wordt",
-    "syn": ["de schemer"],
+    "syn": [
+      "de schemer"
+    ],
     "tr": "alacakaranlık",
     "en": "twilight, dusk",
     "ar": "الشفق، الغسق",
-    "fr": "crépuscule"
+    "fr": "crépuscule",
+    "zinnen": [
+      "8igrltpo"
+    ]
   },
   {
     "nl": "scherf",
@@ -510,7 +677,10 @@
     "tr": "kırık parça, cam kırığı",
     "en": "shard, fragment",
     "ar": "شظية، قطعة مكسورة",
-    "fr": "éclat, tesson"
+    "fr": "éclat, tesson",
+    "zinnen": [
+      "k8e9z3ni"
+    ]
   },
   {
     "nl": "schommel",
@@ -520,7 +690,10 @@
     "tr": "salıncak",
     "en": "swing",
     "ar": "أرجوحة",
-    "fr": "balançoire"
+    "fr": "balançoire",
+    "zinnen": [
+      "e6m95mmv"
+    ]
   },
   {
     "nl": "verslaafde",
@@ -530,7 +703,10 @@
     "tr": "bağımlı (kişi)",
     "en": "addict",
     "ar": "مدمن",
-    "fr": "toxicomane, personne dépendante"
+    "fr": "toxicomane, personne dépendante",
+    "zinnen": [
+      "vgtlzdsl"
+    ]
   },
   {
     "nl": "verstoring",
@@ -540,7 +716,10 @@
     "tr": "bozulma, rahatsız etme",
     "en": "disruption, disturbance",
     "ar": "إخلال، اضطراب",
-    "fr": "perturbation"
+    "fr": "perturbation",
+    "zinnen": [
+      "6kffss80"
+    ]
   },
   {
     "nl": "woordvoerder",
@@ -550,7 +729,10 @@
     "tr": "sözcü",
     "en": "spokesperson",
     "ar": "متحدث رسمي",
-    "fr": "porte-parole"
+    "fr": "porte-parole",
+    "zinnen": [
+      "7c5zzzd4"
+    ]
   },
   {
     "nl": "proces-verbaal",
@@ -560,7 +742,10 @@
     "tr": "tutanak, zabıt",
     "en": "official police report",
     "ar": "محضر رسمي",
-    "fr": "procès-verbal"
+    "fr": "procès-verbal",
+    "zinnen": [
+      "odg27do1"
+    ]
   },
   {
     "nl": "verbod",
@@ -570,7 +755,10 @@
     "tr": "yasak",
     "en": "ban, prohibition",
     "ar": "حظر",
-    "fr": "interdiction"
+    "fr": "interdiction",
+    "zinnen": [
+      "3apnlpjk"
+    ]
   },
   {
     "nl": "inperken",
@@ -581,7 +769,10 @@
     "tr": "kısıtlamak, sınırlamak",
     "en": "to curtail, to restrict",
     "ar": "يقيّد، يحدّ من",
-    "fr": "restreindre, limiter"
+    "fr": "restreindre, limiter",
+    "zinnen": [
+      "onldlnl2"
+    ]
   },
   {
     "nl": "kwijtschelden",
@@ -592,7 +783,10 @@
     "tr": "affetmek (borç, ceza)",
     "en": "to waive, to write off (a debt or fine)",
     "ar": "يعفي من (دين أو غرامة)",
-    "fr": "remettre, annuler (une dette)"
+    "fr": "remettre, annuler (une dette)",
+    "zinnen": [
+      "2u8nzld9"
+    ]
   },
   {
     "nl": "luiden",
@@ -603,17 +797,25 @@
     "tr": "şöyle olmak, şöyle demek (metin)",
     "en": "to read, to run (a text)",
     "ar": "ينصّ على، يقول (نص)",
-    "fr": "être libellé, s'énoncer"
+    "fr": "être libellé, s'énoncer",
+    "zinnen": [
+      "5ov1bie4"
+    ]
   },
   {
     "nl": "ongetwijfeld",
     "type": "adv",
     "def": "zonder twijfel; beslist",
-    "syn": ["zeker"],
+    "syn": [
+      "zeker"
+    ],
     "tr": "şüphesiz, kuşkusuz",
     "en": "undoubtedly",
     "ar": "بلا شك",
-    "fr": "sans aucun doute"
+    "fr": "sans aucun doute",
+    "zinnen": [
+      "k0ayvj78"
+    ]
   },
   {
     "nl": "opsporen",
@@ -624,7 +826,10 @@
     "tr": "izini sürüp bulmak, tespit etmek",
     "en": "to track down, to trace",
     "ar": "يتعقّب، يعثر على",
-    "fr": "retrouver, dépister"
+    "fr": "retrouver, dépister",
+    "zinnen": [
+      "hfpgycsl"
+    ]
   },
   {
     "nl": "overbelast",
@@ -633,7 +838,10 @@
     "tr": "aşırı yüklenmiş",
     "en": "overloaded, overburdened",
     "ar": "محمّل فوق الطاقة",
-    "fr": "surchargé"
+    "fr": "surchargé",
+    "zinnen": [
+      "6uki6uwz"
+    ]
   },
   {
     "nl": "resulteren",
@@ -644,7 +852,10 @@
     "tr": "sonuçlanmak",
     "en": "to result (in)",
     "ar": "يسفر عن، ينتج عنه",
-    "fr": "aboutir, résulter"
+    "fr": "aboutir, résulter",
+    "zinnen": [
+      "0utedtxd"
+    ]
   },
   {
     "nl": "terugdringen",
@@ -655,7 +866,10 @@
     "tr": "azaltmak, geriletmek",
     "en": "to reduce, to push back",
     "ar": "يقلّص، يحدّ من",
-    "fr": "réduire, faire reculer"
+    "fr": "réduire, faire reculer",
+    "zinnen": [
+      "2a05ec89"
+    ]
   },
   {
     "nl": "vernielen",
@@ -666,27 +880,40 @@
     "tr": "tahrip etmek",
     "en": "to destroy, to vandalize",
     "ar": "يدمّر، يخرّب",
-    "fr": "détruire, saccager"
+    "fr": "détruire, saccager",
+    "zinnen": [
+      "c07uq6tc"
+    ]
   },
   {
     "nl": "volkomen",
     "type": "adv",
     "def": "helemaal",
-    "syn": ["totaal"],
+    "syn": [
+      "totaal"
+    ],
     "tr": "tamamen",
     "en": "completely, utterly",
     "ar": "تماماً",
-    "fr": "complètement"
+    "fr": "complètement",
+    "zinnen": [
+      "hdwel6nr"
+    ]
   },
   {
     "nl": "wegens",
     "type": "prep",
     "def": "na dit woord noem je de reden van iets",
-    "syn": ["vanwege"],
+    "syn": [
+      "vanwege"
+    ],
     "tr": "-den dolayı, nedeniyle",
     "en": "because of, due to",
     "ar": "بسبب",
-    "fr": "en raison de"
+    "fr": "en raison de",
+    "zinnen": [
+      "utk8tpby"
+    ]
   },
   {
     "nl": "zich bevinden",
@@ -697,7 +924,10 @@
     "tr": "bulunmak (bir yerde olmak)",
     "en": "to be located, to find oneself",
     "ar": "يوجد، يقع",
-    "fr": "se trouver"
+    "fr": "se trouver",
+    "zinnen": [
+      "i6xy5n3d"
+    ]
   },
   {
     "nl": "zich verwonderen",
@@ -708,7 +938,10 @@
     "tr": "hayret etmek, şaşırmak",
     "en": "to marvel, to be amazed",
     "ar": "يتعجّب، يندهش",
-    "fr": "s'étonner"
+    "fr": "s'étonner",
+    "zinnen": [
+      "vgvaia0v"
+    ]
   },
   {
     "nl": "bovenaan",
@@ -717,7 +950,10 @@
     "tr": "en üstte",
     "en": "at the top",
     "ar": "في الأعلى",
-    "fr": "en haut, en tête"
+    "fr": "en haut, en tête",
+    "zinnen": [
+      "eugcr7zn"
+    ]
   },
   {
     "nl": "afkorting",
@@ -727,7 +963,10 @@
     "tr": "kısaltma",
     "en": "abbreviation",
     "ar": "اختصار",
-    "fr": "abréviation"
+    "fr": "abréviation",
+    "zinnen": [
+      "wxvxaj3h"
+    ]
   },
   {
     "nl": "bestuurder",
@@ -737,7 +976,10 @@
     "tr": "yönetim kurulu üyesi, idareci",
     "en": "board member, administrator",
     "ar": "عضو مجلس إدارة، مسؤول إداري",
-    "fr": "administrateur, dirigeant"
+    "fr": "administrateur, dirigeant",
+    "zinnen": [
+      "0t4retgm"
+    ]
   },
   {
     "nl": "bezorgdheid",
@@ -747,7 +989,10 @@
     "tr": "endişe, kaygı",
     "en": "concern, worry",
     "ar": "قلق",
-    "fr": "inquiétude"
+    "fr": "inquiétude",
+    "zinnen": [
+      "s2icgjbz"
+    ]
   },
   {
     "nl": "dakloze",
@@ -757,18 +1002,26 @@
     "tr": "evsiz (kişi)",
     "en": "homeless person",
     "ar": "شخص بلا مأوى",
-    "fr": "sans-abri"
+    "fr": "sans-abri",
+    "zinnen": [
+      "n7belicv"
+    ]
   },
   {
     "nl": "inspraak",
     "article": "de",
     "type": "noun",
     "def": "de mogelijkheid om mee te praten over beslissingen",
-    "syn": ["de medezeggenschap"],
+    "syn": [
+      "de medezeggenschap"
+    ],
     "tr": "söz hakkı, katılım hakkı",
     "en": "say, participation in decision-making",
     "ar": "حق إبداء الرأي في القرارات",
-    "fr": "droit de participation, consultation"
+    "fr": "droit de participation, consultation",
+    "zinnen": [
+      "j03ox9sc"
+    ]
   },
   {
     "nl": "omroep",
@@ -778,7 +1031,10 @@
     "tr": "yayın kuruluşu",
     "en": "broadcasting organization",
     "ar": "هيئة إذاعية",
-    "fr": "organisme de radiodiffusion"
+    "fr": "organisme de radiodiffusion",
+    "zinnen": [
+      "3q3gadbt"
+    ]
   },
   {
     "nl": "omwonende",
@@ -788,7 +1044,10 @@
     "tr": "civarda oturan kişi",
     "en": "local resident, neighbour",
     "ar": "من سكان المنطقة المجاورة",
-    "fr": "riverain"
+    "fr": "riverain",
+    "zinnen": [
+      "23bvsu41"
+    ]
   },
   {
     "nl": "straling",
@@ -798,7 +1057,10 @@
     "tr": "radyasyon",
     "en": "radiation",
     "ar": "إشعاع",
-    "fr": "rayonnement, radiation"
+    "fr": "rayonnement, radiation",
+    "zinnen": [
+      "uhl6lnlf"
+    ]
   },
   {
     "nl": "verkrachting",
@@ -808,18 +1070,26 @@
     "tr": "tecavüz",
     "en": "rape",
     "ar": "اغتصاب",
-    "fr": "viol"
+    "fr": "viol",
+    "zinnen": [
+      "7x6wjve6"
+    ]
   },
   {
     "nl": "verslaggever",
     "article": "de",
     "type": "noun",
     "def": "iemand die voor een krant of een programma op de televisie of de radio een verslag maakt",
-    "syn": ["de journalist"],
+    "syn": [
+      "de journalist"
+    ],
     "tr": "muhabir",
     "en": "reporter",
     "ar": "مراسل صحفي",
-    "fr": "reporter"
+    "fr": "reporter",
+    "zinnen": [
+      "lpt9psix"
+    ]
   },
   {
     "nl": "wethouder",
@@ -829,7 +1099,10 @@
     "tr": "belediye başkan yardımcısı",
     "en": "alderman, municipal executive",
     "ar": "عضو المجلس التنفيذي للبلدية",
-    "fr": "échevin, adjoint au maire"
+    "fr": "échevin, adjoint au maire",
+    "zinnen": [
+      "drzvrmmt"
+    ]
   },
   {
     "nl": "zendmast",
@@ -839,7 +1112,10 @@
     "tr": "verici direği, anten kulesi",
     "en": "transmission mast",
     "ar": "برج إرسال",
-    "fr": "pylône d'émission"
+    "fr": "pylône d'émission",
+    "zinnen": [
+      "0y1jrrn2"
+    ]
   },
   {
     "nl": "elders",
@@ -848,7 +1124,10 @@
     "tr": "başka yerde",
     "en": "elsewhere",
     "ar": "في مكان آخر",
-    "fr": "ailleurs"
+    "fr": "ailleurs",
+    "zinnen": [
+      "3t7g0wst"
+    ]
   },
   {
     "nl": "gillen",
@@ -859,7 +1138,10 @@
     "tr": "çığlık atmak",
     "en": "to scream, to shriek",
     "ar": "يصرخ بحدّة",
-    "fr": "hurler, crier"
+    "fr": "hurler, crier",
+    "zinnen": [
+      "88a2l4i1"
+    ]
   },
   {
     "nl": "heilig",
@@ -868,7 +1150,10 @@
     "tr": "kutsal, dokunulmaz",
     "en": "sacred",
     "ar": "مقدّس",
-    "fr": "sacré"
+    "fr": "sacré",
+    "zinnen": [
+      "2btmpwq3"
+    ]
   },
   {
     "nl": "draagvlak",
@@ -878,18 +1163,26 @@
     "tr": "toplumsal destek, kabul zemini",
     "en": "public support, backing",
     "ar": "قاعدة دعم، تأييد",
-    "fr": "adhésion, soutien"
+    "fr": "adhésion, soutien",
+    "zinnen": [
+      "udx5vowl"
+    ]
   },
   {
     "nl": "genot",
     "article": "het",
     "type": "noun",
     "def": "iets waarvan je geniet",
-    "syn": ["het genoegen"],
+    "syn": [
+      "het genoegen"
+    ],
     "tr": "haz, keyif",
     "en": "pleasure, enjoyment",
     "ar": "متعة",
-    "fr": "plaisir, jouissance"
+    "fr": "plaisir, jouissance",
+    "zinnen": [
+      "awl6rxkt"
+    ]
   },
   {
     "nl": "offer",
@@ -899,7 +1192,10 @@
     "tr": "fedakarlık",
     "en": "sacrifice",
     "ar": "تضحية",
-    "fr": "sacrifice"
+    "fr": "sacrifice",
+    "zinnen": [
+      "xqrs5h0v"
+    ]
   },
   {
     "nl": "opzicht",
@@ -909,17 +1205,26 @@
     "tr": "bakımdan, açıdan",
     "en": "respect, regard",
     "ar": "ناحية، جانب",
-    "fr": "égard, point de vue"
+    "fr": "égard, point de vue",
+    "zinnen": [
+      "xfj0ghz4"
+    ]
   },
   {
     "nl": "hinderlijk",
     "type": "adj",
     "def": "iets wat hinderlijk is, geeft hinder",
-    "syn": ["vervelend", "lastig"],
+    "syn": [
+      "vervelend",
+      "lastig"
+    ],
     "tr": "rahatsız edici",
     "en": "annoying, obstructive",
     "ar": "مزعج",
-    "fr": "gênant"
+    "fr": "gênant",
+    "zinnen": [
+      "vwmqv2qk"
+    ]
   },
   {
     "nl": "inventariseren",
@@ -930,7 +1235,10 @@
     "tr": "envanter çıkarmak, listelemek",
     "en": "to take stock of, to inventory",
     "ar": "يجرد، يحصر",
-    "fr": "inventorier, recenser"
+    "fr": "inventorier, recenser",
+    "zinnen": [
+      "b72r7sgr"
+    ]
   },
   {
     "nl": "kappen",
@@ -941,7 +1249,10 @@
     "tr": "kesmek (ağaç)",
     "en": "to fell, to cut down (trees)",
     "ar": "يقطع (الأشجار)",
-    "fr": "abattre (des arbres)"
+    "fr": "abattre (des arbres)",
+    "zinnen": [
+      "v64bzbzt"
+    ]
   },
   {
     "nl": "ondervinden",
@@ -952,7 +1263,10 @@
     "tr": "yaşamak, maruz kalmak",
     "en": "to experience, to encounter",
     "ar": "يختبر، يواجه",
-    "fr": "éprouver, subir"
+    "fr": "éprouver, subir",
+    "zinnen": [
+      "4tnlitji"
+    ]
   },
   {
     "nl": "regionaal",
@@ -961,7 +1275,10 @@
     "tr": "bölgesel",
     "en": "regional",
     "ar": "إقليمي، جهوي",
-    "fr": "régional"
+    "fr": "régional",
+    "zinnen": [
+      "q4yb1c1v"
+    ]
   },
   {
     "nl": "samenhangen met",
@@ -972,7 +1289,10 @@
     "tr": "ile bağlantılı olmak",
     "en": "to be connected with",
     "ar": "يرتبط بـ",
-    "fr": "être lié à"
+    "fr": "être lié à",
+    "zinnen": [
+      "iurjmm98"
+    ]
   },
   {
     "nl": "schaars",
@@ -981,17 +1301,25 @@
     "tr": "kıt, az bulunur",
     "en": "scarce",
     "ar": "نادر، شحيح",
-    "fr": "rare, peu abondant"
+    "fr": "rare, peu abondant",
+    "zinnen": [
+      "kgozvv1i"
+    ]
   },
   {
     "nl": "schandalig",
     "type": "adj",
     "def": "iets wat schandalig is, vindt men heel slecht en heel erg",
-    "syn": ["schandelijk"],
+    "syn": [
+      "schandelijk"
+    ],
     "tr": "rezalet, utanç verici",
     "en": "scandalous, outrageous",
     "ar": "مشين، فاضح",
-    "fr": "scandaleux"
+    "fr": "scandaleux",
+    "zinnen": [
+      "c4y1nuod"
+    ]
   },
   {
     "nl": "slopen",
@@ -1002,7 +1330,10 @@
     "tr": "yıkmak (bina)",
     "en": "to demolish",
     "ar": "يهدم",
-    "fr": "démolir"
+    "fr": "démolir",
+    "zinnen": [
+      "arwkd33t"
+    ]
   },
   {
     "nl": "tijdig",
@@ -1011,7 +1342,10 @@
     "tr": "zamanında",
     "en": "in time, timely",
     "ar": "في الوقت المناسب",
-    "fr": "à temps"
+    "fr": "à temps",
+    "zinnen": [
+      "xpk6jg1v"
+    ]
   },
   {
     "nl": "verhuren",
@@ -1022,6 +1356,9 @@
     "tr": "kiraya vermek",
     "en": "to rent out, to let",
     "ar": "يؤجّر",
-    "fr": "louer (donner en location)"
+    "fr": "louer (donner en location)",
+    "zinnen": [
+      "hak8egty"
+    ]
   }
 ]

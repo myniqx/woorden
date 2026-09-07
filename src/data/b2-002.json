@@ -5,11 +5,16 @@
     "perfectum": "aanbevolen",
     "imperfectum": "beval aan",
     "def": "zeggen dat iets of iemand erg goed of nuttig is",
-    "syn": ["aanraden"],
+    "syn": [
+      "aanraden"
+    ],
     "tr": "tavsiye etmek",
     "en": "to recommend",
     "ar": "يوصي بـ، ينصح بـ",
-    "fr": "recommander"
+    "fr": "recommander",
+    "zinnen": [
+      "kdg7ar1v"
+    ]
   },
   {
     "nl": "afraden",
@@ -20,17 +25,25 @@
     "tr": "yapmamasını tavsiye etmek",
     "en": "to advise against",
     "ar": "ينصح بعدم فعل شيء",
-    "fr": "déconseiller"
+    "fr": "déconseiller",
+    "zinnen": [
+      "fay9fl1d"
+    ]
   },
   {
     "nl": "althans",
     "type": "adv",
     "def": "dit woord gebruik je om een uitspraak preciezer te maken",
-    "syn": ["tenminste"],
+    "syn": [
+      "tenminste"
+    ],
     "tr": "en azından, hiç değilse",
     "en": "at least, at any rate",
     "ar": "على الأقل، على أي حال",
-    "fr": "du moins, en tout cas"
+    "fr": "du moins, en tout cas",
+    "zinnen": [
+      "qqaof00s"
+    ]
   },
   {
     "nl": "beklimmen",
@@ -41,7 +54,10 @@
     "tr": "tırmanmak (bir şeye)",
     "en": "to climb (up)",
     "ar": "يتسلّق",
-    "fr": "gravir, escalader"
+    "fr": "gravir, escalader",
+    "zinnen": [
+      "f1h7mxkb"
+    ]
   },
   {
     "nl": "boren",
@@ -52,7 +68,10 @@
     "tr": "delmek (matkapla)",
     "en": "to drill",
     "ar": "يثقب، يحفر",
-    "fr": "percer, forer"
+    "fr": "percer, forer",
+    "zinnen": [
+      "ryhroack"
+    ]
   },
   {
     "nl": "aanbeveling",
@@ -62,7 +81,10 @@
     "tr": "tavsiye, referans",
     "en": "recommendation",
     "ar": "توصية",
-    "fr": "recommandation"
+    "fr": "recommandation",
+    "zinnen": [
+      "8rnmdcbx"
+    ]
   },
   {
     "nl": "aanrader",
@@ -72,7 +94,10 @@
     "tr": "tavsiye edilen şey, kaçırılmaz",
     "en": "must-try, highly recommended thing",
     "ar": "شيء يُنصح به بشدة",
-    "fr": "chose à recommander, incontournable"
+    "fr": "chose à recommander, incontournable",
+    "zinnen": [
+      "0chwbh1b"
+    ]
   },
   {
     "nl": "accommodatie",
@@ -82,18 +107,26 @@
     "tr": "konaklama yeri",
     "en": "accommodation",
     "ar": "مكان الإقامة",
-    "fr": "hébergement"
+    "fr": "hébergement",
+    "zinnen": [
+      "g3pfmu0s"
+    ]
   },
   {
     "nl": "architectuur",
     "article": "de",
     "type": "noun",
     "def": "de kunst van het bedenken en tekenen hoe gebouwen eruit moeten zien",
-    "syn": ["de bouwkunst"],
+    "syn": [
+      "de bouwkunst"
+    ],
     "tr": "mimarlık",
     "en": "architecture",
     "ar": "العمارة، فن العمارة",
-    "fr": "architecture"
+    "fr": "architecture",
+    "zinnen": [
+      "3zd13ek7"
+    ]
   },
   {
     "nl": "bediening",
@@ -103,7 +136,10 @@
     "tr": "servis (restoranda)",
     "en": "service (in a restaurant)",
     "ar": "الخدمة (في المطعم)",
-    "fr": "service (au restaurant)"
+    "fr": "service (au restaurant)",
+    "zinnen": [
+      "jvo05023"
+    ]
   },
   {
     "nl": "bezienswaardigheid",
@@ -113,7 +149,10 @@
     "tr": "görülmeye değer yer",
     "en": "sight, tourist attraction",
     "ar": "معلم سياحي، مَعْلَم يستحق الزيارة",
-    "fr": "curiosité, site touristique"
+    "fr": "curiosité, site touristique",
+    "zinnen": [
+      "mr19ckfs"
+    ]
   },
   {
     "nl": "bouwvakker",
@@ -123,7 +162,10 @@
     "tr": "inşaat işçisi",
     "en": "construction worker",
     "ar": "عامل بناء",
-    "fr": "ouvrier du bâtiment"
+    "fr": "ouvrier du bâtiment",
+    "zinnen": [
+      "6zmisv30"
+    ]
   },
   {
     "nl": "dierentuin",
@@ -133,18 +175,26 @@
     "tr": "hayvanat bahçesi",
     "en": "zoo",
     "ar": "حديقة حيوان",
-    "fr": "zoo"
+    "fr": "zoo",
+    "zinnen": [
+      "etsph37i"
+    ]
   },
   {
     "nl": "friet",
     "article": "de",
     "type": "noun",
     "def": "eten dat gemaakt is van stukjes aardappel die in vet zijn gebakken",
-    "syn": ["de patat"],
+    "syn": [
+      "de patat"
+    ],
     "tr": "patates kızartması",
     "en": "fries, chips",
     "ar": "بطاطس مقلية",
-    "fr": "frites"
+    "fr": "frites",
+    "zinnen": [
+      "wz7k0tjo"
+    ]
   },
   {
     "nl": "hygiëne",
@@ -154,18 +204,26 @@
     "tr": "hijyen, temizlik",
     "en": "hygiene",
     "ar": "النظافة الصحية",
-    "fr": "hygiène"
+    "fr": "hygiène",
+    "zinnen": [
+      "5crkuhwc"
+    ]
   },
   {
     "nl": "kathedraal",
     "article": "de",
     "type": "noun",
     "def": "de belangrijkste katholieke kerk van een gebied",
-    "syn": ["de dom"],
+    "syn": [
+      "de dom"
+    ],
     "tr": "katedral",
     "en": "cathedral",
     "ar": "كاتدرائية",
-    "fr": "cathédrale"
+    "fr": "cathédrale",
+    "zinnen": [
+      "z2c1lzfs"
+    ]
   },
   {
     "nl": "ligging",
@@ -175,18 +233,26 @@
     "tr": "konum",
     "en": "location, position",
     "ar": "الموقع",
-    "fr": "situation, emplacement"
+    "fr": "situation, emplacement",
+    "zinnen": [
+      "f2xzxnhw"
+    ]
   },
   {
     "nl": "realiteit",
     "article": "de",
     "type": "noun",
     "def": "de wereld zoals die is",
-    "syn": ["de werkelijkheid"],
+    "syn": [
+      "de werkelijkheid"
+    ],
     "tr": "gerçeklik",
     "en": "reality",
     "ar": "الواقع",
-    "fr": "réalité"
+    "fr": "réalité",
+    "zinnen": [
+      "tjpulpbk"
+    ]
   },
   {
     "nl": "tegenvaller",
@@ -196,7 +262,10 @@
     "tr": "hayal kırıklığı, kötü sürpriz",
     "en": "disappointment, setback",
     "ar": "خيبة أمل، مفاجأة سيئة",
-    "fr": "déception, contretemps"
+    "fr": "déception, contretemps",
+    "zinnen": [
+      "qzs2ov58"
+    ]
   },
   {
     "nl": "toren",
@@ -206,7 +275,10 @@
     "tr": "kule",
     "en": "tower",
     "ar": "برج",
-    "fr": "tour"
+    "fr": "tour",
+    "zinnen": [
+      "mydwvplx"
+    ]
   },
   {
     "nl": "verbouwing",
@@ -216,7 +288,10 @@
     "tr": "tadilat, renovasyon",
     "en": "renovation, remodelling",
     "ar": "تجديد المبنى، ترميم",
-    "fr": "rénovation, travaux"
+    "fr": "rénovation, travaux",
+    "zinnen": [
+      "6zmisv30"
+    ]
   },
   {
     "nl": "vlek",
@@ -226,7 +301,10 @@
     "tr": "leke",
     "en": "stain, spot",
     "ar": "بقعة",
-    "fr": "tache"
+    "fr": "tache",
+    "zinnen": [
+      "2gxne2w9"
+    ]
   },
   {
     "nl": "doortrekken",
@@ -237,17 +315,26 @@
     "tr": "sifonu çekmek",
     "en": "to flush (the toilet)",
     "ar": "يسحب سيفون المرحاض",
-    "fr": "tirer la chasse d'eau"
+    "fr": "tirer la chasse d'eau",
+    "zinnen": [
+      "nqp0742p"
+    ]
   },
   {
     "nl": "gedateerd",
     "type": "adj",
     "def": "iets wat gedateerd is, past niet meer bij deze tijd",
-    "syn": ["verouderd", "ouderwets"],
+    "syn": [
+      "verouderd",
+      "ouderwets"
+    ],
     "tr": "modası geçmiş",
     "en": "dated, outdated",
     "ar": "عتيق الطراز، متجاوَز",
-    "fr": "démodé, daté"
+    "fr": "démodé, daté",
+    "zinnen": [
+      "heea8wlx"
+    ]
   },
   {
     "nl": "beddengoed",
@@ -257,7 +344,10 @@
     "tr": "yatak takımı",
     "en": "bedding, bed linen",
     "ar": "أغطية السرير، مفروشات",
-    "fr": "literie"
+    "fr": "literie",
+    "zinnen": [
+      "iobicqwr"
+    ]
   },
   {
     "nl": "interieur",
@@ -267,7 +357,10 @@
     "tr": "iç mekân, iç dekorasyon",
     "en": "interior, furnishings",
     "ar": "الديكور الداخلي، التأثيث",
-    "fr": "intérieur, aménagement"
+    "fr": "intérieur, aménagement",
+    "zinnen": [
+      "heea8wlx"
+    ]
   },
   {
     "nl": "minpunt",
@@ -277,7 +370,10 @@
     "tr": "eksi yön, dezavantaj",
     "en": "downside, drawback",
     "ar": "نقطة سلبية، عيب",
-    "fr": "point négatif, inconvénient"
+    "fr": "point négatif, inconvénient",
+    "zinnen": [
+      "zgtsm5be"
+    ]
   },
   {
     "nl": "monument",
@@ -287,7 +383,10 @@
     "tr": "anıt",
     "en": "monument",
     "ar": "نصب تذكاري",
-    "fr": "monument"
+    "fr": "monument",
+    "zinnen": [
+      "g5f1b3tv"
+    ]
   },
   {
     "nl": "pluspunt",
@@ -297,7 +396,10 @@
     "tr": "artı yön, avantaj",
     "en": "plus, advantage",
     "ar": "نقطة إيجابية، ميزة",
-    "fr": "point positif, avantage"
+    "fr": "point positif, avantage",
+    "zinnen": [
+      "3w32dktm"
+    ]
   },
   {
     "nl": "standbeeld",
@@ -307,7 +409,10 @@
     "tr": "heykel (anıt)",
     "en": "statue",
     "ar": "تمثال",
-    "fr": "statue"
+    "fr": "statue",
+    "zinnen": [
+      "fhnzu2k8"
+    ]
   },
   {
     "nl": "kieskeurig",
@@ -316,7 +421,10 @@
     "tr": "seçici, müşkülpesent",
     "en": "picky, fussy",
     "ar": "انتقائي، صعب الإرضاء",
-    "fr": "difficile, exigeant"
+    "fr": "difficile, exigeant",
+    "zinnen": [
+      "xawllpdm"
+    ]
   },
   {
     "nl": "qua",
@@ -325,7 +433,10 @@
     "tr": "bakımından, açısından",
     "en": "in terms of, as regards",
     "ar": "من حيث، فيما يخص",
-    "fr": "en termes de, quant à"
+    "fr": "en termes de, quant à",
+    "zinnen": [
+      "f2xzxnhw"
+    ]
   },
   {
     "nl": "renoveren",
@@ -336,7 +447,10 @@
     "tr": "yenilemek, restore etmek",
     "en": "to renovate",
     "ar": "يجدّد، يرمّم",
-    "fr": "rénover"
+    "fr": "rénover",
+    "zinnen": [
+      "incxsncn"
+    ]
   },
   {
     "nl": "zich oriënteren",
@@ -347,7 +461,10 @@
     "tr": "araştırıp bilgi edinmek",
     "en": "to orient oneself, to gather information",
     "ar": "يستطلع، يجمع المعلومات قبل الاختيار",
-    "fr": "se renseigner, s'orienter"
+    "fr": "se renseigner, s'orienter",
+    "zinnen": [
+      "mv16c8v9"
+    ]
   },
   {
     "nl": "aantreffen",
@@ -358,7 +475,10 @@
     "tr": "rastlamak, bulmak",
     "en": "to come across, to encounter",
     "ar": "يصادف، يعثر على",
-    "fr": "trouver, rencontrer"
+    "fr": "trouver, rencontrer",
+    "zinnen": [
+      "z7xw2ivs"
+    ]
   },
   {
     "nl": "afkomstig",
@@ -367,7 +487,10 @@
     "tr": "kökenli, -den gelen",
     "en": "originating from, coming from",
     "ar": "قادم من، أصله من",
-    "fr": "originaire de, provenant de"
+    "fr": "originaire de, provenant de",
+    "zinnen": [
+      "67zlzbuv"
+    ]
   },
   {
     "nl": "afpakken",
@@ -375,11 +498,16 @@
     "perfectum": "afgepakt",
     "imperfectum": "pakte af",
     "def": "van een ander nemen",
-    "syn": ["afnemen"],
+    "syn": [
+      "afnemen"
+    ],
     "tr": "elinden almak",
     "en": "to take away (from someone)",
     "ar": "ينتزع من، يأخذ عنوة",
-    "fr": "prendre, arracher (à quelqu'un)"
+    "fr": "prendre, arracher (à quelqu'un)",
+    "zinnen": [
+      "dewnlgj1"
+    ]
   },
   {
     "nl": "confronteren",
@@ -390,7 +518,10 @@
     "tr": "yüzleştirmek",
     "en": "to confront",
     "ar": "يواجه، يجابه",
-    "fr": "confronter"
+    "fr": "confronter",
+    "zinnen": [
+      "nfnli5xn"
+    ]
   },
   {
     "nl": "arbeider",
@@ -400,7 +531,10 @@
     "tr": "işçi",
     "en": "worker, labourer",
     "ar": "عامل",
-    "fr": "ouvrier"
+    "fr": "ouvrier",
+    "zinnen": [
+      "1qh01s2j"
+    ]
   },
   {
     "nl": "arbeidskracht",
@@ -410,18 +544,26 @@
     "tr": "işgücü, çalışan eleman",
     "en": "workforce, worker",
     "ar": "قوة عاملة، يد عاملة",
-    "fr": "main-d'œuvre"
+    "fr": "main-d'œuvre",
+    "zinnen": [
+      "lrc927m8"
+    ]
   },
   {
     "nl": "categorie",
     "article": "de",
     "type": "noun",
     "def": "elk van de soorten of groepen waarin iets verdeeld wordt",
-    "syn": ["de klasse"],
+    "syn": [
+      "de klasse"
+    ],
     "tr": "kategori",
     "en": "category",
     "ar": "فئة، صنف",
-    "fr": "catégorie"
+    "fr": "catégorie",
+    "zinnen": [
+      "p6o7mbya"
+    ]
   },
   {
     "nl": "mensheid",
@@ -431,18 +573,26 @@
     "tr": "insanlık",
     "en": "humanity, mankind",
     "ar": "البشرية",
-    "fr": "humanité"
+    "fr": "humanité",
+    "zinnen": [
+      "7s6jnq1j"
+    ]
   },
   {
     "nl": "schatting",
     "article": "de",
     "type": "noun",
     "def": "de keer dat iets geschat wordt",
-    "syn": ["de raming"],
+    "syn": [
+      "de raming"
+    ],
     "tr": "tahmin (sayısal)",
     "en": "estimate",
     "ar": "تقدير",
-    "fr": "estimation"
+    "fr": "estimation",
+    "zinnen": [
+      "o4rjva5s"
+    ]
   },
   {
     "nl": "stroom",
@@ -452,7 +602,10 @@
     "tr": "akın, sel (mecazi)",
     "en": "stream, flood (large quantity)",
     "ar": "تدفق، سيل (كمية كبيرة)",
-    "fr": "flot, afflux"
+    "fr": "flot, afflux",
+    "zinnen": [
+      "4cr9zx1n"
+    ]
   },
   {
     "nl": "verdeeldheid",
@@ -462,7 +615,10 @@
     "tr": "görüş ayrılığı, bölünmüşlük",
     "en": "division, disagreement",
     "ar": "انقسام، تباين في الآراء",
-    "fr": "division, désaccord"
+    "fr": "division, désaccord",
+    "zinnen": [
+      "s4fvlonc"
+    ]
   },
   {
     "nl": "voorouder",
@@ -472,29 +628,42 @@
     "tr": "ata, cet",
     "en": "ancestor",
     "ar": "سلف، جدّ",
-    "fr": "ancêtre"
+    "fr": "ancêtre",
+    "zinnen": [
+      "sjh5o19w"
+    ]
   },
   {
     "nl": "vreemdeling",
     "article": "de",
     "type": "noun",
     "def": "iemand die uit een ander land of uit een ander gebied komt",
-    "syn": ["de vreemde"],
+    "syn": [
+      "de vreemde"
+    ],
     "tr": "yabancı (başka ülkeden)",
     "en": "foreigner",
     "ar": "أجنبي، غريب عن البلد",
-    "fr": "étranger (d'un autre pays)"
+    "fr": "étranger (d'un autre pays)",
+    "zinnen": [
+      "svlmnmqp"
+    ]
   },
   {
     "nl": "weerstand",
     "article": "de",
     "type": "noun",
     "def": "het gedrag waarmee je probeert te voorkomen dat er iets gebeurt wat je niet wilt",
-    "syn": ["het verzet"],
+    "syn": [
+      "het verzet"
+    ],
     "tr": "direniş, karşı koyma",
     "en": "resistance",
     "ar": "مقاومة",
-    "fr": "résistance"
+    "fr": "résistance",
+    "zinnen": [
+      "yuocvm4y"
+    ]
   },
   {
     "nl": "welvaart",
@@ -504,7 +673,10 @@
     "tr": "refah",
     "en": "prosperity, welfare",
     "ar": "الرخاء، الازدهار",
-    "fr": "prospérité"
+    "fr": "prospérité",
+    "zinnen": [
+      "8qx1h1xt"
+    ]
   },
   {
     "nl": "wetgeving",
@@ -514,7 +686,10 @@
     "tr": "yasama, mevzuat",
     "en": "legislation",
     "ar": "التشريع",
-    "fr": "législation"
+    "fr": "législation",
+    "zinnen": [
+      "dnmef32z"
+    ]
   },
   {
     "nl": "emigreren",
@@ -525,7 +700,10 @@
     "tr": "göç etmek (ülkeden ayrılmak)",
     "en": "to emigrate",
     "ar": "يهاجر (يغادر بلده)",
-    "fr": "émigrer"
+    "fr": "émigrer",
+    "zinnen": [
+      "idzekqnh"
+    ]
   },
   {
     "nl": "gunstig",
@@ -534,7 +712,10 @@
     "tr": "elverişli, avantajlı",
     "en": "favourable",
     "ar": "مؤاتٍ، ملائم",
-    "fr": "favorable, avantageux"
+    "fr": "favorable, avantageux",
+    "zinnen": [
+      "adhrjrvw"
+    ]
   },
   {
     "nl": "merendeel",
@@ -544,7 +725,10 @@
     "tr": "çoğunluk, büyük kısım",
     "en": "the majority, most part",
     "ar": "الغالبية، الجزء الأكبر",
-    "fr": "la majorité, la plupart"
+    "fr": "la majorité, la plupart",
+    "zinnen": [
+      "ix7k4xbn"
+    ]
   },
   {
     "nl": "verblijf",
@@ -554,7 +738,10 @@
     "tr": "kalış, ikamet",
     "en": "stay, residence",
     "ar": "الإقامة، المكوث",
-    "fr": "séjour"
+    "fr": "séjour",
+    "zinnen": [
+      "4gwim1by"
+    ]
   },
   {
     "nl": "inzien",
@@ -565,7 +752,10 @@
     "tr": "farkına varmak, kavramak",
     "en": "to realise, to come to see",
     "ar": "يدرك، يعي",
-    "fr": "se rendre compte, comprendre"
+    "fr": "se rendre compte, comprendre",
+    "zinnen": [
+      "lr2mtz7c"
+    ]
   },
   {
     "nl": "langzaamaan",
@@ -574,7 +764,10 @@
     "tr": "yavaş yavaş, ağır ağır",
     "en": "gradually, take it easy",
     "ar": "على مهل، تدريجياً",
-    "fr": "doucement, peu à peu"
+    "fr": "doucement, peu à peu",
+    "zinnen": [
+      "extbq8tq"
+    ]
   },
   {
     "nl": "migreren",
@@ -585,7 +778,10 @@
     "tr": "göç etmek",
     "en": "to migrate",
     "ar": "يهاجر",
-    "fr": "migrer"
+    "fr": "migrer",
+    "zinnen": [
+      "puaptv8h"
+    ]
   },
   {
     "nl": "onderling",
@@ -594,17 +790,25 @@
     "tr": "karşılıklı, aralarındaki",
     "en": "mutual, among themselves",
     "ar": "متبادل، فيما بينهم",
-    "fr": "mutuel, entre eux"
+    "fr": "mutuel, entre eux",
+    "zinnen": [
+      "n66ww5x2"
+    ]
   },
   {
     "nl": "permanent",
     "type": "adj",
     "def": "iets wat permanent is, is er voor altijd (tegenstelling: tijdelijk)",
-    "syn": ["blijvend"],
+    "syn": [
+      "blijvend"
+    ],
     "tr": "kalıcı, sürekli",
     "en": "permanent",
     "ar": "دائم",
-    "fr": "permanent"
+    "fr": "permanent",
+    "zinnen": [
+      "hb45khwr"
+    ]
   },
   {
     "nl": "smakelijk",
@@ -613,7 +817,10 @@
     "tr": "lezzetli",
     "en": "tasty",
     "ar": "شهيّ، لذيذ",
-    "fr": "savoureux"
+    "fr": "savoureux",
+    "zinnen": [
+      "5b703mdh"
+    ]
   },
   {
     "nl": "stagneren",
@@ -624,7 +831,10 @@
     "tr": "durgunlaşmak, tıkanmak",
     "en": "to stagnate, to come to a standstill",
     "ar": "يتوقف، يركد",
-    "fr": "stagner"
+    "fr": "stagner",
+    "zinnen": [
+      "jsf2i14o"
+    ]
   },
   {
     "nl": "tegenhouden",
@@ -632,21 +842,31 @@
     "perfectum": "tegengehouden",
     "imperfectum": "hield tegen",
     "def": "zorgen dat iemand of iets niet verder gaat of niet begint",
-    "syn": ["stoppen"],
+    "syn": [
+      "stoppen"
+    ],
     "tr": "engellemek, durdurmak",
     "en": "to stop, to hold back",
     "ar": "يوقف، يمنع",
-    "fr": "arrêter, retenir"
+    "fr": "arrêter, retenir",
+    "zinnen": [
+      "pm18mybh"
+    ]
   },
   {
     "nl": "tevens",
     "type": "adv",
     "def": "ook",
-    "syn": ["eveneens"],
+    "syn": [
+      "eveneens"
+    ],
     "tr": "ayrıca, aynı zamanda",
     "en": "also, at the same time",
     "ar": "أيضاً، كذلك",
-    "fr": "également, en outre"
+    "fr": "également, en outre",
+    "zinnen": [
+      "4jcxrpbc"
+    ]
   },
   {
     "nl": "teweegbrengen",
@@ -657,7 +877,10 @@
     "tr": "yol açmak, neden olmak",
     "en": "to bring about, to cause",
     "ar": "يُحدِث، يتسبب في",
-    "fr": "provoquer, engendrer"
+    "fr": "provoquer, engendrer",
+    "zinnen": [
+      "n9zz69ue"
+    ]
   },
   {
     "nl": "universeel",
@@ -666,7 +889,10 @@
     "tr": "evrensel",
     "en": "universal",
     "ar": "عالمي، شامل",
-    "fr": "universel"
+    "fr": "universel",
+    "zinnen": [
+      "24qik860"
+    ]
   },
   {
     "nl": "verenigen",
@@ -674,11 +900,16 @@
     "perfectum": "verenigd",
     "imperfectum": "verenigde",
     "def": "bij elkaar brengen",
-    "syn": ["verbinden"],
+    "syn": [
+      "verbinden"
+    ],
     "tr": "birleştirmek",
     "en": "to unite, to bring together",
     "ar": "يوحّد، يجمع",
-    "fr": "unir, réunir"
+    "fr": "unir, réunir",
+    "zinnen": [
+      "nb8hms98"
+    ]
   },
   {
     "nl": "wereldwijd",
@@ -687,7 +918,10 @@
     "tr": "dünya çapında, küresel",
     "en": "worldwide, global",
     "ar": "عالمي، على مستوى العالم",
-    "fr": "mondial"
+    "fr": "mondial",
+    "zinnen": [
+      "5usypfb2"
+    ]
   },
   {
     "nl": "aangenaam",
@@ -696,17 +930,25 @@
     "tr": "hoş, keyifli",
     "en": "pleasant",
     "ar": "ممتع، لطيف",
-    "fr": "agréable"
+    "fr": "agréable",
+    "zinnen": [
+      "veuoudoi"
+    ]
   },
   {
     "nl": "authentiek",
     "type": "adj",
     "def": "echt; oorspronkelijk",
-    "syn": ["origineel"],
+    "syn": [
+      "origineel"
+    ],
     "tr": "otantik, özgün",
     "en": "authentic, genuine",
     "ar": "أصيل، حقيقي",
-    "fr": "authentique"
+    "fr": "authentique",
+    "zinnen": [
+      "4dxax7vq"
+    ]
   },
   {
     "nl": "bewerken",
@@ -717,7 +959,10 @@
     "tr": "işlemek, üzerinde değişiklik yapmak",
     "en": "to process, to edit",
     "ar": "يعالج، يحرّر (يعدّل)",
-    "fr": "traiter, retravailler"
+    "fr": "traiter, retravailler",
+    "zinnen": [
+      "exxi57su"
+    ]
   },
   {
     "nl": "certificeren",
@@ -728,7 +973,10 @@
     "tr": "sertifikalandırmak",
     "en": "to certify",
     "ar": "يمنح شهادة اعتماد",
-    "fr": "certifier"
+    "fr": "certifier",
+    "zinnen": [
+      "79avck4w"
+    ]
   },
   {
     "nl": "benaming",
@@ -738,18 +986,26 @@
     "tr": "adlandırma, isimlendirme",
     "en": "name, designation",
     "ar": "تسمية",
-    "fr": "appellation, dénomination"
+    "fr": "appellation, dénomination",
+    "zinnen": [
+      "itsb4t2d"
+    ]
   },
   {
     "nl": "lekkernij",
     "article": "de",
     "type": "noun",
     "def": "iets dat je erg lekker vindt",
-    "syn": ["de delicatesse"],
+    "syn": [
+      "de delicatesse"
+    ],
     "tr": "lezzet, nefis yiyecek",
     "en": "delicacy, treat",
     "ar": "طعام شهي، أكلة فاخرة",
-    "fr": "friandise, gourmandise"
+    "fr": "friandise, gourmandise",
+    "zinnen": [
+      "vprpkd6n"
+    ]
   },
   {
     "nl": "liefhebber",
@@ -759,7 +1015,10 @@
     "tr": "meraklı, hayran",
     "en": "enthusiast, lover (of something)",
     "ar": "هاوٍ، مُحبّ لشيء",
-    "fr": "amateur, passionné"
+    "fr": "amateur, passionné",
+    "zinnen": [
+      "r2sp0nfm"
+    ]
   },
   {
     "nl": "monnik",
@@ -769,7 +1028,10 @@
     "tr": "keşiş",
     "en": "monk",
     "ar": "راهب",
-    "fr": "moine"
+    "fr": "moine",
+    "zinnen": [
+      "kh9ha4wy"
+    ]
   },
   {
     "nl": "plantage",
@@ -779,7 +1041,10 @@
     "tr": "plantasyon, tarım çiftliği",
     "en": "plantation",
     "ar": "مزرعة استوائية",
-    "fr": "plantation"
+    "fr": "plantation",
+    "zinnen": [
+      "vwxvvays"
+    ]
   },
   {
     "nl": "producent",
@@ -789,7 +1054,10 @@
     "tr": "üretici",
     "en": "producer, manufacturer",
     "ar": "منتج، صانع",
-    "fr": "producteur, fabricant"
+    "fr": "producteur, fabricant",
+    "zinnen": [
+      "lwxg1rjh"
+    ]
   },
   {
     "nl": "selectie",
@@ -799,18 +1067,26 @@
     "tr": "seçki, seçilmişler",
     "en": "selection",
     "ar": "مجموعة مختارة، انتقاء",
-    "fr": "sélection"
+    "fr": "sélection",
+    "zinnen": [
+      "ai1qtrw8"
+    ]
   },
   {
     "nl": "slok",
     "article": "de",
     "type": "noun",
     "def": "een hoeveelheid vloeistof die je bij het drinken in één keer in je mond neemt",
-    "syn": ["de teug"],
+    "syn": [
+      "de teug"
+    ],
     "tr": "yudum",
     "en": "sip, gulp",
     "ar": "رشفة، جرعة",
-    "fr": "gorgée"
+    "fr": "gorgée",
+    "zinnen": [
+      "rk8s4t0t"
+    ]
   },
   {
     "nl": "vulkaan",
@@ -820,7 +1096,10 @@
     "tr": "yanardağ",
     "en": "volcano",
     "ar": "بركان",
-    "fr": "volcan"
+    "fr": "volcan",
+    "zinnen": [
+      "7yize4de"
+    ]
   },
   {
     "nl": "exclusief",
@@ -829,7 +1108,10 @@
     "tr": "seçkin, özel (herkese açık olmayan)",
     "en": "exclusive",
     "ar": "حصري، خاص بقلة",
-    "fr": "exclusif"
+    "fr": "exclusif",
+    "zinnen": [
+      "ijuhub7j"
+    ]
   },
   {
     "nl": "exporteren",
@@ -837,22 +1119,32 @@
     "perfectum": "geëxporteerd",
     "imperfectum": "exporteerde",
     "def": "verkopen aan het buitenland (tegenstelling: importeren)",
-    "syn": ["uitvoeren"],
+    "syn": [
+      "uitvoeren"
+    ],
     "tr": "ihraç etmek",
     "en": "to export",
     "ar": "يصدّر",
-    "fr": "exporter"
+    "fr": "exporter",
+    "zinnen": [
+      "venblxzq"
+    ]
   },
   {
     "nl": "assortiment",
     "article": "het",
     "type": "noun",
     "def": "de verschillende producten in een winkel",
-    "syn": ["de sortering"],
+    "syn": [
+      "de sortering"
+    ],
     "tr": "ürün yelpazesi, çeşit",
     "en": "assortment, product range",
     "ar": "تشكيلة المنتجات",
-    "fr": "assortiment, gamme"
+    "fr": "assortiment, gamme",
+    "zinnen": [
+      "elz4g6rb"
+    ]
   },
   {
     "nl": "keurmerk",
@@ -862,7 +1154,10 @@
     "tr": "kalite işareti, onay damgası",
     "en": "quality mark, seal of approval",
     "ar": "علامة جودة، ختم اعتماد",
-    "fr": "label de qualité"
+    "fr": "label de qualité",
+    "zinnen": [
+      "7s0hxrzd"
+    ]
   },
   {
     "nl": "perfectionisme",
@@ -872,7 +1167,10 @@
     "tr": "mükemmeliyetçilik",
     "en": "perfectionism",
     "ar": "الكمالية، السعي للكمال",
-    "fr": "perfectionnisme"
+    "fr": "perfectionnisme",
+    "zinnen": [
+      "j0hmrt2k"
+    ]
   },
   {
     "nl": "hoogwaardig",
@@ -881,7 +1179,10 @@
     "tr": "yüksek kaliteli",
     "en": "high-quality",
     "ar": "عالي الجودة",
-    "fr": "de haute qualité"
+    "fr": "de haute qualité",
+    "zinnen": [
+      "2qc8jhwb"
+    ]
   },
   {
     "nl": "introduceren",
@@ -892,7 +1193,10 @@
     "tr": "tanıtmak, piyasaya sürmek",
     "en": "to introduce (something new)",
     "ar": "يقدّم، يطرح شيئاً جديداً",
-    "fr": "introduire, lancer"
+    "fr": "introduire, lancer",
+    "zinnen": [
+      "pz5h1orx"
+    ]
   },
   {
     "nl": "nuttigen",
@@ -900,11 +1204,16 @@
     "perfectum": "genuttigd",
     "imperfectum": "nuttigde",
     "def": "eten of drinken",
-    "syn": ["consumeren"],
+    "syn": [
+      "consumeren"
+    ],
     "tr": "tüketmek (yiyip içmek)",
     "en": "to consume (food or drink)",
     "ar": "يتناول (طعاماً أو شراباً)",
-    "fr": "consommer (manger ou boire)"
+    "fr": "consommer (manger ou boire)",
+    "zinnen": [
+      "7puk0mjx"
+    ]
   },
   {
     "nl": "plaatsnemen",
@@ -915,7 +1224,10 @@
     "tr": "yer almak, oturmak",
     "en": "to take a seat",
     "ar": "يجلس، يأخذ مقعده",
-    "fr": "prendre place, s'asseoir"
+    "fr": "prendre place, s'asseoir",
+    "zinnen": [
+      "jvo05023"
+    ]
   },
   {
     "nl": "plukken",
@@ -926,17 +1238,25 @@
     "tr": "koparmak, toplamak (meyve/çiçek)",
     "en": "to pick (flowers, fruit)",
     "ar": "يقطف",
-    "fr": "cueillir"
+    "fr": "cueillir",
+    "zinnen": [
+      "f9336483"
+    ]
   },
   {
     "nl": "rechtstreeks",
     "type": "adj",
     "def": "iets wat rechtstreeks gebeurt, gebeurt via de kortste, snelste weg",
-    "syn": ["direct"],
+    "syn": [
+      "direct"
+    ],
     "tr": "doğrudan, direkt",
     "en": "direct, straight",
     "ar": "مباشر",
-    "fr": "direct"
+    "fr": "direct",
+    "zinnen": [
+      "8pbpqvmv"
+    ]
   },
   {
     "nl": "rondom",
@@ -945,7 +1265,10 @@
     "tr": "etrafında, çevresinde",
     "en": "around, all around",
     "ar": "حول، من كل الجهات",
-    "fr": "autour de"
+    "fr": "autour de",
+    "zinnen": [
+      "xyundp7c"
+    ]
   },
   {
     "nl": "runnen",
@@ -956,7 +1279,10 @@
     "tr": "işletmek, yönetmek",
     "en": "to run (a business)",
     "ar": "يدير (عملاً)",
-    "fr": "gérer, diriger"
+    "fr": "gérer, diriger",
+    "zinnen": [
+      "upl0qhjh"
+    ]
   },
   {
     "nl": "uiterst",
@@ -965,7 +1291,10 @@
     "tr": "son derece",
     "en": "extremely",
     "ar": "للغاية، إلى أقصى حد",
-    "fr": "extrêmement"
+    "fr": "extrêmement",
+    "zinnen": [
+      "f2xzxnhw"
+    ]
   },
   {
     "nl": "verbouwen",
@@ -976,7 +1305,10 @@
     "tr": "yetiştirmek (tarım)",
     "en": "to grow, to cultivate (crops)",
     "ar": "يزرع، يستنبت",
-    "fr": "cultiver"
+    "fr": "cultiver",
+    "zinnen": [
+      "izs50h16"
+    ]
   },
   {
     "nl": "verkrijgbaar",
@@ -985,7 +1317,10 @@
     "tr": "temin edilebilir, satışta",
     "en": "available, obtainable",
     "ar": "متوفر، يمكن الحصول عليه",
-    "fr": "disponible"
+    "fr": "disponible",
+    "zinnen": [
+      "833zewbi"
+    ]
   },
   {
     "nl": "verkrijgen",
@@ -996,7 +1331,10 @@
     "tr": "elde etmek",
     "en": "to obtain, to acquire",
     "ar": "يحصل على، يكتسب",
-    "fr": "obtenir, acquérir"
+    "fr": "obtenir, acquérir",
+    "zinnen": [
+      "w5e7qly7"
+    ]
   },
   {
     "nl": "versterken",
@@ -1004,11 +1342,16 @@
     "perfectum": "versterkt",
     "imperfectum": "versterkte",
     "def": "sterker maken",
-    "syn": ["verstevigen"],
+    "syn": [
+      "verstevigen"
+    ],
     "tr": "güçlendirmek",
     "en": "to strengthen, to reinforce",
     "ar": "يقوّي، يعزّز",
-    "fr": "renforcer"
+    "fr": "renforcer",
+    "zinnen": [
+      "dq2kot2a"
+    ]
   },
   {
     "nl": "vruchtbaar",
@@ -1017,7 +1360,10 @@
     "tr": "verimli, bereketli",
     "en": "fertile, fruitful",
     "ar": "خصب، مثمر",
-    "fr": "fertile, fructueux"
+    "fr": "fertile, fructueux",
+    "zinnen": [
+      "578azpwo"
+    ]
   },
   {
     "nl": "zich onderscheiden",
@@ -1028,6 +1374,9 @@
     "tr": "ayrışmak, fark yaratmak",
     "en": "to stand out, to distinguish oneself",
     "ar": "يتميّز عن غيره",
-    "fr": "se distinguer, se démarquer"
+    "fr": "se distinguer, se démarquer",
+    "zinnen": [
+      "2qc8jhwb"
+    ]
   }
 ]

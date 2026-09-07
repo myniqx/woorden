@@ -6,7 +6,10 @@
     "tr": "dokunaklı, sarsıcı",
     "en": "moving, poignant",
     "ar": "مؤثّر، يهزّ المشاعر",
-    "fr": "poignant, bouleversant"
+    "fr": "poignant, bouleversant",
+    "zinnen": [
+      "y9c01c5t"
+    ]
   },
   {
     "nl": "bedrijven",
@@ -17,7 +20,10 @@
     "tr": "yapmak, icra etmek",
     "en": "to practise, to carry out (an activity)",
     "ar": "يمارس، يقوم بـ",
-    "fr": "pratiquer, exercer"
+    "fr": "pratiquer, exercer",
+    "zinnen": [
+      "7v25yc1f"
+    ]
   },
   {
     "nl": "beschrijvend",
@@ -26,7 +32,10 @@
     "tr": "betimleyici, tasvir edici",
     "en": "descriptive",
     "ar": "وصفي",
-    "fr": "descriptif"
+    "fr": "descriptif",
+    "zinnen": [
+      "gbwrhahp"
+    ]
   },
   {
     "nl": "bespreekbaar",
@@ -35,7 +44,10 @@
     "tr": "görüşülebilir, tartışmaya açık",
     "en": "open to discussion, negotiable",
     "ar": "قابل للنقاش",
-    "fr": "négociable, discutable"
+    "fr": "négociable, discutable",
+    "zinnen": [
+      "7zg4tp55"
+    ]
   },
   {
     "nl": "bijblijven",
@@ -46,7 +58,10 @@
     "tr": "akılda kalmak",
     "en": "to stick in one's memory",
     "ar": "يعلق في الذاكرة",
-    "fr": "rester en mémoire"
+    "fr": "rester en mémoire",
+    "zinnen": [
+      "4z4byw6g"
+    ]
   },
   {
     "nl": "bundel",
@@ -56,7 +71,10 @@
     "tr": "derleme, seçki",
     "en": "anthology, collection (of texts)",
     "ar": "مجموعة نصوص، ديوان",
-    "fr": "recueil"
+    "fr": "recueil",
+    "zinnen": [
+      "glrntfza"
+    ]
   },
   {
     "nl": "dichter",
@@ -66,29 +84,42 @@
     "tr": "şair",
     "en": "poet",
     "ar": "شاعر",
-    "fr": "poète"
+    "fr": "poète",
+    "zinnen": [
+      "z4swqgsb"
+    ]
   },
   {
     "nl": "editie",
     "article": "de",
     "type": "noun",
     "def": "een bepaalde druk van bijv. een boek of een krant",
-    "syn": ["de uitgave"],
+    "syn": [
+      "de uitgave"
+    ],
     "tr": "baskı, sayı (yayın)",
     "en": "edition",
     "ar": "طبعة، إصدار",
-    "fr": "édition"
+    "fr": "édition",
+    "zinnen": [
+      "e3yziajs"
+    ]
   },
   {
     "nl": "inspiratie",
     "article": "de",
     "type": "noun",
     "def": "de kracht om nieuwe ideeën te krijgen",
-    "syn": ["de bezieling"],
+    "syn": [
+      "de bezieling"
+    ],
     "tr": "ilham",
     "en": "inspiration",
     "ar": "إلهام",
-    "fr": "inspiration"
+    "fr": "inspiration",
+    "zinnen": [
+      "imt2ut5b"
+    ]
   },
   {
     "nl": "literatuur",
@@ -98,7 +129,10 @@
     "tr": "edebiyat",
     "en": "literature",
     "ar": "الأدب",
-    "fr": "littérature"
+    "fr": "littérature",
+    "zinnen": [
+      "pfsoujyf"
+    ]
   },
   {
     "nl": "observator",
@@ -108,7 +142,10 @@
     "tr": "gözlemci",
     "en": "observer",
     "ar": "مراقب، ملاحِظ",
-    "fr": "observateur"
+    "fr": "observateur",
+    "zinnen": [
+      "5119mmm2"
+    ]
   },
   {
     "nl": "overgave",
@@ -118,7 +155,10 @@
     "tr": "kendini verme, adanmışlık",
     "en": "devotion, abandon (full dedication)",
     "ar": "تفانٍ، انغماس كامل",
-    "fr": "dévouement, abandon (total)"
+    "fr": "dévouement, abandon (total)",
+    "zinnen": [
+      "1t3luz98"
+    ]
   },
   {
     "nl": "poëzie",
@@ -128,18 +168,26 @@
     "tr": "şiir (tür)",
     "en": "poetry",
     "ar": "الشعر",
-    "fr": "poésie"
+    "fr": "poésie",
+    "zinnen": [
+      "4dygxkcl"
+    ]
   },
   {
     "nl": "schilder",
     "article": "de",
     "type": "noun",
     "def": "iemand die schilderijen maakt",
-    "syn": ["de kunstschilder"],
+    "syn": [
+      "de kunstschilder"
+    ],
     "tr": "ressam",
     "en": "painter (artist)",
     "ar": "رسّام",
-    "fr": "peintre (artiste)"
+    "fr": "peintre (artiste)",
+    "zinnen": [
+      "4imfmfuf"
+    ]
   },
   {
     "nl": "tekening",
@@ -149,7 +197,10 @@
     "tr": "çizim, resim (karakalem)",
     "en": "drawing",
     "ar": "رسم (بالقلم)",
-    "fr": "dessin"
+    "fr": "dessin",
+    "zinnen": [
+      "l1oe3lt6"
+    ]
   },
   {
     "nl": "worsteling",
@@ -159,7 +210,10 @@
     "tr": "mücadele, çabalama",
     "en": "struggle",
     "ar": "صراع، كفاح شاقّ",
-    "fr": "lutte, combat intérieur"
+    "fr": "lutte, combat intérieur",
+    "zinnen": [
+      "l9jvheo0"
+    ]
   },
   {
     "nl": "ziel",
@@ -169,17 +223,25 @@
     "tr": "ruh",
     "en": "soul",
     "ar": "الروح",
-    "fr": "âme"
+    "fr": "âme",
+    "zinnen": [
+      "j1vtrfjr"
+    ]
   },
   {
     "nl": "deels",
     "type": "adv",
     "def": "voor een gedeelte",
-    "syn": ["gedeeltelijk"],
+    "syn": [
+      "gedeeltelijk"
+    ],
     "tr": "kısmen",
     "en": "partly",
     "ar": "جزئيًا",
-    "fr": "en partie"
+    "fr": "en partie",
+    "zinnen": [
+      "73t62n33"
+    ]
   },
   {
     "nl": "dwalen",
@@ -190,17 +252,25 @@
     "tr": "başıboş dolaşmak",
     "en": "to wander, to roam",
     "ar": "يتجوّل بلا هدف، يتيه",
-    "fr": "errer, vagabonder"
+    "fr": "errer, vagabonder",
+    "zinnen": [
+      "ntpuv8k5"
+    ]
   },
   {
     "nl": "fascinerend",
     "type": "adj",
     "def": "een persoon of een zaak die fascinerend is, is heel interessant",
-    "syn": ["boeiend"],
+    "syn": [
+      "boeiend"
+    ],
     "tr": "büyüleyici, çok ilgi çekici",
     "en": "fascinating",
     "ar": "آسر، ساحر الاهتمام",
-    "fr": "fascinant"
+    "fr": "fascinant",
+    "zinnen": [
+      "tyi9plho"
+    ]
   },
   {
     "nl": "gespecialiseerd",
@@ -209,7 +279,10 @@
     "tr": "uzmanlaşmış",
     "en": "specialized",
     "ar": "متخصّص",
-    "fr": "spécialisé"
+    "fr": "spécialisé",
+    "zinnen": [
+      "41mumjxb"
+    ]
   },
   {
     "nl": "debuut",
@@ -219,7 +292,10 @@
     "tr": "ilk eser, çıkış (debüt)",
     "en": "debut",
     "ar": "العمل الأول، الظهور الأول",
-    "fr": "début, premier ouvrage"
+    "fr": "début, premier ouvrage",
+    "zinnen": [
+      "itrnl5ld"
+    ]
   },
   {
     "nl": "hart",
@@ -229,7 +305,10 @@
     "tr": "kalp",
     "en": "heart",
     "ar": "القلب",
-    "fr": "cœur"
+    "fr": "cœur",
+    "zinnen": [
+      "chib0smv"
+    ]
   },
   {
     "nl": "kunstwerk",
@@ -239,7 +318,10 @@
     "tr": "sanat eseri",
     "en": "work of art",
     "ar": "عمل فني",
-    "fr": "œuvre d'art"
+    "fr": "œuvre d'art",
+    "zinnen": [
+      "92cdt8fy"
+    ]
   },
   {
     "nl": "inspireren",
@@ -250,7 +332,10 @@
     "tr": "ilham vermek",
     "en": "to inspire",
     "ar": "يُلهم",
-    "fr": "inspirer"
+    "fr": "inspirer",
+    "zinnen": [
+      "3vevkmn5"
+    ]
   },
   {
     "nl": "inspirerend",
@@ -259,7 +344,10 @@
     "tr": "ilham verici",
     "en": "inspiring",
     "ar": "مُلهِم",
-    "fr": "inspirant"
+    "fr": "inspirant",
+    "zinnen": [
+      "m8anmu08"
+    ]
   },
   {
     "nl": "kleurrijk",
@@ -268,7 +356,10 @@
     "tr": "renkli, rengârenk",
     "en": "colourful",
     "ar": "زاهي الألوان",
-    "fr": "coloré, haut en couleur"
+    "fr": "coloré, haut en couleur",
+    "zinnen": [
+      "pnywu7yp"
+    ]
   },
   {
     "nl": "leiden",
@@ -279,7 +370,10 @@
     "tr": "yönetmek, liderlik etmek",
     "en": "to lead, to head",
     "ar": "يقود، يرأس",
-    "fr": "diriger, mener"
+    "fr": "diriger, mener",
+    "zinnen": [
+      "ee0od0xr"
+    ]
   },
   {
     "nl": "symboliseren",
@@ -290,7 +384,10 @@
     "tr": "simgelemek, temsil etmek",
     "en": "to symbolize",
     "ar": "يرمز إلى",
-    "fr": "symboliser"
+    "fr": "symboliser",
+    "zinnen": [
+      "av9dagri"
+    ]
   },
   {
     "nl": "uiteenlopend",
@@ -299,7 +396,10 @@
     "tr": "çeşitli, birbirinden farklı",
     "en": "diverse, varying",
     "ar": "متباين، متنوّع",
-    "fr": "divers, variés"
+    "fr": "divers, variés",
+    "zinnen": [
+      "tpv8v2w8"
+    ]
   },
   {
     "nl": "worstelen",
@@ -310,7 +410,10 @@
     "tr": "boğuşmak, içsel mücadele vermek",
     "en": "to struggle (with sth)",
     "ar": "يصارع، يعاني من (أمر)",
-    "fr": "se débattre (avec qch)"
+    "fr": "se débattre (avec qch)",
+    "zinnen": [
+      "kse5h06t"
+    ]
   },
   {
     "nl": "activeren",
@@ -321,7 +424,10 @@
     "tr": "etkinleştirmek, aktive etmek",
     "en": "to activate",
     "ar": "يفعّل، ينشّط",
-    "fr": "activer"
+    "fr": "activer",
+    "zinnen": [
+      "57vaa5fp"
+    ]
   },
   {
     "nl": "baanbrekend",
@@ -330,7 +436,10 @@
     "tr": "çığır açan, öncü",
     "en": "groundbreaking, pioneering",
     "ar": "رائد، فاتح آفاق جديدة",
-    "fr": "révolutionnaire, novateur"
+    "fr": "révolutionnaire, novateur",
+    "zinnen": [
+      "wvtfvy63"
+    ]
   },
   {
     "nl": "bevorderen",
@@ -338,11 +447,16 @@
     "perfectum": "bevorderd",
     "imperfectum": "bevorderde",
     "def": "zorgen dat iets groter, beter enz. wordt",
-    "syn": ["verbeteren"],
+    "syn": [
+      "verbeteren"
+    ],
     "tr": "teşvik etmek, geliştirmek",
     "en": "to promote, to further",
     "ar": "يعزّز، ينهض بـ",
-    "fr": "favoriser, promouvoir"
+    "fr": "favoriser, promouvoir",
+    "zinnen": [
+      "zxj8sdhs"
+    ]
   },
   {
     "nl": "bevorderlijk",
@@ -351,18 +465,26 @@
     "tr": "yararlı, olumlu etkisi olan",
     "en": "conducive, beneficial",
     "ar": "مُفضٍ إلى الخير، نافع",
-    "fr": "bénéfique, propice"
+    "fr": "bénéfique, propice",
+    "zinnen": [
+      "5fo2h89d"
+    ]
   },
   {
     "nl": "cirkel",
     "article": "de",
     "type": "noun",
     "def": "de kring; de ring",
-    "syn": ["het rondje"],
+    "syn": [
+      "het rondje"
+    ],
     "tr": "daire, çember",
     "en": "circle",
     "ar": "دائرة",
-    "fr": "cercle"
+    "fr": "cercle",
+    "zinnen": [
+      "kosnmavr"
+    ]
   },
   {
     "nl": "cognitie",
@@ -372,18 +494,26 @@
     "tr": "biliş, kavrama yetisi",
     "en": "cognition",
     "ar": "الإدراك المعرفي",
-    "fr": "cognition"
+    "fr": "cognition",
+    "zinnen": [
+      "o07qcqeb"
+    ]
   },
   {
     "nl": "drijfveer",
     "article": "de",
     "type": "noun",
     "def": "de reden die iemand heeft om iets te doen",
-    "syn": ["het motief, de beweegreden"],
+    "syn": [
+      "het motief, de beweegreden"
+    ],
     "tr": "güdü, saik",
     "en": "motive, driving force",
     "ar": "دافع، محرّك",
-    "fr": "motivation, mobile"
+    "fr": "motivation, mobile",
+    "zinnen": [
+      "gighkajz"
+    ]
   },
   {
     "nl": "drukpers",
@@ -393,7 +523,10 @@
     "tr": "matbaa makinesi",
     "en": "printing press",
     "ar": "المطبعة (آلة الطباعة)",
-    "fr": "presse à imprimer"
+    "fr": "presse à imprimer",
+    "zinnen": [
+      "j0k8l6ht"
+    ]
   },
   {
     "nl": "empathie",
@@ -403,7 +536,10 @@
     "tr": "empati",
     "en": "empathy",
     "ar": "التعاطف الوجداني",
-    "fr": "empathie"
+    "fr": "empathie",
+    "zinnen": [
+      "l97r578s"
+    ]
   },
   {
     "nl": "fictie",
@@ -413,18 +549,26 @@
     "tr": "kurgu",
     "en": "fiction",
     "ar": "الخيال الأدبي",
-    "fr": "fiction"
+    "fr": "fiction",
+    "zinnen": [
+      "c976tegr"
+    ]
   },
   {
     "nl": "lol",
     "article": "de",
     "type": "noun",
     "def": "het plezier",
-    "syn": ["de pret"],
+    "syn": [
+      "de pret"
+    ],
     "tr": "eğlence, keyif",
     "en": "fun",
     "ar": "المرح، المتعة",
-    "fr": "amusement, rigolade"
+    "fr": "amusement, rigolade",
+    "zinnen": [
+      "253bdg4m"
+    ]
   },
   {
     "nl": "nieuwsgierigheid",
@@ -434,7 +578,10 @@
     "tr": "merak",
     "en": "curiosity",
     "ar": "الفضول",
-    "fr": "curiosité"
+    "fr": "curiosité",
+    "zinnen": [
+      "jxtrey7l"
+    ]
   },
   {
     "nl": "non-fictie",
@@ -444,7 +591,10 @@
     "tr": "kurgu dışı",
     "en": "non-fiction",
     "ar": "الأدب غير الخيالي",
-    "fr": "non-fiction"
+    "fr": "non-fiction",
+    "zinnen": [
+      "xl6gf8gy"
+    ]
   },
   {
     "nl": "uitgeverij",
@@ -454,18 +604,26 @@
     "tr": "yayınevi",
     "en": "publishing house",
     "ar": "دار نشر",
-    "fr": "maison d'édition"
+    "fr": "maison d'édition",
+    "zinnen": [
+      "9t1wa61e"
+    ]
   },
   {
     "nl": "verbeelding",
     "article": "de",
     "type": "noun",
     "def": "de mogelijkheid om je dingen voor te stellen die niet echt zijn",
-    "syn": ["de fantasie"],
+    "syn": [
+      "de fantasie"
+    ],
     "tr": "hayal gücü",
     "en": "imagination",
     "ar": "الخيال، المخيّلة",
-    "fr": "imagination"
+    "fr": "imagination",
+    "zinnen": [
+      "akvpnh0i"
+    ]
   },
   {
     "nl": "vondst",
@@ -475,7 +633,10 @@
     "tr": "buluş, keşif",
     "en": "find, discovery",
     "ar": "اكتشاف، لقية",
-    "fr": "trouvaille, découverte"
+    "fr": "trouvaille, découverte",
+    "zinnen": [
+      "90m30k13"
+    ]
   },
   {
     "nl": "empirisch",
@@ -484,17 +645,25 @@
     "tr": "ampirik, gözleme dayalı",
     "en": "empirical",
     "ar": "تجريبي (قائم على الملاحظة)",
-    "fr": "empirique"
+    "fr": "empirique",
+    "zinnen": [
+      "6h3msl5h"
+    ]
   },
   {
     "nl": "fysiek",
     "type": "adj",
     "def": "een fysiek probleem is een probleem met je lichaam (tegenstelling: psychisch, mentaal)",
-    "syn": ["lichamelijk"],
+    "syn": [
+      "lichamelijk"
+    ],
     "tr": "fiziksel, bedensel",
     "en": "physical (bodily)",
     "ar": "جسدي، بدني",
-    "fr": "physique (corporel)"
+    "fr": "physique (corporel)",
+    "zinnen": [
+      "o0o21x90"
+    ]
   },
   {
     "nl": "geletterd",
@@ -503,7 +672,10 @@
     "tr": "okuryazar",
     "en": "literate",
     "ar": "متعلّم القراءة والكتابة",
-    "fr": "alphabétisé, lettré"
+    "fr": "alphabétisé, lettré",
+    "zinnen": [
+      "7vaqqsqc"
+    ]
   },
   {
     "nl": "personage",
@@ -513,7 +685,10 @@
     "tr": "karakter (kitap, film)",
     "en": "character (in a story)",
     "ar": "شخصية (في رواية أو فيلم)",
-    "fr": "personnage"
+    "fr": "personnage",
+    "zinnen": [
+      "g8a59gp0"
+    ]
   },
   {
     "nl": "schrift",
@@ -523,7 +698,10 @@
     "tr": "yazı (alfabe sistemi)",
     "en": "script, writing system",
     "ar": "الكتابة، نظام الخط",
-    "fr": "écriture (système)"
+    "fr": "écriture (système)",
+    "zinnen": [
+      "pxtgqik8"
+    ]
   },
   {
     "nl": "stripverhaal",
@@ -533,7 +711,10 @@
     "tr": "çizgi roman",
     "en": "comic strip",
     "ar": "قصة مصوّرة",
-    "fr": "bande dessinée"
+    "fr": "bande dessinée",
+    "zinnen": [
+      "qz8svicy"
+    ]
   },
   {
     "nl": "vermogen",
@@ -543,7 +724,10 @@
     "tr": "yeti, kabiliyet",
     "en": "ability, capacity",
     "ar": "قدرة، ملكة",
-    "fr": "capacité, faculté"
+    "fr": "capacité, faculté",
+    "zinnen": [
+      "oxjvaoev"
+    ]
   },
   {
     "nl": "welzijn",
@@ -553,17 +737,25 @@
     "tr": "refah, iyi olma hâli",
     "en": "well-being, welfare",
     "ar": "الرفاه، العافية",
-    "fr": "bien-être"
+    "fr": "bien-être",
+    "zinnen": [
+      "2alwh5hx"
+    ]
   },
   {
     "nl": "nadrukkelijk",
     "type": "adj",
     "def": "als je iets nadrukkelijk zegt, zeg je het met nadruk",
-    "syn": ["expliciet"],
+    "syn": [
+      "expliciet"
+    ],
     "tr": "vurgulu, açıkça",
     "en": "emphatic, explicitly",
     "ar": "بتأكيد، صراحةً",
-    "fr": "appuyé, expressément"
+    "fr": "appuyé, expressément",
+    "zinnen": [
+      "q11biw32"
+    ]
   },
   {
     "nl": "oftewel",
@@ -572,7 +764,10 @@
     "tr": "yani, bir başka deyişle",
     "en": "or in other words",
     "ar": "أي، بعبارة أخرى",
-    "fr": "autrement dit, ou encore"
+    "fr": "autrement dit, ou encore",
+    "zinnen": [
+      "6qrlt1ka"
+    ]
   },
   {
     "nl": "omzetten",
@@ -580,11 +775,16 @@
     "perfectum": "omgezet",
     "imperfectum": "zette om",
     "def": "zo veranderen dat het iets anders wordt",
-    "syn": ["transformeren"],
+    "syn": [
+      "transformeren"
+    ],
     "tr": "dönüştürmek, çevirmek",
     "en": "to convert, to transform",
     "ar": "يحوّل، يبدّل",
-    "fr": "convertir, transformer"
+    "fr": "convertir, transformer",
+    "zinnen": [
+      "d75w92jp"
+    ]
   },
   {
     "nl": "optellen",
@@ -595,7 +795,10 @@
     "tr": "toplamak (matematik)",
     "en": "to add up",
     "ar": "يجمع (حسابيًا)",
-    "fr": "additionner"
+    "fr": "additionner",
+    "zinnen": [
+      "bl7c7xj5"
+    ]
   },
   {
     "nl": "prikkelen",
@@ -603,11 +806,16 @@
     "perfectum": "geprikkeld",
     "imperfectum": "prikkelde",
     "def": "zorgen dat iets gaat gebeuren",
-    "syn": ["aansporen, stimuleren"],
+    "syn": [
+      "aansporen, stimuleren"
+    ],
     "tr": "kışkırtmak, uyarmak (harekete geçirmek)",
     "en": "to stimulate, to spur on",
     "ar": "يحفّز، يستثير",
-    "fr": "stimuler, aiguillonner"
+    "fr": "stimuler, aiguillonner",
+    "zinnen": [
+      "f2w55ney"
+    ]
   },
   {
     "nl": "uitbrengen",
@@ -618,7 +826,10 @@
     "tr": "yayımlamak, piyasaya çıkarmak",
     "en": "to release, to publish",
     "ar": "يصدر، يطرح للبيع",
-    "fr": "sortir, publier"
+    "fr": "sortir, publier",
+    "zinnen": [
+      "d60dfqhi"
+    ]
   },
   {
     "nl": "uitgesproken",
@@ -627,7 +838,10 @@
     "tr": "belirgin, son derece",
     "en": "pronounced, decided (very marked)",
     "ar": "بارز، واضح جدًا",
-    "fr": "prononcé, marqué"
+    "fr": "prononcé, marqué",
+    "zinnen": [
+      "9whkk63t"
+    ]
   },
   {
     "nl": "uitwijzen",
@@ -638,7 +852,10 @@
     "tr": "göstermek, ortaya koymak (sonuç olarak)",
     "en": "to show, to reveal (as a conclusion)",
     "ar": "يُظهر، يبيّن (كنتيجة)",
-    "fr": "montrer, révéler (en conclusion)"
+    "fr": "montrer, révéler (en conclusion)",
+    "zinnen": [
+      "5aaa6rra"
+    ]
   },
   {
     "nl": "zorgwekkend",
@@ -647,7 +864,10 @@
     "tr": "endişe verici",
     "en": "worrying, alarming",
     "ar": "مقلق، مثير للقلق",
-    "fr": "inquiétant, préoccupant"
+    "fr": "inquiétant, préoccupant",
+    "zinnen": [
+      "27op1bck"
+    ]
   },
   {
     "nl": "aantrekken",
@@ -658,17 +878,25 @@
     "tr": "cezbetmek, çekici gelmek",
     "en": "to attract, to appeal to",
     "ar": "يجذب، يستهوي",
-    "fr": "attirer, séduire"
+    "fr": "attirer, séduire",
+    "zinnen": [
+      "8o6zl7kn"
+    ]
   },
   {
     "nl": "dapper",
     "type": "adj",
     "def": "iemand die dapper is, durft gevaarlijke dingen te doen",
-    "syn": ["moedig"],
+    "syn": [
+      "moedig"
+    ],
     "tr": "cesur, yiğit",
     "en": "brave, courageous",
     "ar": "شجاع",
-    "fr": "courageux, brave"
+    "fr": "courageux, brave",
+    "zinnen": [
+      "novs7j1k"
+    ]
   },
   {
     "nl": "actrice",
@@ -678,18 +906,26 @@
     "tr": "kadın oyuncu, aktris",
     "en": "actress",
     "ar": "ممثّلة",
-    "fr": "actrice"
+    "fr": "actrice",
+    "zinnen": [
+      "hqfeswym"
+    ]
   },
   {
     "nl": "geest",
     "article": "de",
     "type": "noun",
     "def": "het deel van de mens dat volgens gelovige mensen overblijft na je dood",
-    "syn": ["de ziel"],
+    "syn": [
+      "de ziel"
+    ],
     "tr": "ruh, tin",
     "en": "spirit",
     "ar": "الروح، النفس",
-    "fr": "esprit"
+    "fr": "esprit",
+    "zinnen": [
+      "b8yhip2q"
+    ]
   },
   {
     "nl": "hoofdrol",
@@ -699,7 +935,10 @@
     "tr": "başrol",
     "en": "leading role",
     "ar": "الدور الرئيسي، البطولة",
-    "fr": "rôle principal"
+    "fr": "rôle principal",
+    "zinnen": [
+      "hqfeswym"
+    ]
   },
   {
     "nl": "kam",
@@ -709,7 +948,10 @@
     "tr": "tarak",
     "en": "comb",
     "ar": "مشط",
-    "fr": "peigne"
+    "fr": "peigne",
+    "zinnen": [
+      "k69812oi"
+    ]
   },
   {
     "nl": "oorbel",
@@ -719,18 +961,26 @@
     "tr": "küpe",
     "en": "earring",
     "ar": "قرط",
-    "fr": "boucle d'oreille"
+    "fr": "boucle d'oreille",
+    "zinnen": [
+      "a8u74nge"
+    ]
   },
   {
     "nl": "recensie",
     "article": "de",
     "type": "noun",
     "def": "een artikel waarin iemand zijn of haar mening geeft over een boek, een film, een voorstelling enz.",
-    "syn": ["de bespreking"],
+    "syn": [
+      "de bespreking"
+    ],
     "tr": "eleştiri yazısı, inceleme",
     "en": "review (of a book, film)",
     "ar": "مراجعة نقدية",
-    "fr": "critique, recension"
+    "fr": "critique, recension",
+    "zinnen": [
+      "bobiog3t"
+    ]
   },
   {
     "nl": "regisseur",
@@ -740,18 +990,26 @@
     "tr": "yönetmen",
     "en": "director (film, theatre)",
     "ar": "مخرج",
-    "fr": "réalisateur, metteur en scène"
+    "fr": "réalisateur, metteur en scène",
+    "zinnen": [
+      "2bwqz21c"
+    ]
   },
   {
     "nl": "schoonheid",
     "article": "de",
     "type": "noun",
     "def": "het feit dat iemand of iets mooi is",
-    "syn": ["de pracht"],
+    "syn": [
+      "de pracht"
+    ],
     "tr": "güzellik",
     "en": "beauty",
     "ar": "الجمال",
-    "fr": "beauté"
+    "fr": "beauté",
+    "zinnen": [
+      "og24fjs3"
+    ]
   },
   {
     "nl": "slavernij",
@@ -761,7 +1019,10 @@
     "tr": "kölelik",
     "en": "slavery",
     "ar": "العبودية",
-    "fr": "esclavage"
+    "fr": "esclavage",
+    "zinnen": [
+      "znfo5ia2"
+    ]
   },
   {
     "nl": "strijder",
@@ -771,7 +1032,10 @@
     "tr": "savaşçı, mücadeleci",
     "en": "fighter, campaigner",
     "ar": "مقاتل، مناضل",
-    "fr": "combattant, militant"
+    "fr": "combattant, militant",
+    "zinnen": [
+      "ch2hg6dx"
+    ]
   },
   {
     "nl": "tegenpool",
@@ -781,7 +1045,10 @@
     "tr": "zıt kutup, karşıtı",
     "en": "opposite, antithesis",
     "ar": "النقيض، القطب المقابل",
-    "fr": "opposé, antipode"
+    "fr": "opposé, antipode",
+    "zinnen": [
+      "pnw9h0c0"
+    ]
   },
   {
     "nl": "verwarring",
@@ -791,7 +1058,10 @@
     "tr": "kafa karışıklığı, şaşkınlık",
     "en": "confusion",
     "ar": "ارتباك، تشوّش",
-    "fr": "confusion"
+    "fr": "confusion",
+    "zinnen": [
+      "5pzr6c49"
+    ]
   },
   {
     "nl": "zoektocht",
@@ -801,7 +1071,10 @@
     "tr": "arayış",
     "en": "quest, search",
     "ar": "رحلة بحث، سعي",
-    "fr": "quête, recherche"
+    "fr": "quête, recherche",
+    "zinnen": [
+      "f87zn72s"
+    ]
   },
   {
     "nl": "doorvertellen",
@@ -812,7 +1085,10 @@
     "tr": "başkasına aktarmak, yaymak (haber)",
     "en": "to pass on (a story), to tell others",
     "ar": "ينقل الخبر لآخرين",
-    "fr": "répéter, colporter (une histoire)"
+    "fr": "répéter, colporter (une histoire)",
+    "zinnen": [
+      "82d0ao51"
+    ]
   },
   {
     "nl": "dromerig",
@@ -821,7 +1097,10 @@
     "tr": "dalgın, rüya gibi",
     "en": "dreamy",
     "ar": "حالم، كأنه في حلم",
-    "fr": "rêveur"
+    "fr": "rêveur",
+    "zinnen": [
+      "gufhe4av"
+    ]
   },
   {
     "nl": "eigenzinnig",
@@ -830,39 +1109,57 @@
     "tr": "kendi bildiğini okuyan, dik başlı",
     "en": "headstrong, idiosyncratic",
     "ar": "عنيد، يفعل ما يراه بنفسه",
-    "fr": "obstiné, qui n'en fait qu'à sa tête"
+    "fr": "obstiné, qui n'en fait qu'à sa tête",
+    "zinnen": [
+      "8qu9uhnj"
+    ]
   },
   {
     "nl": "fenomenaal",
     "type": "adj",
     "def": "een fenomenale prestatie is heel bijzonder",
-    "syn": ["verbazingwekkend, buitengewoon"],
+    "syn": [
+      "verbazingwekkend, buitengewoon"
+    ],
     "tr": "olağanüstü, fenomenal",
     "en": "phenomenal",
     "ar": "استثنائي، خارق",
-    "fr": "phénoménal"
+    "fr": "phénoménal",
+    "zinnen": [
+      "i40c6cj4"
+    ]
   },
   {
     "nl": "huishouden",
     "article": "het",
     "type": "noun",
     "def": "de bewoners van een huis",
-    "syn": ["de huishouding"],
+    "syn": [
+      "de huishouding"
+    ],
     "tr": "hane, ev halkı",
     "en": "household",
     "ar": "الأسرة المعيشية، أهل البيت",
-    "fr": "ménage, foyer"
+    "fr": "ménage, foyer",
+    "zinnen": [
+      "0j5b70xy"
+    ]
   },
   {
     "nl": "uitgangspunt",
     "article": "het",
     "type": "noun",
     "def": "dat waarvan je uitgaat bij je doen of denken",
-    "syn": ["het principe"],
+    "syn": [
+      "het principe"
+    ],
     "tr": "çıkış noktası, temel ilke",
     "en": "starting point, premise",
     "ar": "منطلق، مبدأ أساسي",
-    "fr": "point de départ, principe"
+    "fr": "point de départ, principe",
+    "zinnen": [
+      "rldf0mio"
+    ]
   },
   {
     "nl": "hypnotiseren",
@@ -873,7 +1170,10 @@
     "tr": "hipnotize etmek",
     "en": "to hypnotize",
     "ar": "ينوّم مغناطيسيًا",
-    "fr": "hypnotiser"
+    "fr": "hypnotiser",
+    "zinnen": [
+      "sk22my35"
+    ]
   },
   {
     "nl": "intrigeren",
@@ -881,11 +1181,16 @@
     "perfectum": "geïntrigeerd",
     "imperfectum": "intrigeerde",
     "def": "belangstelling veroorzaken",
-    "syn": ["fascineren, boeien"],
+    "syn": [
+      "fascineren, boeien"
+    ],
     "tr": "merak uyandırmak, ilgisini çekmek",
     "en": "to intrigue",
     "ar": "يثير الاهتمام والفضول",
-    "fr": "intriguer"
+    "fr": "intriguer",
+    "zinnen": [
+      "sp0q2j3l"
+    ]
   },
   {
     "nl": "kortaf",
@@ -894,7 +1199,10 @@
     "tr": "ters, kısa kesen (soğuk)",
     "en": "curt, abrupt",
     "ar": "فظّ، مقتضب في الكلام",
-    "fr": "sec, brusque"
+    "fr": "sec, brusque",
+    "zinnen": [
+      "hhv451ad"
+    ]
   },
   {
     "nl": "magisch",
@@ -903,17 +1211,25 @@
     "tr": "büyülü",
     "en": "magical",
     "ar": "سحري",
-    "fr": "magique"
+    "fr": "magique",
+    "zinnen": [
+      "joumx2qz"
+    ]
   },
   {
     "nl": "naarmate",
     "type": "conj",
     "def": "naar verhouding dat (na 'naarmate' volgt altijd een vergrotende trap)",
-    "syn": ["naargelang"],
+    "syn": [
+      "naargelang"
+    ],
     "tr": "dıkça (oranında)",
     "en": "as, the more that",
     "ar": "كلّما، بقدر ما",
-    "fr": "à mesure que"
+    "fr": "à mesure que",
+    "zinnen": [
+      "8hdosi65"
+    ]
   },
   {
     "nl": "ongesteld",
@@ -922,17 +1238,25 @@
     "tr": "âdet görmekte (regl)",
     "en": "menstruating, having one's period",
     "ar": "في فترة الحيض",
-    "fr": "indisposée, avoir ses règles"
+    "fr": "indisposée, avoir ses règles",
+    "zinnen": [
+      "l4kyd6gx"
+    ]
   },
   {
     "nl": "rationeel",
     "type": "adj",
     "def": "rationele mensen beslissen vanuit hun verstand en niet vanuit hun gevoel",
-    "syn": ["verstandelijk"],
+    "syn": [
+      "verstandelijk"
+    ],
     "tr": "akılcı, rasyonel",
     "en": "rational",
     "ar": "عقلاني",
-    "fr": "rationnel"
+    "fr": "rationnel",
+    "zinnen": [
+      "cve6z32v"
+    ]
   },
   {
     "nl": "spijbelen",
@@ -943,7 +1267,10 @@
     "tr": "okul asmak, kırmak",
     "en": "to play truant, to skip school",
     "ar": "يتغيّب عن المدرسة دون عذر",
-    "fr": "sécher les cours"
+    "fr": "sécher les cours",
+    "zinnen": [
+      "zygsugtk"
+    ]
   },
   {
     "nl": "spiritueel",
@@ -952,7 +1279,10 @@
     "tr": "manevi, ruhani",
     "en": "spiritual",
     "ar": "روحاني",
-    "fr": "spirituel"
+    "fr": "spirituel",
+    "zinnen": [
+      "oni6775d"
+    ]
   },
   {
     "nl": "voorspelbaar",
@@ -961,7 +1291,10 @@
     "tr": "öngörülebilir, tahmin edilebilir",
     "en": "predictable",
     "ar": "يمكن التنبؤ به",
-    "fr": "prévisible"
+    "fr": "prévisible",
+    "zinnen": [
+      "jqmcmtr6"
+    ]
   },
   {
     "nl": "waarnemen",
@@ -972,7 +1305,10 @@
     "tr": "algılamak, duyularla fark etmek",
     "en": "to perceive",
     "ar": "يدرك بالحواس، يلاحظ",
-    "fr": "percevoir"
+    "fr": "percevoir",
+    "zinnen": [
+      "njocn60u"
+    ]
   },
   {
     "nl": "winderig",
@@ -981,7 +1317,10 @@
     "tr": "rüzgârlı",
     "en": "windy",
     "ar": "عاصف، كثير الرياح",
-    "fr": "venteux"
+    "fr": "venteux",
+    "zinnen": [
+      "v1nop5fk"
+    ]
   },
   {
     "nl": "zich afspelen",
@@ -992,7 +1331,10 @@
     "tr": "geçmek, cereyan etmek (olay)",
     "en": "to take place, to be set (in a place or time)",
     "ar": "تدور أحداثه، يجري في",
-    "fr": "se dérouler, se passer"
+    "fr": "se dérouler, se passer",
+    "zinnen": [
+      "ci8pp4io"
+    ]
   },
   {
     "nl": "zich identificeren",
@@ -1003,6 +1345,9 @@
     "tr": "özdeşleşmek, kendini bulmak",
     "en": "to identify (with)",
     "ar": "يتماهى مع، يجد نفسه في",
-    "fr": "s'identifier (à)"
+    "fr": "s'identifier (à)",
+    "zinnen": [
+      "g8a59gp0"
+    ]
   }
 ]

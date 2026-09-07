@@ -8,7 +8,10 @@
     "tr": "sözünü kesmek",
     "en": "to cut off (someone speaking)",
     "ar": "يقاطع الحديث",
-    "fr": "couper la parole"
+    "fr": "couper la parole",
+    "zinnen": [
+      "lba5uu4x"
+    ]
   },
   {
     "nl": "alledaags",
@@ -17,7 +20,10 @@
     "tr": "sıradan, gündelik",
     "en": "everyday, ordinary",
     "ar": "اعتيادي، يومي",
-    "fr": "banal, quotidien"
+    "fr": "banal, quotidien",
+    "zinnen": [
+      "j6c4j31f"
+    ]
   },
   {
     "nl": "bedanken",
@@ -28,7 +34,10 @@
     "tr": "kibarca reddetmek",
     "en": "to decline politely",
     "ar": "يعتذر بأدب، يرفض بلطف",
-    "fr": "décliner poliment"
+    "fr": "décliner poliment",
+    "zinnen": [
+      "3bz84vrf"
+    ]
   },
   {
     "nl": "caissière",
@@ -38,7 +47,10 @@
     "tr": "kadın kasiyer",
     "en": "female cashier",
     "ar": "أمينة صندوق",
-    "fr": "caissière"
+    "fr": "caissière",
+    "zinnen": [
+      "3k121cz3"
+    ]
   },
   {
     "nl": "daad",
@@ -48,7 +60,10 @@
     "tr": "eylem, fiil",
     "en": "deed, act",
     "ar": "فعل، عمل",
-    "fr": "acte"
+    "fr": "acte",
+    "zinnen": [
+      "wo4f339w"
+    ]
   },
   {
     "nl": "deskundige",
@@ -58,7 +73,10 @@
     "tr": "uzman, bilirkişi",
     "en": "expert",
     "ar": "خبير",
-    "fr": "expert, spécialiste"
+    "fr": "expert, spécialiste",
+    "zinnen": [
+      "ds6xyzm8"
+    ]
   },
   {
     "nl": "etiquette",
@@ -68,7 +86,10 @@
     "tr": "görgü kuralları",
     "en": "etiquette",
     "ar": "قواعد الإتيكيت، آداب السلوك",
-    "fr": "étiquette, savoir-vivre"
+    "fr": "étiquette, savoir-vivre",
+    "zinnen": [
+      "ds6xyzm8"
+    ]
   },
   {
     "nl": "hoogleraar",
@@ -78,7 +99,11 @@
     "tr": "profesör",
     "en": "professor",
     "ar": "أستاذ جامعي",
-    "fr": "professeur d'université"
+    "fr": "professeur d'université",
+    "zinnen": [
+      "q5xfr83m",
+      "nrgmdg1k"
+    ]
   },
   {
     "nl": "impuls",
@@ -88,7 +113,10 @@
     "tr": "ani istek, dürtü",
     "en": "impulse, sudden urge",
     "ar": "دافع مفاجئ، نزوة",
-    "fr": "impulsion, envie soudaine"
+    "fr": "impulsion, envie soudaine",
+    "zinnen": [
+      "nrgmdg1k"
+    ]
   },
   {
     "nl": "interactie",
@@ -98,51 +126,75 @@
     "tr": "etkileşim",
     "en": "interaction",
     "ar": "تفاعل",
-    "fr": "interaction"
+    "fr": "interaction",
+    "zinnen": [
+      "kwdnjdo7"
+    ]
   },
   {
     "nl": "verbazing",
     "article": "de",
     "type": "noun",
     "def": "het feit dat je verbaasd bent over iets",
-    "syn": ["de verwondering"],
+    "syn": [
+      "de verwondering"
+    ],
     "tr": "şaşkınlık",
     "en": "astonishment, surprise",
     "ar": "دهشة، استغراب",
-    "fr": "étonnement"
+    "fr": "étonnement",
+    "zinnen": [
+      "9if3aq34",
+      "3k121cz3"
+    ]
   },
   {
     "nl": "voorbijganger",
     "article": "de",
     "type": "noun",
     "def": "iemand die ergens voorbijgaat",
-    "syn": ["de passant"],
+    "syn": [
+      "de passant"
+    ],
     "tr": "yoldan geçen kişi",
     "en": "passer-by",
     "ar": "المارّ، عابر السبيل",
-    "fr": "passant"
+    "fr": "passant",
+    "zinnen": [
+      "wo4f339w"
+    ]
   },
   {
     "nl": "vreemde",
     "article": "de",
     "type": "noun",
     "def": "iemand die je niet kent",
-    "syn": ["de onbekende"],
+    "syn": [
+      "de onbekende"
+    ],
     "tr": "yabancı (tanımadığın kişi)",
     "en": "stranger",
     "ar": "شخص غريب، مجهول",
-    "fr": "inconnu, étranger (personne)"
+    "fr": "inconnu, étranger (personne)",
+    "zinnen": [
+      "aj5m6n4q"
+    ]
   },
   {
     "nl": "wilskracht",
     "article": "de",
     "type": "noun",
     "def": "de kracht om iets te willen en te proberen dat te bereiken",
-    "syn": ["het doorzettingsvermogen"],
+    "syn": [
+      "het doorzettingsvermogen"
+    ],
     "tr": "irade gücü",
     "en": "willpower",
     "ar": "قوة الإرادة",
-    "fr": "volonté, force de volonté"
+    "fr": "volonté, force de volonté",
+    "zinnen": [
+      "t355x49t"
+    ]
   },
   {
     "nl": "woordenwisseling",
@@ -152,7 +204,10 @@
     "tr": "ağız kavgası, atışma",
     "en": "argument, altercation",
     "ar": "مشادة كلامية",
-    "fr": "altercation, prise de bec"
+    "fr": "altercation, prise de bec",
+    "zinnen": [
+      "x7fmihx4"
+    ]
   },
   {
     "nl": "dergelijk",
@@ -161,7 +216,11 @@
     "tr": "böyle bir, bu tür",
     "en": "such, similar",
     "ar": "مثل هذا، مماثل",
-    "fr": "tel, pareil"
+    "fr": "tel, pareil",
+    "zinnen": [
+      "sf2hlay4",
+      "ae5glra9"
+    ]
   },
   {
     "nl": "fatsoenlijk",
@@ -170,7 +229,11 @@
     "tr": "terbiyeli, edepli",
     "en": "decent, proper",
     "ar": "لائق، محترم",
-    "fr": "convenable, correct"
+    "fr": "convenable, correct",
+    "zinnen": [
+      "sf2hlay4",
+      "ae5glra9"
+    ]
   },
   {
     "nl": "gehaast",
@@ -179,7 +242,10 @@
     "tr": "aceleci, telaşlı",
     "en": "hurried, rushed",
     "ar": "مستعجل، على عجل",
-    "fr": "pressé"
+    "fr": "pressé",
+    "zinnen": [
+      "5x562c9t"
+    ]
   },
   {
     "nl": "glimlachen",
@@ -190,7 +256,10 @@
     "tr": "gülümsemek",
     "en": "to smile",
     "ar": "يبتسم",
-    "fr": "sourire"
+    "fr": "sourire",
+    "zinnen": [
+      "5x562c9t"
+    ]
   },
   {
     "nl": "fatsoen",
@@ -200,7 +269,10 @@
     "tr": "terbiye, görgü",
     "en": "decency, good manners",
     "ar": "أدب، حسن السلوك",
-    "fr": "bonnes manières, décence"
+    "fr": "bonnes manières, décence",
+    "zinnen": [
+      "lba5uu4x"
+    ]
   },
   {
     "nl": "gebaar",
@@ -210,18 +282,26 @@
     "tr": "jest, iyi niyet göstergesi",
     "en": "gesture",
     "ar": "إيماءة، بادرة",
-    "fr": "geste"
+    "fr": "geste",
+    "zinnen": [
+      "rp8urrmz"
+    ]
   },
   {
     "nl": "schouderklopje",
     "article": "het",
     "type": "noun",
     "def": "een opmerking of een gebaar waarmee je laat weten dat iemand iets goed heeft gedaan",
-    "syn": ["het compliment"],
+    "syn": [
+      "het compliment"
+    ],
     "tr": "sırt sıvazlama, takdir jesti",
     "en": "pat on the back, praise",
     "ar": "ربتة على الكتف، إشادة",
-    "fr": "tape dans le dos, félicitation"
+    "fr": "tape dans le dos, félicitation",
+    "zinnen": [
+      "3bz84vrf"
+    ]
   },
   {
     "nl": "knikken",
@@ -232,7 +312,10 @@
     "tr": "başıyla onaylamak",
     "en": "to nod",
     "ar": "يومئ برأسه بالموافقة",
-    "fr": "hocher la tête"
+    "fr": "hocher la tête",
+    "zinnen": [
+      "qi49usku"
+    ]
   },
   {
     "nl": "luchtig",
@@ -241,7 +324,10 @@
     "tr": "hafif, ciddiyetsiz (söz)",
     "en": "light-hearted",
     "ar": "خفيف، غير جدي",
-    "fr": "léger, badin"
+    "fr": "léger, badin",
+    "zinnen": [
+      "qi49usku"
+    ]
   },
   {
     "nl": "omvallen",
@@ -252,7 +338,10 @@
     "tr": "devrilmek",
     "en": "to fall over, to topple",
     "ar": "ينقلب، يسقط على جانبه",
-    "fr": "tomber, se renverser"
+    "fr": "tomber, se renverser",
+    "zinnen": [
+      "u579ogwi"
+    ]
   },
   {
     "nl": "oppervlakkig",
@@ -261,7 +350,10 @@
     "tr": "yüzeysel, sığ",
     "en": "superficial, shallow",
     "ar": "سطحي",
-    "fr": "superficiel"
+    "fr": "superficiel",
+    "zinnen": [
+      "kwdnjdo7"
+    ]
   },
   {
     "nl": "oprapen",
@@ -272,7 +364,10 @@
     "tr": "yerden almak",
     "en": "to pick up (from the ground)",
     "ar": "يلتقط من الأرض",
-    "fr": "ramasser"
+    "fr": "ramasser",
+    "zinnen": [
+      "u579ogwi"
+    ]
   },
   {
     "nl": "opwekken",
@@ -283,7 +378,10 @@
     "tr": "uyandırmak (duygu)",
     "en": "to evoke, to arouse (a feeling)",
     "ar": "يثير، يبعث (شعوراً)",
-    "fr": "susciter, provoquer"
+    "fr": "susciter, provoquer",
+    "zinnen": [
+      "or8m0spm"
+    ]
   },
   {
     "nl": "roepen",
@@ -294,7 +392,10 @@
     "tr": "bağırmak, seslenmek",
     "en": "to call out, to shout",
     "ar": "ينادي، يصيح",
-    "fr": "appeler, crier"
+    "fr": "appeler, crier",
+    "zinnen": [
+      "6r6ibyzl"
+    ]
   },
   {
     "nl": "rot",
@@ -303,7 +404,10 @@
     "tr": "berbat, kötü",
     "en": "rotten, lousy",
     "ar": "سيئ، مقرف",
-    "fr": "pourri, nul"
+    "fr": "pourri, nul",
+    "zinnen": [
+      "x7fmihx4"
+    ]
   },
   {
     "nl": "schelden",
@@ -314,7 +418,10 @@
     "tr": "küfretmek, sövmek",
     "en": "to swear at, to call names",
     "ar": "يشتم، يسبّ",
-    "fr": "injurier, insulter"
+    "fr": "injurier, insulter",
+    "zinnen": [
+      "3nc00176"
+    ]
   },
   {
     "nl": "schudden",
@@ -325,7 +432,10 @@
     "tr": "başını iki yana sallamak",
     "en": "to shake (one's head)",
     "ar": "يهزّ رأسه نفياً",
-    "fr": "secouer (la tête)"
+    "fr": "secouer (la tête)",
+    "zinnen": [
+      "m16il8p0"
+    ]
   },
   {
     "nl": "traag",
@@ -334,7 +444,10 @@
     "tr": "ağır, yavaş",
     "en": "slow, sluggish",
     "ar": "بطيء",
-    "fr": "lent"
+    "fr": "lent",
+    "zinnen": [
+      "m16il8p0"
+    ]
   },
   {
     "nl": "uitproberen",
@@ -342,11 +455,16 @@
     "perfectum": "uitgeprobeerd",
     "imperfectum": "probeerde uit",
     "def": "onderzoeken door te proberen",
-    "syn": ["testen"],
+    "syn": [
+      "testen"
+    ],
     "tr": "denemek, test etmek",
     "en": "to try out, to test",
     "ar": "يجرّب، يختبر",
-    "fr": "essayer, tester"
+    "fr": "essayer, tester",
+    "zinnen": [
+      "7fsqhn1p"
+    ]
   },
   {
     "nl": "verrichten",
@@ -357,7 +475,10 @@
     "tr": "yerine getirmek, ifa etmek",
     "en": "to perform, to carry out",
     "ar": "ينجز، يؤدي",
-    "fr": "effectuer, accomplir"
+    "fr": "effectuer, accomplir",
+    "zinnen": [
+      "pwze3q7l"
+    ]
   },
   {
     "nl": "voordringen",
@@ -368,7 +489,10 @@
     "tr": "sıraya kaynak yapmak",
     "en": "to cut in line, to push in",
     "ar": "يتجاوز الدور في الطابور",
-    "fr": "resquiller, doubler la file"
+    "fr": "resquiller, doubler la file",
+    "zinnen": [
+      "a4wcoe9w"
+    ]
   },
   {
     "nl": "beleven",
@@ -376,11 +500,17 @@
     "perfectum": "beleefd",
     "imperfectum": "beleefde",
     "def": "meemaken",
-    "syn": ["ondervinden", "ervaren"],
+    "syn": [
+      "ondervinden",
+      "ervaren"
+    ],
     "tr": "yaşamak, deneyimlemek",
     "en": "to experience, to live through",
     "ar": "يعيش تجربة، يختبر",
-    "fr": "vivre, éprouver"
+    "fr": "vivre, éprouver",
+    "zinnen": [
+      "xmfoixr6"
+    ]
   },
   {
     "nl": "benauwd",
@@ -389,7 +519,10 @@
     "tr": "boğucu, nefes almakta zorlanan",
     "en": "stuffy, short of breath",
     "ar": "خانق، ضيق التنفس",
-    "fr": "étouffant, oppressé"
+    "fr": "étouffant, oppressé",
+    "zinnen": [
+      "kkihe7g5"
+    ]
   },
   {
     "nl": "akker",
@@ -399,7 +532,10 @@
     "tr": "tarla",
     "en": "field (farmland)",
     "ar": "حقل زراعي",
-    "fr": "champ (cultivé)"
+    "fr": "champ (cultivé)",
+    "zinnen": [
+      "fmpkd7tq"
+    ]
   },
   {
     "nl": "album",
@@ -409,7 +545,10 @@
     "tr": "albüm",
     "en": "album",
     "ar": "ألبوم",
-    "fr": "album"
+    "fr": "album",
+    "zinnen": [
+      "n7efe6w2"
+    ]
   },
   {
     "nl": "boomgaard",
@@ -419,7 +558,10 @@
     "tr": "meyve bahçesi",
     "en": "orchard",
     "ar": "بستان فاكهة",
-    "fr": "verger"
+    "fr": "verger",
+    "zinnen": [
+      "hhn8fb3v"
+    ]
   },
   {
     "nl": "bungalow",
@@ -429,7 +571,10 @@
     "tr": "tatil evi, bungalov",
     "en": "bungalow, holiday cottage",
     "ar": "بيت عطلة، بنغل",
-    "fr": "bungalow"
+    "fr": "bungalow",
+    "zinnen": [
+      "o36bk0x4"
+    ]
   },
   {
     "nl": "dennenboom",
@@ -439,7 +584,10 @@
     "tr": "çam ağacı",
     "en": "pine tree",
     "ar": "شجرة صنوبر",
-    "fr": "sapin, pin"
+    "fr": "sapin, pin",
+    "zinnen": [
+      "o36bk0x4"
+    ]
   },
   {
     "nl": "heuvel",
@@ -449,18 +597,26 @@
     "tr": "tepe",
     "en": "hill",
     "ar": "تل",
-    "fr": "colline"
+    "fr": "colline",
+    "zinnen": [
+      "h4qt3me5"
+    ]
   },
   {
     "nl": "irritatie",
     "article": "de",
     "type": "noun",
     "def": "het feit dat je een beetje boos wordt van iets",
-    "syn": ["de ergernis"],
+    "syn": [
+      "de ergernis"
+    ],
     "tr": "sinirlenme, rahatsızlık",
     "en": "irritation, annoyance",
     "ar": "انزعاج، تهيّج",
-    "fr": "irritation, agacement"
+    "fr": "irritation, agacement",
+    "zinnen": [
+      "v2wpzjel"
+    ]
   },
   {
     "nl": "kreeft",
@@ -470,7 +626,10 @@
     "tr": "ıstakoz",
     "en": "lobster",
     "ar": "كركند",
-    "fr": "homard"
+    "fr": "homard",
+    "zinnen": [
+      "h90m4a2q"
+    ]
   },
   {
     "nl": "nachtmerrie",
@@ -480,7 +639,10 @@
     "tr": "kâbus",
     "en": "nightmare",
     "ar": "كابوس",
-    "fr": "cauchemar"
+    "fr": "cauchemar",
+    "zinnen": [
+      "188ln3st"
+    ]
   },
   {
     "nl": "rots",
@@ -490,7 +652,10 @@
     "tr": "kaya",
     "en": "rock, cliff",
     "ar": "صخرة",
-    "fr": "rocher"
+    "fr": "rocher",
+    "zinnen": [
+      "q1146k0a"
+    ]
   },
   {
     "nl": "schimmel",
@@ -500,18 +665,26 @@
     "tr": "küf, mantar",
     "en": "mould, fungus",
     "ar": "عفن، فطر",
-    "fr": "moisissure, champignon"
+    "fr": "moisissure, champignon",
+    "zinnen": [
+      "jp03c29e"
+    ]
   },
   {
     "nl": "streek",
     "article": "de",
     "type": "noun",
     "def": "een gebied dat een eenheid is",
-    "syn": ["de regio"],
+    "syn": [
+      "de regio"
+    ],
     "tr": "yöre, bölge",
     "en": "region, area",
     "ar": "منطقة، ناحية",
-    "fr": "région, contrée"
+    "fr": "région, contrée",
+    "zinnen": [
+      "31lst5ea"
+    ]
   },
   {
     "nl": "wond",
@@ -521,7 +694,10 @@
     "tr": "yara",
     "en": "wound",
     "ar": "جرح",
-    "fr": "blessure, plaie"
+    "fr": "blessure, plaie",
+    "zinnen": [
+      "o06jp0oc"
+    ]
   },
   {
     "nl": "zonnebloem",
@@ -531,7 +707,10 @@
     "tr": "ayçiçeği",
     "en": "sunflower",
     "ar": "زهرة عباد الشمس",
-    "fr": "tournesol"
+    "fr": "tournesol",
+    "zinnen": [
+      "tkyt1lp3"
+    ]
   },
   {
     "nl": "dagboek",
@@ -541,7 +720,10 @@
     "tr": "günlük",
     "en": "diary",
     "ar": "مذكرات يومية",
-    "fr": "journal intime"
+    "fr": "journal intime",
+    "zinnen": [
+      "ac9by7fr"
+    ]
   },
   {
     "nl": "kasteel",
@@ -551,7 +733,10 @@
     "tr": "şato, kale",
     "en": "castle",
     "ar": "قلعة، قصر محصّن",
-    "fr": "château fort"
+    "fr": "château fort",
+    "zinnen": [
+      "wk7dpymq"
+    ]
   },
   {
     "nl": "kippenvel",
@@ -561,7 +746,10 @@
     "tr": "tüylerin diken diken olması",
     "en": "goosebumps",
     "ar": "قشعريرة",
-    "fr": "chair de poule"
+    "fr": "chair de poule",
+    "zinnen": [
+      "eumpqdzp"
+    ]
   },
   {
     "nl": "litteken",
@@ -571,7 +759,10 @@
     "tr": "yara izi",
     "en": "scar",
     "ar": "ندبة",
-    "fr": "cicatrice"
+    "fr": "cicatrice",
+    "zinnen": [
+      "o06jp0oc"
+    ]
   },
   {
     "nl": "voorhoofd",
@@ -581,18 +772,27 @@
     "tr": "alın",
     "en": "forehead",
     "ar": "جبهة",
-    "fr": "front"
+    "fr": "front",
+    "zinnen": [
+      "0uc3y4mr"
+    ]
   },
   {
     "nl": "voorval",
     "article": "het",
     "type": "noun",
     "def": "een gebeurtenis, meestal een gebeurtenis die je niet verwacht of die niet gewoon is",
-    "syn": ["het incident"],
+    "syn": [
+      "het incident"
+    ],
     "tr": "olay, hadise",
     "en": "incident, occurrence",
     "ar": "حادثة، واقعة",
-    "fr": "incident"
+    "fr": "incident",
+    "zinnen": [
+      "9if3aq34",
+      "shf0h9wl"
+    ]
   },
   {
     "nl": "intens",
@@ -601,7 +801,10 @@
     "tr": "yoğun (duygu)",
     "en": "intense",
     "ar": "شديد، مكثّف",
-    "fr": "intense"
+    "fr": "intense",
+    "zinnen": [
+      "comli118"
+    ]
   },
   {
     "nl": "kaarten",
@@ -612,17 +815,25 @@
     "tr": "kâğıt oynamak",
     "en": "to play cards",
     "ar": "يلعب الورق",
-    "fr": "jouer aux cartes"
+    "fr": "jouer aux cartes",
+    "zinnen": [
+      "hm8ypsdc"
+    ]
   },
   {
     "nl": "kennelijk",
     "type": "adv",
     "def": "zoals blijkt; zoals duidelijk wordt",
-    "syn": ["blijkbaar"],
+    "syn": [
+      "blijkbaar"
+    ],
     "tr": "görünüşe göre, anlaşılan",
     "en": "apparently, evidently",
     "ar": "على ما يبدو، من الواضح",
-    "fr": "apparemment, manifestement"
+    "fr": "apparemment, manifestement",
+    "zinnen": [
+      "a1xbzu65"
+    ]
   },
   {
     "nl": "levend",
@@ -631,7 +842,10 @@
     "tr": "canlı, yaşayan",
     "en": "living, alive",
     "ar": "حيّ",
-    "fr": "vivant"
+    "fr": "vivant",
+    "zinnen": [
+      "comli118"
+    ]
   },
   {
     "nl": "mopperen",
@@ -639,11 +853,16 @@
     "perfectum": "gemopperd",
     "imperfectum": "mopperde",
     "def": "klagend praten",
-    "syn": ["brommen"],
+    "syn": [
+      "brommen"
+    ],
     "tr": "söylenmek, homurdanmak",
     "en": "to grumble",
     "ar": "يتذمّر، يدمدم",
-    "fr": "ronchonner, râler"
+    "fr": "ronchonner, râler",
+    "zinnen": [
+      "yonwvu0s"
+    ]
   },
   {
     "nl": "romantiseren",
@@ -654,7 +873,10 @@
     "tr": "olduğundan güzel göstermek, romantikleştirmek",
     "en": "to romanticise",
     "ar": "يُضفي طابعاً رومانسياً، يجمّل الواقع",
-    "fr": "romancer, idéaliser"
+    "fr": "romancer, idéaliser",
+    "zinnen": [
+      "isaphstk"
+    ]
   },
   {
     "nl": "stromen",
@@ -665,7 +887,10 @@
     "tr": "akmak",
     "en": "to flow, to stream",
     "ar": "يتدفّق، يجري",
-    "fr": "couler, s'écouler"
+    "fr": "couler, s'écouler",
+    "zinnen": [
+      "m9p8o6kr"
+    ]
   },
   {
     "nl": "uitglijden",
@@ -676,7 +901,10 @@
     "tr": "ayağı kaymak",
     "en": "to slip",
     "ar": "ينزلق",
-    "fr": "glisser, déraper"
+    "fr": "glisser, déraper",
+    "zinnen": [
+      "na1idtdp"
+    ]
   },
   {
     "nl": "vergeetachtig",
@@ -685,7 +913,10 @@
     "tr": "unutkan",
     "en": "forgetful",
     "ar": "كثير النسيان",
-    "fr": "distrait, oublieux"
+    "fr": "distrait, oublieux",
+    "zinnen": [
+      "7d5bwivn"
+    ]
   },
   {
     "nl": "vissen",
@@ -696,7 +927,10 @@
     "tr": "balık tutmak",
     "en": "to fish",
     "ar": "يصطاد السمك",
-    "fr": "pêcher"
+    "fr": "pêcher",
+    "zinnen": [
+      "yok3xjsv"
+    ]
   },
   {
     "nl": "aanslaan",
@@ -707,7 +941,10 @@
     "tr": "tutmak, beğenilmek",
     "en": "to catch on, to be well received",
     "ar": "يلقى رواجاً، يُستقبل جيداً",
-    "fr": "prendre, avoir du succès"
+    "fr": "prendre, avoir du succès",
+    "zinnen": [
+      "uef8sls2"
+    ]
   },
   {
     "nl": "aanvaarden",
@@ -715,11 +952,16 @@
     "perfectum": "aanvaard",
     "imperfectum": "aanvaardde",
     "def": "zich niet verzetten",
-    "syn": ["accepteren"],
+    "syn": [
+      "accepteren"
+    ],
     "tr": "kabullenmek",
     "en": "to accept, to come to terms with",
     "ar": "يقبل، يتقبّل",
-    "fr": "accepter"
+    "fr": "accepter",
+    "zinnen": [
+      "nu6bid1o"
+    ]
   },
   {
     "nl": "behoren tot",
@@ -727,11 +969,16 @@
     "perfectum": "behoord tot",
     "imperfectum": "behoorde tot",
     "def": "een onderdeel zijn van iets",
-    "syn": ["horen bij"],
+    "syn": [
+      "horen bij"
+    ],
     "tr": "-e ait olmak, -den olmak",
     "en": "to belong to, to be part of",
     "ar": "ينتمي إلى",
-    "fr": "appartenir à, faire partie de"
+    "fr": "appartenir à, faire partie de",
+    "zinnen": [
+      "p6o7mbya"
+    ]
   },
   {
     "nl": "afwijking",
@@ -741,7 +988,10 @@
     "tr": "sapma, anormallik",
     "en": "deviation, abnormality",
     "ar": "انحراف، شذوذ عن المعتاد",
-    "fr": "écart, anomalie"
+    "fr": "écart, anomalie",
+    "zinnen": [
+      "irrg5qlu"
+    ]
   },
   {
     "nl": "blijdschap",
@@ -751,7 +1001,11 @@
     "tr": "sevinç, neşe",
     "en": "joy, gladness",
     "ar": "فرح، سرور",
-    "fr": "joie, allégresse"
+    "fr": "joie, allégresse",
+    "zinnen": [
+      "rp8urrmz",
+      "jzzkweb3"
+    ]
   },
   {
     "nl": "erkenning",
@@ -761,7 +1015,10 @@
     "tr": "takdir, tanınma",
     "en": "recognition, acknowledgement",
     "ar": "اعتراف، تقدير",
-    "fr": "reconnaissance"
+    "fr": "reconnaissance",
+    "zinnen": [
+      "ua97xhnb"
+    ]
   },
   {
     "nl": "geliefde",
@@ -771,7 +1028,10 @@
     "tr": "sevgili",
     "en": "loved one, partner",
     "ar": "الحبيب، الشريك",
-    "fr": "bien-aimé, compagnon"
+    "fr": "bien-aimé, compagnon",
+    "zinnen": [
+      "4ovfketo"
+    ]
   },
   {
     "nl": "hongersnood",
@@ -781,7 +1041,10 @@
     "tr": "kıtlık, açlık",
     "en": "famine",
     "ar": "مجاعة",
-    "fr": "famine"
+    "fr": "famine",
+    "zinnen": [
+      "nqkrs6l2"
+    ]
   },
   {
     "nl": "hulpverlening",
@@ -791,7 +1054,10 @@
     "tr": "yardım hizmeti",
     "en": "aid, social assistance services",
     "ar": "تقديم المساعدة، خدمات الإغاثة",
-    "fr": "aide, assistance"
+    "fr": "aide, assistance",
+    "zinnen": [
+      "q4h1ofsu"
+    ]
   },
   {
     "nl": "kwetsbaarheid",
@@ -801,7 +1067,10 @@
     "tr": "kırılganlık, savunmasızlık",
     "en": "vulnerability",
     "ar": "الهشاشة، سهولة التأذي",
-    "fr": "vulnérabilité"
+    "fr": "vulnérabilité",
+    "zinnen": [
+      "3abiilpu"
+    ]
   },
   {
     "nl": "lezing",
@@ -811,7 +1080,10 @@
     "tr": "konferans, sunum",
     "en": "lecture, talk",
     "ar": "محاضرة",
-    "fr": "conférence, exposé"
+    "fr": "conférence, exposé",
+    "zinnen": [
+      "unjqyvi1"
+    ]
   },
   {
     "nl": "naaste",
@@ -821,7 +1093,10 @@
     "tr": "yakın (kişi)",
     "en": "fellow human, close one",
     "ar": "القريب، من تتعامل معه",
-    "fr": "prochain, proche"
+    "fr": "prochain, proche",
+    "zinnen": [
+      "g8qoq9nl"
+    ]
   },
   {
     "nl": "opluchting",
@@ -831,7 +1106,10 @@
     "tr": "rahatlama, ferahlama",
     "en": "relief",
     "ar": "ارتياح، انفراج",
-    "fr": "soulagement"
+    "fr": "soulagement",
+    "zinnen": [
+      "eo2wukc2"
+    ]
   },
   {
     "nl": "psychiater",
@@ -841,7 +1119,10 @@
     "tr": "psikiyatrist",
     "en": "psychiatrist",
     "ar": "طبيب نفسي",
-    "fr": "psychiatre"
+    "fr": "psychiatre",
+    "zinnen": [
+      "7wf0y8sg"
+    ]
   },
   {
     "nl": "therapeut",
@@ -851,7 +1132,10 @@
     "tr": "terapist",
     "en": "therapist",
     "ar": "معالج",
-    "fr": "thérapeute"
+    "fr": "thérapeute",
+    "zinnen": [
+      "7wf0y8sg"
+    ]
   },
   {
     "nl": "doorvragen",
@@ -862,7 +1146,10 @@
     "tr": "soru sormaya devam etmek, üstelemek",
     "en": "to keep asking, to probe further",
     "ar": "يواصل طرح الأسئلة، يستفسر أكثر",
-    "fr": "continuer à questionner, approfondir"
+    "fr": "continuer à questionner, approfondir",
+    "zinnen": [
+      "ubba9s1z"
+    ]
   },
   {
     "nl": "illustreren",
@@ -873,7 +1160,10 @@
     "tr": "örneklerle açıklamak",
     "en": "to illustrate (with examples)",
     "ar": "يوضّح بأمثلة",
-    "fr": "illustrer"
+    "fr": "illustrer",
+    "zinnen": [
+      "t4wrlcqx"
+    ]
   },
   {
     "nl": "materieel",
@@ -882,17 +1172,25 @@
     "tr": "maddi",
     "en": "material (financial)",
     "ar": "مادي",
-    "fr": "matériel"
+    "fr": "matériel",
+    "zinnen": [
+      "5vsj99zr"
+    ]
   },
   {
     "nl": "mis",
     "type": "adj",
     "def": "iets wat mis is, is fout",
-    "syn": ["verkeerd"],
+    "syn": [
+      "verkeerd"
+    ],
     "tr": "yanlış, ters",
     "en": "wrong, amiss",
     "ar": "خطأ، ليس على ما يرام",
-    "fr": "de travers, qui ne va pas"
+    "fr": "de travers, qui ne va pas",
+    "zinnen": [
+      "kld9ua6u"
+    ]
   },
   {
     "nl": "ongelofelijk",
@@ -901,7 +1199,10 @@
     "tr": "inanılmaz, çok fazla",
     "en": "incredible, unbelievable",
     "ar": "لا يُصدَّق، هائل",
-    "fr": "incroyable"
+    "fr": "incroyable",
+    "zinnen": [
+      "sqeijsjd"
+    ]
   },
   {
     "nl": "ongerust",
@@ -910,7 +1211,10 @@
     "tr": "endişeli, tedirgin",
     "en": "worried, anxious",
     "ar": "قلق، متوجّس",
-    "fr": "inquiet"
+    "fr": "inquiet",
+    "zinnen": [
+      "ms6uqc76"
+    ]
   },
   {
     "nl": "optreden",
@@ -921,7 +1225,10 @@
     "tr": "sahne almak, performans sergilemek",
     "en": "to perform, to appear (publicly)",
     "ar": "يؤدي عرضاً، يظهر علناً",
-    "fr": "se produire, intervenir"
+    "fr": "se produire, intervenir",
+    "zinnen": [
+      "iwsrfb04"
+    ]
   },
   {
     "nl": "opzien tegen",
@@ -932,7 +1239,10 @@
     "tr": "gözü korkmak, çekinmek",
     "en": "to dread, to not look forward to",
     "ar": "يتهيّب من، يخشى القيام بـ",
-    "fr": "appréhender, redouter"
+    "fr": "appréhender, redouter",
+    "zinnen": [
+      "q5xfr83m"
+    ]
   },
   {
     "nl": "pleiten",
@@ -943,7 +1253,10 @@
     "tr": "savunmak, lehinde konuşmak",
     "en": "to plead, to advocate",
     "ar": "يدافع، يترافع",
-    "fr": "plaider"
+    "fr": "plaider",
+    "zinnen": [
+      "s10opc4x"
+    ]
   },
   {
     "nl": "publiceren",
@@ -951,21 +1264,31 @@
     "perfectum": "gepubliceerd",
     "imperfectum": "publiceerde",
     "def": "een tekst openbaar maken",
-    "syn": ["uitgeven"],
+    "syn": [
+      "uitgeven"
+    ],
     "tr": "yayımlamak",
     "en": "to publish",
     "ar": "ينشر",
-    "fr": "publier"
+    "fr": "publier",
+    "zinnen": [
+      "948s1p5e"
+    ]
   },
   {
     "nl": "terughoudend",
     "type": "adj",
     "def": "iemand die terughoudend is, zegt niet alles wat hij denkt",
-    "syn": ["gereserveerd"],
+    "syn": [
+      "gereserveerd"
+    ],
     "tr": "çekingen, ağzı sıkı",
     "en": "reserved, reticent",
     "ar": "متحفّظ",
-    "fr": "réservé, discret"
+    "fr": "réservé, discret",
+    "zinnen": [
+      "c7q9yvdv"
+    ]
   },
   {
     "nl": "ultiem",
@@ -974,7 +1297,10 @@
     "tr": "nihai, en son / en büyük",
     "en": "ultimate, final",
     "ar": "نهائي، أقصى",
-    "fr": "ultime"
+    "fr": "ultime",
+    "zinnen": [
+      "69uwyqs5"
+    ]
   },
   {
     "nl": "verkondigen",
@@ -982,11 +1308,16 @@
     "perfectum": "verkondigd",
     "imperfectum": "verkondigde",
     "def": "in het openbaar vertellen",
-    "syn": ["bekendmaken"],
+    "syn": [
+      "bekendmaken"
+    ],
     "tr": "ilan etmek, duyurmak",
     "en": "to proclaim, to announce",
     "ar": "يعلن، يبشّر بـ",
-    "fr": "proclamer, annoncer"
+    "fr": "proclamer, annoncer",
+    "zinnen": [
+      "85n1dbe8"
+    ]
   },
   {
     "nl": "Vlaams",
@@ -995,7 +1326,10 @@
     "tr": "Flaman (Belçika)",
     "en": "Flemish",
     "ar": "فلمنكي",
-    "fr": "flamand"
+    "fr": "flamand",
+    "zinnen": [
+      "xfm7q7f3"
+    ]
   },
   {
     "nl": "voorop",
@@ -1004,7 +1338,10 @@
     "tr": "önde, ön tarafta",
     "en": "at the front, in front",
     "ar": "في المقدمة، على الواجهة",
-    "fr": "devant, à l'avant"
+    "fr": "devant, à l'avant",
+    "zinnen": [
+      "hs5799dc"
+    ]
   },
   {
     "nl": "wenselijk",
@@ -1013,7 +1350,10 @@
     "tr": "arzu edilir, istenen",
     "en": "desirable",
     "ar": "مرغوب فيه، مستحسن",
-    "fr": "souhaitable"
+    "fr": "souhaitable",
+    "zinnen": [
+      "o70dkt81"
+    ]
   },
   {
     "nl": "westers",
@@ -1022,6 +1362,9 @@
     "tr": "Batılı",
     "en": "Western",
     "ar": "غربي",
-    "fr": "occidental"
+    "fr": "occidental",
+    "zinnen": [
+      "j7xtgjq0"
+    ]
   }
 ]
