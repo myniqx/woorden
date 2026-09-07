@@ -1,0 +1,1052 @@
+[
+  {
+    "nl": "afwachten",
+    "type": "verb",
+    "perfectum": "afgewacht",
+    "imperfectum": "wachtte af",
+    "def": "wachten op iets of tot iets gebeurt",
+    "tr": "beklemek, gözlemek",
+    "en": "to await, to wait and see",
+    "ar": "ينتظر، يترقّب",
+    "fr": "attendre, patienter"
+  },
+  {
+    "nl": "allereerst",
+    "type": "adv",
+    "def": "in de eerste plaats; om te beginnen",
+    "tr": "her şeyden önce, ilk olarak",
+    "en": "first of all",
+    "ar": "أولًا وقبل كل شيء",
+    "fr": "tout d'abord"
+  },
+  {
+    "nl": "benoemen",
+    "type": "verb",
+    "perfectum": "benoemd",
+    "imperfectum": "benoemde",
+    "def": "zeggen wat iets is; een naam aan iets geven",
+    "tr": "adlandırmak, dile getirmek",
+    "en": "to name, to put into words",
+    "ar": "يسمّي، يُعبّر عنه بالاسم",
+    "fr": "nommer, désigner"
+  },
+  {
+    "nl": "adviseur",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die advies geeft",
+    "tr": "danışman",
+    "en": "adviser, consultant",
+    "ar": "مستشار",
+    "fr": "conseiller"
+  },
+  {
+    "nl": "bedrijfstak",
+    "article": "de",
+    "type": "noun",
+    "def": "een groep bedrijven die dezelfde soort producten maken",
+    "tr": "sektör, iş kolu",
+    "en": "industry, branch of business",
+    "ar": "قطاع صناعي، فرع أعمال",
+    "fr": "secteur d'activité, branche"
+  },
+  {
+    "nl": "blik",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop je kijkt",
+    "tr": "bakış",
+    "en": "look, gaze",
+    "ar": "نظرة",
+    "fr": "regard"
+  },
+  {
+    "nl": "dienstverlening",
+    "article": "de",
+    "type": "noun",
+    "def": "hulp die een persoon of instelling biedt aan andere mensen of instellingen",
+    "tr": "hizmet sunumu",
+    "en": "service provision",
+    "ar": "تقديم الخدمات",
+    "fr": "prestation de services"
+  },
+  {
+    "nl": "invulling",
+    "article": "de",
+    "type": "noun",
+    "def": "een inhoud ergens aan geven",
+    "tr": "içerik kazandırma, şekillendirme",
+    "en": "interpretation, way of giving substance to sth",
+    "ar": "إعطاء مضمون، تجسيد",
+    "fr": "mise en œuvre concrète, contenu donné à qch"
+  },
+  {
+    "nl": "kinderwens",
+    "article": "de",
+    "type": "noun",
+    "def": "graag een kind willen",
+    "tr": "çocuk sahibi olma isteği",
+    "en": "desire to have children",
+    "ar": "الرغبة في الإنجاب",
+    "fr": "désir d'enfant"
+  },
+  {
+    "nl": "klap",
+    "article": "de",
+    "type": "noun",
+    "def": "een tegenslag die je diep raakt",
+    "tr": "darbe, ağır talihsizlik",
+    "en": "blow, setback",
+    "ar": "صدمة، ضربة قاسية",
+    "fr": "coup dur, revers"
+  },
+  {
+    "nl": "ondersteuning",
+    "article": "de",
+    "type": "noun",
+    "def": "de hulp",
+    "tr": "destek",
+    "en": "support, assistance",
+    "ar": "دعم، مساندة",
+    "fr": "soutien, appui"
+  },
+  {
+    "nl": "regie",
+    "article": "de",
+    "type": "noun",
+    "def": "de leiding",
+    "tr": "yönetim, idare (kontrol)",
+    "en": "direction, control",
+    "ar": "الإدارة، زمام الأمور",
+    "fr": "direction, pilotage"
+  },
+  {
+    "nl": "reorganisatie",
+    "article": "de",
+    "type": "noun",
+    "def": "alles wordt anders georganiseerd / ingedeeld (vooral op het werk)",
+    "tr": "yeniden yapılanma",
+    "en": "reorganization, restructuring",
+    "ar": "إعادة هيكلة، إعادة تنظيم",
+    "fr": "réorganisation, restructuration"
+  },
+  {
+    "nl": "schande",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat veel mensen slecht en heel erg vinden",
+    "tr": "rezalet, utanç",
+    "en": "disgrace, scandal",
+    "ar": "عار، فضيحة",
+    "fr": "honte, scandale"
+  },
+  {
+    "nl": "telefonist",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die de telefoon opneemt bij een bedrijf",
+    "tr": "santral görevlisi, telefon operatörü",
+    "en": "switchboard operator, receptionist",
+    "ar": "موظف الهاتف، عامل السنترال",
+    "fr": "standardiste"
+  },
+  {
+    "nl": "doorverbinden",
+    "type": "verb",
+    "perfectum": "doorverbonden",
+    "imperfectum": "verbond door",
+    "def": "een beller naar een ander persoon doorzetten",
+    "tr": "telefonu aktarmak, bağlamak",
+    "en": "to put through, to transfer (a call)",
+    "ar": "يحوّل المكالمة",
+    "fr": "transférer (un appel), passer la communication"
+  },
+  {
+    "nl": "dilemma",
+    "article": "het",
+    "type": "noun",
+    "def": "een moeilijke keuze omdat alle mogelijkheden voordelen en nadelen hebben",
+    "tr": "ikilem",
+    "en": "dilemma",
+    "ar": "معضلة",
+    "fr": "dilemme"
+  },
+  {
+    "nl": "faillissement",
+    "article": "het",
+    "type": "noun",
+    "def": "het feit dat iemand failliet is (iemand die failliet is, heeft zoveel schulden dat hij ze nooit meer kan betalen)",
+    "tr": "iflas",
+    "en": "bankruptcy",
+    "ar": "إفلاس",
+    "fr": "faillite"
+  },
+  {
+    "nl": "handvat",
+    "article": "het",
+    "type": "noun",
+    "def": "kennis waar je gelijk iets mee kunt doen in de praktijk",
+    "tr": "pratik ipucu, uygulanabilir bilgi",
+    "en": "practical tool, handle (usable tip)",
+    "ar": "أداة عملية، معلومة قابلة للتطبيق",
+    "fr": "outil pratique, piste concrète"
+  },
+  {
+    "nl": "juridisch",
+    "type": "adj",
+    "def": "juridische zaken gaan over het recht in een land",
+    "tr": "hukuki",
+    "en": "legal, juridical",
+    "ar": "قانوني",
+    "fr": "juridique"
+  },
+  {
+    "nl": "klaarstaan",
+    "type": "verb",
+    "perfectum": "klaargestaan",
+    "imperfectum": "stond klaar",
+    "def": "klaar zijn voor gebruik of hulp",
+    "tr": "hazır olmak, hazır beklemek",
+    "en": "to be ready, to stand by",
+    "ar": "يكون جاهزًا، على أهبة الاستعداد",
+    "fr": "être prêt, se tenir à disposition"
+  },
+  {
+    "nl": "klantgericht",
+    "type": "adj",
+    "def": "iemand die klantgericht is, vindt het belangrijk om zijn klanten zo goed mogelijk te helpen",
+    "tr": "müşteri odaklı",
+    "en": "customer-oriented",
+    "ar": "موجّه نحو العميل",
+    "fr": "orienté client"
+  },
+  {
+    "nl": "omscholen",
+    "type": "verb",
+    "perfectum": "omgeschoold",
+    "imperfectum": "schoolde om",
+    "def": "iemand opleiden voor een ander beroep dan hij of zij al had",
+    "tr": "meslek değiştirmek için yeniden eğitmek",
+    "en": "to retrain (for another profession)",
+    "ar": "يعيد تأهيله لمهنة أخرى",
+    "fr": "reconvertir, recycler professionnellement"
+  },
+  {
+    "nl": "onbehoorlijk",
+    "type": "adj",
+    "def": "onbehoorlijk gedrag is gedrag dat niet netjes of niet volgens de regels is",
+    "syn": [
+      "onfatsoenlijk"
+    ],
+    "tr": "uygunsuz, terbiyesiz",
+    "en": "improper, indecent",
+    "ar": "غير لائق، غير مهذّب",
+    "fr": "inconvenant, incorrect"
+  },
+  {
+    "nl": "opkomen voor",
+    "type": "verb",
+    "perfectum": "opgekomen voor",
+    "imperfectum": "kwam op voor",
+    "def": "iemand of iets proberen te beschermen",
+    "syn": [
+      "verdedigen"
+    ],
+    "tr": "savunmak, arka çıkmak",
+    "en": "to stand up for",
+    "ar": "يدافع عن، يقف مع",
+    "fr": "défendre, prendre la défense de"
+  },
+  {
+    "nl": "opleiden",
+    "type": "verb",
+    "perfectum": "opgeleid",
+    "imperfectum": "leidde op",
+    "def": "zorgen dat iemand een beroep leert",
+    "tr": "yetiştirmek, meslek eğitimi vermek",
+    "en": "to train, to educate (for a profession)",
+    "ar": "يدرّب، يؤهّل مهنيًا",
+    "fr": "former (à un métier)"
+  },
+  {
+    "nl": "overwegen",
+    "type": "verb",
+    "perfectum": "overwogen",
+    "imperfectum": "overwoog",
+    "def": "nadenken over iets als mogelijkheid",
+    "tr": "düşünmek, göz önünde bulundurmak",
+    "en": "to consider",
+    "ar": "يفكّر في، يأخذ بعين الاعتبار",
+    "fr": "envisager, considérer"
+  },
+  {
+    "nl": "uitpluizen",
+    "type": "verb",
+    "perfectum": "uitgeplozen",
+    "imperfectum": "ploos uit",
+    "def": "tot in detail uitzoeken",
+    "tr": "didik didik araştırmak",
+    "en": "to sift through, to examine in detail",
+    "ar": "يمحّص، يدقّق في التفاصيل",
+    "fr": "éplucher, examiner en détail"
+  },
+  {
+    "nl": "vaarwel",
+    "type": "phrase",
+    "def": "dit zeg je als je voor een lange tijd weggaat",
+    "tr": "elveda",
+    "en": "farewell",
+    "ar": "وداعًا",
+    "fr": "adieu"
+  },
+  {
+    "nl": "verbergen",
+    "type": "verb",
+    "perfectum": "verborgen",
+    "imperfectum": "verborg",
+    "def": "zorgen dat niemand het ziet",
+    "syn": [
+      "verstoppen"
+    ],
+    "tr": "gizlemek, saklamak",
+    "en": "to conceal, to hide",
+    "ar": "يخفي، يستر",
+    "fr": "dissimuler, cacher"
+  },
+  {
+    "nl": "vergroten",
+    "type": "verb",
+    "perfectum": "vergroot",
+    "imperfectum": "vergrootte",
+    "def": "groter maken (tegenstelling: verkleinen)",
+    "tr": "büyütmek, artırmak",
+    "en": "to enlarge, to increase",
+    "ar": "يكبّر، يزيد",
+    "fr": "agrandir, augmenter"
+  },
+  {
+    "nl": "verkennen",
+    "type": "verb",
+    "perfectum": "verkend",
+    "imperfectum": "verkende",
+    "def": "van tevoren onderzoeken hoe iets is",
+    "tr": "keşfetmek, önceden araştırmak",
+    "en": "to explore, to scout out",
+    "ar": "يستكشف، يستطلع",
+    "fr": "explorer, reconnaître"
+  },
+  {
+    "nl": "voorzien",
+    "type": "verb",
+    "perfectum": "voorzien",
+    "imperfectum": "voorzag",
+    "def": "zorgen dat iets er is, geven",
+    "tr": "sağlamak, tedarik etmek",
+    "en": "to provide, to supply",
+    "ar": "يوفّر، يزوّد",
+    "fr": "fournir, pourvoir"
+  },
+  {
+    "nl": "aangaan",
+    "type": "verb",
+    "perfectum": "aangegaan",
+    "imperfectum": "ging aan",
+    "def": "betreffen; belangrijk zijn voor",
+    "tr": "ilgilendirmek",
+    "en": "to concern, to be of concern to",
+    "ar": "يخصّ، يعني (شخصًا)",
+    "fr": "concerner, regarder (qqn)"
+  },
+  {
+    "nl": "aankaarten",
+    "type": "verb",
+    "perfectum": "aangekaart",
+    "imperfectum": "kaartte aan",
+    "def": "beginnen met erover te praten",
+    "tr": "gündeme getirmek, dile getirmek",
+    "en": "to raise (an issue), to bring up",
+    "ar": "يطرح (موضوعًا)، يثير",
+    "fr": "aborder (un sujet), soulever"
+  },
+  {
+    "nl": "assertief",
+    "type": "adj",
+    "def": "een assertieve persoon durft voor zichzelf op te komen",
+    "tr": "girişken, kendini savunabilen",
+    "en": "assertive",
+    "ar": "حازم، يدافع عن نفسه",
+    "fr": "affirmé, qui s'affirme"
+  },
+  {
+    "nl": "bescheiden",
+    "type": "adj",
+    "def": "een bescheiden persoon maakt zichzelf niet te belangrijk",
+    "tr": "alçakgönüllü, mütevazı",
+    "en": "modest, humble",
+    "ar": "متواضع",
+    "fr": "modeste"
+  },
+  {
+    "nl": "bezwaard",
+    "type": "adj",
+    "def": "een naar en ongemakkelijk gevoel",
+    "tr": "vicdanı rahatsız, huzursuz",
+    "en": "uneasy, troubled (in conscience)",
+    "ar": "مثقل الضمير، غير مرتاح",
+    "fr": "mal à l'aise, la conscience lourde"
+  },
+  {
+    "nl": "constateren",
+    "type": "verb",
+    "perfectum": "geconstateerd",
+    "imperfectum": "constateerde",
+    "def": "iets bepalen nadat je het hebt gelezen of gehoord; merken dat iets zo is",
+    "syn": [
+      "vaststellen"
+    ],
+    "tr": "saptamak, tespit etmek",
+    "en": "to observe, to note (establish a fact)",
+    "ar": "يلاحظ، يثبت (واقعة)",
+    "fr": "constater"
+  },
+  {
+    "nl": "aanstelling",
+    "article": "de",
+    "type": "noun",
+    "def": "een functie (werk, baan)",
+    "tr": "atama, göreve alınma",
+    "en": "appointment, position",
+    "ar": "تعيين، وظيفة",
+    "fr": "nomination, poste"
+  },
+  {
+    "nl": "auteur",
+    "article": "de",
+    "type": "noun",
+    "def": "de schrijver of schrijfster van een boek",
+    "tr": "yazar",
+    "en": "author",
+    "ar": "مؤلّف",
+    "fr": "auteur"
+  },
+  {
+    "nl": "consequentie",
+    "article": "de",
+    "type": "noun",
+    "def": "het logische gevolg",
+    "tr": "sonuç, netice",
+    "en": "consequence",
+    "ar": "نتيجة، تبعة",
+    "fr": "conséquence"
+  },
+  {
+    "nl": "bezigheid",
+    "article": "de",
+    "type": "noun",
+    "def": "iets waarmee je bezig bent",
+    "syn": [
+      "de activiteit"
+    ],
+    "tr": "meşguliyet, uğraş",
+    "en": "occupation, activity",
+    "ar": "انشغال، نشاط",
+    "fr": "occupation, activité"
+  },
+  {
+    "nl": "druk",
+    "article": "de",
+    "type": "noun",
+    "def": "de dwingende vraag om iets te doen",
+    "tr": "baskı",
+    "en": "pressure",
+    "ar": "ضغط",
+    "fr": "pression"
+  },
+  {
+    "nl": "hiërarchie",
+    "article": "de",
+    "type": "noun",
+    "def": "de structuur van een organisatie waarbij sommige mensen de baas zijn van andere mensen",
+    "syn": [
+      "de rangorde"
+    ],
+    "tr": "hiyerarşi",
+    "en": "hierarchy",
+    "ar": "تسلسل هرمي",
+    "fr": "hiérarchie"
+  },
+  {
+    "nl": "misstand",
+    "article": "de",
+    "type": "noun",
+    "def": "een slechte toestand in de maatschappij",
+    "tr": "toplumsal kötülük, aksaklık",
+    "en": "abuse, social ill",
+    "ar": "خلل اجتماعي، وضع فاسد",
+    "fr": "abus, dysfonctionnement social"
+  },
+  {
+    "nl": "neiging",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat je steeds weer doet of wilt doen",
+    "tr": "eğilim, meyil",
+    "en": "tendency, inclination",
+    "ar": "ميل، نزعة",
+    "fr": "tendance, penchant"
+  },
+  {
+    "nl": "stemming",
+    "article": "de",
+    "type": "noun",
+    "def": "de sfeer",
+    "tr": "hava, ruh hâli (ortam)",
+    "en": "mood, atmosphere",
+    "ar": "مزاج، أجواء",
+    "fr": "humeur, ambiance"
+  },
+  {
+    "nl": "discreet",
+    "type": "adj",
+    "def": "als je iets discreet doet, doe je het met gevoel voor wat wel en wat niet bekend moet worden",
+    "tr": "ketum, ağzı sıkı",
+    "en": "discreet",
+    "ar": "كتوم، متحفّظ",
+    "fr": "discret"
+  },
+  {
+    "nl": "enkel",
+    "type": "adv",
+    "def": "alleen maar; uitsluitend",
+    "tr": "yalnızca, sadece",
+    "en": "only, merely",
+    "ar": "فقط، لا غير",
+    "fr": "seulement, uniquement"
+  },
+  {
+    "nl": "extravert",
+    "type": "adj",
+    "def": "extraverte mensen zijn heel open: ze maken makkelijk contact en ze zeggen wat ze denken (tegenstelling: introvert)",
+    "tr": "dışa dönük",
+    "en": "extroverted",
+    "ar": "منفتح، اجتماعي",
+    "fr": "extraverti"
+  },
+  {
+    "nl": "indien",
+    "type": "conj",
+    "def": "als",
+    "tr": "eğer, şayet (resmî)",
+    "en": "if (formal)",
+    "ar": "إذا (في السياق الرسمي)",
+    "fr": "si (formel)"
+  },
+  {
+    "nl": "instemmen met",
+    "type": "verb",
+    "perfectum": "ingestemd met",
+    "imperfectum": "stemde in met",
+    "def": "goedvinden",
+    "syn": [
+      "goedkeuren"
+    ],
+    "tr": "onaylamak, kabul etmek",
+    "en": "to agree to, to consent to",
+    "ar": "يوافق على",
+    "fr": "approuver, consentir à"
+  },
+  {
+    "nl": "introvert",
+    "type": "adj",
+    "def": "introverte mensen houden hun gedachten meestal voor zichzelf en gedragen zich rustig (tegenstelling: extravert)",
+    "tr": "içe dönük",
+    "en": "introverted",
+    "ar": "انطوائي",
+    "fr": "introverti"
+  },
+  {
+    "nl": "letterlijk",
+    "type": "adj",
+    "def": "precies zoals de woorden het zeggen (tegenstelling: figuurlijk)",
+    "tr": "kelimesi kelimesine, gerçek anlamda",
+    "en": "literal, literally",
+    "ar": "حرفي، حرفيًا",
+    "fr": "littéral, littéralement"
+  },
+  {
+    "nl": "meespelen",
+    "type": "verb",
+    "perfectum": "meegespeeld",
+    "imperfectum": "speelde mee",
+    "def": "invloed hebben",
+    "tr": "rol oynamak, etkili olmak",
+    "en": "to play a role, to be a factor",
+    "ar": "يلعب دورًا، يكون عاملًا مؤثرًا",
+    "fr": "entrer en jeu, jouer un rôle"
+  },
+  {
+    "nl": "oprecht",
+    "type": "adj",
+    "def": "oprechte mensen zeggen eerlijk wat ze voelen en wat ze denken",
+    "tr": "samimi, içten",
+    "en": "sincere, genuine",
+    "ar": "صادق، مخلص",
+    "fr": "sincère"
+  },
+  {
+    "nl": "peilen",
+    "type": "verb",
+    "perfectum": "gepeild",
+    "imperfectum": "peilde",
+    "def": "onderzoeken hoe men over iets denkt",
+    "tr": "nabzını yoklamak, kamuoyunu ölçmek",
+    "en": "to gauge, to sound out (opinion)",
+    "ar": "يستطلع الرأي، يجسّ النبض",
+    "fr": "sonder (l'opinion)"
+  },
+  {
+    "nl": "streven naar",
+    "type": "verb",
+    "perfectum": "gestreefd naar",
+    "imperfectum": "streefde naar",
+    "def": "willen bereiken",
+    "tr": "hedeflemek, ulaşmaya çalışmak",
+    "en": "to strive for, to aim for",
+    "ar": "يسعى إلى، يصبو إلى",
+    "fr": "aspirer à, viser"
+  },
+  {
+    "nl": "subtiel",
+    "type": "adj",
+    "def": "subtiele dingen kun je alleen begrijpen of waarnemen als je er aandacht voor hebt",
+    "tr": "ince, sezilmesi güç",
+    "en": "subtle",
+    "ar": "دقيق، خفيّ",
+    "fr": "subtil"
+  },
+  {
+    "nl": "tegenspreken",
+    "type": "verb",
+    "perfectum": "tegengesproken",
+    "imperfectum": "sprak tegen",
+    "def": "als reactie op een uitspraak iets anders zeggen",
+    "tr": "karşı çıkmak, yalanlamak",
+    "en": "to contradict",
+    "ar": "يناقض، يعارض القول",
+    "fr": "contredire"
+  },
+  {
+    "nl": "vijandig",
+    "type": "adj",
+    "def": "vijandige zaken zijn als van een vijand",
+    "tr": "düşmanca, hasmane",
+    "en": "hostile",
+    "ar": "عدائي",
+    "fr": "hostile"
+  },
+  {
+    "nl": "voorleggen",
+    "type": "verb",
+    "perfectum": "voorgelegd",
+    "imperfectum": "legde voor",
+    "def": "iemands mening vragen over iets",
+    "tr": "sunmak, görüşüne sunmak",
+    "en": "to put before, to submit (for an opinion)",
+    "ar": "يعرض على (لأخذ الرأي)",
+    "fr": "soumettre, présenter (pour avis)"
+  },
+  {
+    "nl": "vrijuit",
+    "type": "adv",
+    "def": "zonder je te laten beperken",
+    "tr": "serbestçe, çekinmeden",
+    "en": "freely, openly",
+    "ar": "بحرية، دون تحفّظ",
+    "fr": "librement, sans retenue"
+  },
+  {
+    "nl": "zich permitteren",
+    "type": "verb",
+    "perfectum": "zich gepermitteerd",
+    "imperfectum": "permitteerde zich",
+    "def": "jezelf toestaan; de vrijheid nemen",
+    "syn": [
+      "zich veroorloven"
+    ],
+    "tr": "kendine izin vermek, göze almak",
+    "en": "to allow oneself, to afford (to do sth)",
+    "ar": "يسمح لنفسه، يتحمّل (فعل شيء)",
+    "fr": "se permettre"
+  },
+  {
+    "nl": "zich uitspreken",
+    "type": "verb",
+    "perfectum": "zich uitgesproken",
+    "imperfectum": "sprak zich uit",
+    "def": "vertellen wat je voelt of wat je ergens over denkt",
+    "tr": "görüşünü açıkça belirtmek",
+    "en": "to speak out, to express one's opinion",
+    "ar": "يعبّر عن رأيه علنًا",
+    "fr": "se prononcer, s'exprimer"
+  },
+  {
+    "nl": "zwijgen",
+    "type": "verb",
+    "perfectum": "gezwegen",
+    "imperfectum": "zweeg",
+    "def": "niets zeggen (tegenstelling: spreken)",
+    "tr": "susmak",
+    "en": "to be silent, to keep quiet",
+    "ar": "يصمت، يسكت",
+    "fr": "se taire"
+  },
+  {
+    "nl": "actueel",
+    "type": "adj",
+    "def": "iets wat actueel is, vindt nu plaats en is nu belangrijk",
+    "tr": "güncel",
+    "en": "current, topical",
+    "ar": "راهن، آنيّ",
+    "fr": "actuel, d'actualité"
+  },
+  {
+    "nl": "afkrijgen",
+    "type": "verb",
+    "perfectum": "afgekregen",
+    "imperfectum": "kreeg af",
+    "def": "afmaken, afronden",
+    "tr": "bitirebilmek, tamamlamak",
+    "en": "to get finished, to complete",
+    "ar": "يتمكّن من إنهاء، يُتمّ",
+    "fr": "réussir à terminer, achever"
+  },
+  {
+    "nl": "allang",
+    "type": "adv",
+    "def": "al lange tijd",
+    "tr": "çoktan, uzun zamandır",
+    "en": "long since, for a long time already",
+    "ar": "منذ زمن طويل",
+    "fr": "depuis longtemps"
+  },
+  {
+    "nl": "angstig",
+    "type": "adj",
+    "def": "iemand die angstig is, is bang voor gevaar",
+    "tr": "korkulu, endişeli",
+    "en": "anxious, fearful",
+    "ar": "خائف، قلق",
+    "fr": "anxieux, craintif"
+  },
+  {
+    "nl": "applaudisseren",
+    "type": "verb",
+    "perfectum": "geapplaudisseerd",
+    "imperfectum": "applaudisseerde",
+    "def": "mensen die met hun handen op elkaar slaan om te laten merken dat ze iets mooi of goed vinden; klappen",
+    "tr": "alkışlamak",
+    "en": "to applaud",
+    "ar": "يصفّق",
+    "fr": "applaudir"
+  },
+  {
+    "nl": "boeiend",
+    "type": "adj",
+    "def": "interessant",
+    "tr": "sürükleyici, ilgi çekici",
+    "en": "fascinating, gripping",
+    "ar": "شيّق، آسر",
+    "fr": "captivant, passionnant"
+  },
+  {
+    "nl": "column",
+    "article": "de",
+    "type": "noun",
+    "def": "een regelmatig verschijnend stukje van een schrijver in een krant of tijdschrift",
+    "tr": "köşe yazısı",
+    "en": "column (newspaper)",
+    "ar": "عمود صحفي",
+    "fr": "chronique, billet"
+  },
+  {
+    "nl": "enkeling",
+    "article": "de",
+    "type": "noun",
+    "def": "heel weinig mensen",
+    "tr": "birkaç kişi, azınlık",
+    "en": "a few individuals",
+    "ar": "قلّة، أفراد قليلون",
+    "fr": "quelques rares individus"
+  },
+  {
+    "nl": "kern",
+    "article": "de",
+    "type": "noun",
+    "def": "het belangrijkste deel van iets",
+    "tr": "öz, çekirdek",
+    "en": "core, essence",
+    "ar": "الجوهر، اللبّ",
+    "fr": "noyau, essentiel"
+  },
+  {
+    "nl": "kudde",
+    "article": "de",
+    "type": "noun",
+    "def": "een groep dieren, bijv. schapen",
+    "tr": "sürü",
+    "en": "herd, flock",
+    "ar": "قطيع",
+    "fr": "troupeau"
+  },
+  {
+    "nl": "notitie",
+    "article": "de",
+    "type": "noun",
+    "def": "een korte tekst die je opschrijft om iets te onthouden",
+    "syn": [
+      "de aantekening"
+    ],
+    "tr": "not",
+    "en": "note",
+    "ar": "ملاحظة مكتوبة",
+    "fr": "note"
+  },
+  {
+    "nl": "opstand",
+    "article": "de",
+    "type": "noun",
+    "def": "het verzet van een grote groep mensen",
+    "tr": "ayaklanma, isyan",
+    "en": "uprising, revolt",
+    "ar": "انتفاضة، تمرّد",
+    "fr": "soulèvement, révolte"
+  },
+  {
+    "nl": "wetenschap",
+    "article": "de",
+    "type": "noun",
+    "def": "het onderzoek naar hoe dingen zijn of werken",
+    "tr": "bilim",
+    "en": "science",
+    "ar": "العلم",
+    "fr": "science"
+  },
+  {
+    "nl": "figuurlijk",
+    "type": "adj",
+    "def": "iemand die een woord figuurlijk gebruikt, bedoelt iets anders dan het woord letterlijk betekent (tegenstelling: letterlijk)",
+    "tr": "mecazi, mecazen",
+    "en": "figurative, figuratively",
+    "ar": "مجازي، مجازًا",
+    "fr": "figuré, au figuré"
+  },
+  {
+    "nl": "gehoorzamen",
+    "type": "verb",
+    "perfectum": "gehoorzaamd",
+    "imperfectum": "gehoorzaamde",
+    "def": "doen wat men van je vraagt",
+    "tr": "itaat etmek, söz dinlemek",
+    "en": "to obey",
+    "ar": "يطيع",
+    "fr": "obéir"
+  },
+  {
+    "nl": "betoog",
+    "article": "het",
+    "type": "noun",
+    "def": "een verhaal waarmee je iets wilt verklaren of bewijzen",
+    "tr": "sav, argümanlı konuşma",
+    "en": "argument, discourse (reasoned case)",
+    "ar": "حجّة، خطاب استدلالي",
+    "fr": "argumentation, exposé"
+  },
+  {
+    "nl": "kanaal",
+    "article": "het",
+    "type": "noun",
+    "def": "via kanalen: vanuit verschillende informatiebronnen",
+    "tr": "kanal (bilgi kaynağı)",
+    "en": "channel (source of information)",
+    "ar": "قناة (مصدر معلومات)",
+    "fr": "canal (source d'information)"
+  },
+  {
+    "nl": "podium",
+    "article": "het",
+    "type": "noun",
+    "def": "een verhoging waarop mensen uit de zaal je goed kunnen zien",
+    "syn": [
+      "het toneel"
+    ],
+    "tr": "sahne, podyum",
+    "en": "stage, podium",
+    "ar": "منصّة، خشبة المسرح",
+    "fr": "scène, podium"
+  },
+  {
+    "nl": "indrukwekkend",
+    "type": "adj",
+    "def": "iets wat indrukwekkend is, maakt veel indruk",
+    "tr": "etkileyici",
+    "en": "impressive",
+    "ar": "مثير للإعجاب",
+    "fr": "impressionnant"
+  },
+  {
+    "nl": "juichen",
+    "type": "verb",
+    "perfectum": "gejuicht",
+    "imperfectum": "juichte",
+    "def": "je vreugde tonen door te schreeuwen",
+    "tr": "tezahürat yapmak, sevinçle bağırmak",
+    "en": "to cheer",
+    "ar": "يهتف فرحًا",
+    "fr": "acclamer, pousser des cris de joie"
+  },
+  {
+    "nl": "keurig",
+    "type": "adj",
+    "def": "in iets wat keurig is, kun je geen fouten vinden; iemand die keurig is, gedraagt zich zoals het hoort en ziet er netjes uit",
+    "syn": [
+      "net"
+    ],
+    "tr": "düzgün, tertipli (kusursuz)",
+    "en": "neat, proper",
+    "ar": "أنيق، لائق",
+    "fr": "impeccable, comme il faut"
+  },
+  {
+    "nl": "nuanceren",
+    "type": "verb",
+    "perfectum": "genuanceerd",
+    "imperfectum": "nuanceerde",
+    "def": "een klein beetje veranderen, om het beter of duidelijker te maken",
+    "tr": "nüans katmak, inceltmek",
+    "en": "to nuance, to qualify (a statement)",
+    "ar": "يضفي دقّة، يعدّل قولًا بلطف",
+    "fr": "nuancer"
+  },
+  {
+    "nl": "nutteloos",
+    "type": "adj",
+    "def": "iets wat nutteloos is, heeft geen zin (tegenstelling: nuttig)",
+    "syn": [
+      "zinloos"
+    ],
+    "tr": "yararsız, işe yaramaz",
+    "en": "useless",
+    "ar": "عديم الفائدة",
+    "fr": "inutile"
+  },
+  {
+    "nl": "opeisen",
+    "type": "verb",
+    "perfectum": "opgeëist",
+    "imperfectum": "eiste op",
+    "def": "zeggen dat je het recht hebt om iets te hebben",
+    "tr": "hak iddia etmek, talep etmek",
+    "en": "to claim, to demand (as a right)",
+    "ar": "يطالب بـ، يدّعي حقًا في",
+    "fr": "revendiquer, réclamer"
+  },
+  {
+    "nl": "overslaan",
+    "type": "verb",
+    "perfectum": "overgeslagen",
+    "imperfectum": "sloeg over",
+    "def": "iets niet doen terwijl dat wel logisch zou zijn",
+    "tr": "atlamak, es geçmek",
+    "en": "to skip",
+    "ar": "يتخطّى، يتجاوز",
+    "fr": "sauter, passer (qch)"
+  },
+  {
+    "nl": "uitlopen",
+    "type": "verb",
+    "perfectum": "uitgelopen",
+    "imperfectum": "liep uit",
+    "def": "langer duren dan afgesproken is",
+    "tr": "uzamak, sarkmak (süre)",
+    "en": "to run late, to overrun",
+    "ar": "يمتدّ أطول من المقرر، يتأخر",
+    "fr": "déborder, durer plus que prévu"
+  },
+  {
+    "nl": "uitweiden",
+    "type": "verb",
+    "perfectum": "uitgeweid",
+    "imperfectum": "weidde uit",
+    "def": "te lang over iets praten",
+    "tr": "uzun uzadıya anlatmak, lafı uzatmak",
+    "en": "to digress, to go on at length",
+    "ar": "يُسهب، يطيل الحديث",
+    "fr": "s'étendre, faire des digressions"
+  },
+  {
+    "nl": "vaststellen",
+    "type": "verb",
+    "perfectum": "vastgesteld",
+    "imperfectum": "stelde vast",
+    "def": "bepalen nadat je iets hebt gelezen of gehoord; merken dat iets zo is",
+    "syn": [
+      "constateren"
+    ],
+    "tr": "belirlemek, tespit etmek",
+    "en": "to determine, to establish",
+    "ar": "يحدّد، يقرّر (بعد التحقق)",
+    "fr": "déterminer, établir"
+  },
+  {
+    "nl": "vermelden",
+    "type": "verb",
+    "perfectum": "vermeld",
+    "imperfectum": "vermeldde",
+    "def": "officieel laten weten; officieel noemen",
+    "tr": "belirtmek, zikretmek",
+    "en": "to state, to mention (officially)",
+    "ar": "يذكر رسميًا، يشير إلى",
+    "fr": "mentionner, indiquer"
+  },
+  {
+    "nl": "verontwaardigd",
+    "type": "adj",
+    "def": "verontwaardigde mensen zijn boos omdat ze iets niet goed of eerlijk vinden",
+    "tr": "öfkeli, isyan eden (haksızlığa)",
+    "en": "indignant, outraged",
+    "ar": "مستاء، ساخط",
+    "fr": "indigné"
+  },
+  {
+    "nl": "wijden",
+    "type": "verb",
+    "perfectum": "gewijd",
+    "imperfectum": "wijdde",
+    "def": "besteden aan",
+    "tr": "adamak, ayırmak (zaman, dikkat)",
+    "en": "to devote (to)",
+    "ar": "يكرّس، يخصّص لـ",
+    "fr": "consacrer (à)"
+  },
+  {
+    "nl": "zinloos",
+    "type": "adj",
+    "def": "iets is zinloos als het je niet helpt je doel te bereiken (tegenstelling: zinvol)",
+    "tr": "anlamsız, boşuna",
+    "en": "pointless, meaningless",
+    "ar": "بلا معنى، عبثي",
+    "fr": "vain, dénué de sens"
+  },
+  {
+    "nl": "zinvol",
+    "type": "adj",
+    "def": "zinvolle zaken hebben zin (tegenstelling: zinloos)",
+    "syn": [
+      "nuttig"
+    ],
+    "tr": "anlamlı, faydalı",
+    "en": "meaningful, worthwhile",
+    "ar": "ذو معنى، مُجدٍ",
+    "fr": "sensé, utile"
+  }
+]

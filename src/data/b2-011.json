@@ -1,0 +1,1027 @@
+[
+  {
+    "nl": "afleggen",
+    "type": "verb",
+    "perfectum": "afgelegd",
+    "imperfectum": "legde af",
+    "def": "gaan",
+    "tr": "(mesafe) kat etmek",
+    "en": "to cover (a distance), to travel",
+    "ar": "يقطع (مسافة)",
+    "fr": "parcourir (une distance)"
+  },
+  {
+    "nl": "bedragen",
+    "type": "verb",
+    "perfectum": "bedragen",
+    "imperfectum": "bedroeg",
+    "def": "is bij elkaar opgeteld",
+    "tr": "tutmak, (toplamı) etmek",
+    "en": "to amount to",
+    "ar": "يبلغ، يصل مجموعه إلى",
+    "fr": "s'élever à"
+  },
+  {
+    "nl": "binnenlands",
+    "type": "adj",
+    "def": "binnenlandse zaken hebben met het land binnen de eigen grenzen te maken (tegenstelling: buitenlands)",
+    "tr": "yurt içi, iç (ülke içi)",
+    "en": "domestic, internal (within a country)",
+    "ar": "داخلي (داخل البلد)",
+    "fr": "intérieur, national"
+  },
+  {
+    "nl": "beschikbaarheid",
+    "article": "de",
+    "type": "noun",
+    "def": "iets dat beschikbaar is, is vrij om te gebruiken of te krijgen",
+    "tr": "kullanılabilirlik, mevcudiyet",
+    "en": "availability",
+    "ar": "توفّر، إتاحة",
+    "fr": "disponibilité"
+  },
+  {
+    "nl": "krimp",
+    "article": "de",
+    "type": "noun",
+    "def": "kleiner worden",
+    "tr": "küçülme, daralma",
+    "en": "shrinkage, contraction",
+    "ar": "انكماش، تقلّص",
+    "fr": "contraction, rétrécissement"
+  },
+  {
+    "nl": "luchtvaart",
+    "article": "de",
+    "type": "noun",
+    "def": "het verkeer in de lucht",
+    "tr": "havacılık",
+    "en": "aviation",
+    "ar": "الطيران",
+    "fr": "aviation"
+  },
+  {
+    "nl": "mate",
+    "article": "de",
+    "type": "noun",
+    "def": "een hoeveelheid van iets abstracts (in lichte mate: een klein beetje)",
+    "tr": "derece, ölçü (soyut miktar)",
+    "en": "degree, extent",
+    "ar": "درجة، قدر",
+    "fr": "mesure, degré"
+  },
+  {
+    "nl": "mobiliteit",
+    "article": "de",
+    "type": "noun",
+    "def": "hoe vaak mensen zich verplaatsen en op welke manier",
+    "tr": "hareketlilik, ulaşım hareketliliği",
+    "en": "mobility",
+    "ar": "التنقّل، الحركية",
+    "fr": "mobilité"
+  },
+  {
+    "nl": "omvang",
+    "article": "de",
+    "type": "noun",
+    "def": "de grootte",
+    "tr": "büyüklük, kapsam",
+    "en": "size, scope",
+    "ar": "حجم، نطاق",
+    "fr": "ampleur, taille"
+  },
+  {
+    "nl": "opbouw",
+    "article": "de",
+    "type": "noun",
+    "def": "bouwen; tot een geheel maken",
+    "tr": "yapılanma, kuruluş",
+    "en": "build-up, structure",
+    "ar": "بناء، تركيب",
+    "fr": "construction, structure"
+  },
+  {
+    "nl": "recreatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het verschijnsel dat mensen in hun vrije tijd leuke dingen doen op een daarvoor ingerichte plek",
+    "tr": "rekreasyon, boş zaman etkinliği",
+    "en": "recreation, leisure activity",
+    "ar": "الترفيه، الاستجمام",
+    "fr": "loisirs, activités récréatives"
+  },
+  {
+    "nl": "samenstelling",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop iets is samengesteld; hoe en waaruit het is opgebouwd",
+    "tr": "bileşim, yapı",
+    "en": "composition, make-up",
+    "ar": "تركيب، تكوين",
+    "fr": "composition"
+  },
+  {
+    "nl": "scootmobiel",
+    "article": "de",
+    "type": "noun",
+    "def": "electrisch vervoersmiddel voor mensen die beperkt zijn in hun mobiliteit (bijv. door ouderdom of invaliditeit)",
+    "tr": "engelli akülü aracı",
+    "en": "mobility scooter",
+    "ar": "سكوتر كهربائي لذوي الحركة المحدودة",
+    "fr": "scooter électrique pour personnes à mobilité réduite"
+  },
+  {
+    "nl": "tendens",
+    "article": "de",
+    "type": "noun",
+    "def": "de richting waarin iets zich ontwikkelt",
+    "tr": "eğilim, gidişat",
+    "en": "tendency, trend",
+    "ar": "اتجاه، نزعة",
+    "fr": "tendance"
+  },
+  {
+    "nl": "uitlaatgassen",
+    "article": "de",
+    "type": "noun",
+    "def": "de gassen die naar buiten gaan als bijv. benzine in een motor wordt verbrand",
+    "tr": "egzoz gazları",
+    "en": "exhaust fumes",
+    "ar": "غازات العادم",
+    "fr": "gaz d'échappement"
+  },
+  {
+    "nl": "uitstoot",
+    "article": "de",
+    "type": "noun",
+    "def": "gassen of vloeistoffen die naar buiten komen bij fabrieken of auto's",
+    "tr": "emisyon, salım",
+    "en": "emission",
+    "ar": "انبعاثات",
+    "fr": "émission"
+  },
+  {
+    "nl": "veerpont",
+    "article": "de",
+    "type": "noun",
+    "def": "een platte boot die mensen en voertuigen naar de overkant van het water brengt",
+    "tr": "araba vapuru, feribot",
+    "en": "ferry",
+    "ar": "عبّارة",
+    "fr": "bac, ferry"
+  },
+  {
+    "nl": "verplaatsing",
+    "article": "de",
+    "type": "noun",
+    "def": "van de ene plaats naar de ander plaats gaan",
+    "tr": "yer değiştirme, seyahat etme",
+    "en": "movement, journey (from place to place)",
+    "ar": "تنقّل، انتقال",
+    "fr": "déplacement"
+  },
+  {
+    "nl": "verschuiving",
+    "article": "de",
+    "type": "noun",
+    "def": "verandering",
+    "tr": "kayma, değişim",
+    "en": "shift",
+    "ar": "تحوّل، إزاحة",
+    "fr": "glissement, décalage"
+  },
+  {
+    "nl": "explosief",
+    "type": "adj",
+    "def": "iets wat explosief is, explodeert gemakkelijk (figuurlijk: ongelofelijk snel toenemen/stijgen)",
+    "tr": "patlayıcı, patlama gibi (artış)",
+    "en": "explosive",
+    "ar": "متفجّر، انفجاري",
+    "fr": "explosif"
+  },
+  {
+    "nl": "vraagstuk",
+    "article": "het",
+    "type": "noun",
+    "def": "iets wat opgelost moet worden; een groot probleem",
+    "syn": [
+      "de kwestie"
+    ],
+    "tr": "mesele, sorun",
+    "en": "issue, problem",
+    "ar": "مسألة، إشكالية",
+    "fr": "problème, question"
+  },
+  {
+    "nl": "meerijden",
+    "type": "verb",
+    "perfectum": "meegereden",
+    "imperfectum": "reed mee",
+    "def": "een of meerdere personen rijden met de automobilist mee",
+    "tr": "birinin arabasına binmek, birlikte gitmek",
+    "en": "to ride along, to carpool",
+    "ar": "يركب مع شخص آخر في سيارته",
+    "fr": "faire le trajet avec quelqu'un, covoiturer"
+  },
+  {
+    "nl": "onderverdelen",
+    "type": "verb",
+    "perfectum": "onderverdeeld",
+    "imperfectum": "verdeelde onder",
+    "def": "een groter deel verdelen in verschillende categorieën",
+    "tr": "alt bölümlere ayırmak",
+    "en": "to subdivide",
+    "ar": "يقسّم إلى فئات فرعية",
+    "fr": "subdiviser"
+  },
+  {
+    "nl": "relateren",
+    "type": "verb",
+    "perfectum": "gerelateerd",
+    "imperfectum": "relateerde",
+    "def": "twee of meer zaken met elkaar in verband brengen",
+    "tr": "ilişkilendirmek",
+    "en": "to relate, to link",
+    "ar": "يربط بين",
+    "fr": "mettre en relation, relier"
+  },
+  {
+    "nl": "ruimtelijk",
+    "type": "adj",
+    "def": "ruimtelijke zaken hebben te maken met de (openbare) ruimte (ruimtelijke ordening: planologie voor een bepaald gebied)",
+    "tr": "mekânsal, alan kullanımına dair",
+    "en": "spatial (planning)",
+    "ar": "مكاني، متعلّق بتخطيط الحيّز",
+    "fr": "spatial, d'aménagement du territoire"
+  },
+  {
+    "nl": "zich begeven",
+    "type": "verb",
+    "perfectum": "zich begeven",
+    "imperfectum": "begaf zich",
+    "def": "ergens naartoe gaan",
+    "tr": "bir yere gitmek, yönelmek",
+    "en": "to make one's way, to proceed (somewhere)",
+    "ar": "يتوجّه إلى",
+    "fr": "se rendre (quelque part)"
+  },
+  {
+    "nl": "zich voordoen",
+    "type": "verb",
+    "perfectum": "zich voorgedaan",
+    "imperfectum": "deed zich voor",
+    "def": "gebeuren; plaatsvinden",
+    "tr": "meydana gelmek, ortaya çıkmak",
+    "en": "to occur, to arise",
+    "ar": "يحدث، يطرأ",
+    "fr": "se produire, survenir"
+  },
+  {
+    "nl": "zodanig",
+    "type": "adv",
+    "def": "zo; op die manier",
+    "tr": "öyle, o şekilde",
+    "en": "such, in such a way",
+    "ar": "بحيث، على هذا النحو",
+    "fr": "tel, de telle sorte"
+  },
+  {
+    "nl": "aandeel",
+    "key": "aandeel-bijdrage",
+    "article": "het",
+    "type": "noun",
+    "def": "het deel; de bijdrage",
+    "tr": "pay, katkı",
+    "en": "share, contribution",
+    "ar": "حصّة، نصيب",
+    "fr": "part, contribution"
+  },
+  {
+    "nl": "bemoedigend",
+    "type": "adj",
+    "def": "moed gevend",
+    "tr": "cesaret verici, umut verici",
+    "en": "encouraging",
+    "ar": "مشجّع",
+    "fr": "encourageant"
+  },
+  {
+    "nl": "bitter",
+    "type": "adj",
+    "def": "uit een bittere opmerking blijkt dat iemand eigenlijk heel boos is",
+    "tr": "acı, kırgın (söz)",
+    "en": "bitter (remark)",
+    "ar": "مرير (تعليق)",
+    "fr": "amer (propos)"
+  },
+  {
+    "nl": "bruisend",
+    "type": "adj",
+    "def": "druk en actief",
+    "tr": "canlı, hareketli",
+    "en": "vibrant, bustling",
+    "ar": "نابض بالحياة، مفعم بالنشاط",
+    "fr": "effervescent, animé"
+  },
+  {
+    "nl": "burgerlijk",
+    "type": "adj",
+    "def": "van de burger (burgerlijk ideaal: de droom van de gemiddelde inwoner van een land)",
+    "tr": "sıradan vatandaşa ait, burjuva",
+    "en": "civil, middle-class",
+    "ar": "مدني، بورجوازي",
+    "fr": "civil, bourgeois"
+  },
+  {
+    "nl": "campagne",
+    "article": "de",
+    "type": "noun",
+    "def": "een grote actie om reclame te maken, om te protesteren of om mensen ergens bewust van te maken",
+    "tr": "kampanya",
+    "en": "campaign",
+    "ar": "حملة",
+    "fr": "campagne"
+  },
+  {
+    "nl": "kanttekening",
+    "article": "de",
+    "type": "noun",
+    "def": "een kleine opmerking",
+    "tr": "çekince, küçük not",
+    "en": "side note, caveat",
+    "ar": "ملاحظة جانبية، تحفّظ",
+    "fr": "remarque, réserve"
+  },
+  {
+    "nl": "leefbaarheid",
+    "article": "de",
+    "type": "noun",
+    "def": "een leefbare situatie is een situatie waarin je goed kunt leven",
+    "tr": "yaşanabilirlik",
+    "en": "liveability",
+    "ar": "قابلية العيش",
+    "fr": "qualité de vie, habitabilité"
+  },
+  {
+    "nl": "oppositie",
+    "article": "de",
+    "type": "noun",
+    "def": "de partijen die niet in de regering zitten",
+    "tr": "muhalefet",
+    "en": "opposition (political)",
+    "ar": "المعارضة",
+    "fr": "opposition"
+  },
+  {
+    "nl": "populariteit",
+    "article": "de",
+    "type": "noun",
+    "def": "populaire mensen of zaken zijn bekend en worden door veel mensen leuk, goed enz. gevonden",
+    "tr": "popülerlik",
+    "en": "popularity",
+    "ar": "شعبية",
+    "fr": "popularité"
+  },
+  {
+    "nl": "recessie",
+    "article": "de",
+    "type": "noun",
+    "def": "een periode dat het slechter gaat met de economie",
+    "tr": "resesyon, ekonomik durgunluk",
+    "en": "recession",
+    "ar": "ركود اقتصادي",
+    "fr": "récession"
+  },
+  {
+    "nl": "rel",
+    "article": "de",
+    "type": "noun",
+    "def": "een ruzie waarbij er veel mensen boos zijn",
+    "tr": "olay, kargaşa (kamuoyunu kızdıran)",
+    "en": "uproar, riot",
+    "ar": "شغب، فضيحة صاخبة",
+    "fr": "esclandre, émeute"
+  },
+  {
+    "nl": "reputatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het beeld dat mensen van iemand of iets hebben",
+    "syn": [
+      "de naam"
+    ],
+    "tr": "itibar, ün",
+    "en": "reputation",
+    "ar": "سمعة",
+    "fr": "réputation"
+  },
+  {
+    "nl": "verstedelijking",
+    "article": "de",
+    "type": "noun",
+    "def": "steeds meer op een stad gaan lijken",
+    "tr": "kentleşme",
+    "en": "urbanization",
+    "ar": "التحضّر",
+    "fr": "urbanisation"
+  },
+  {
+    "nl": "wanhoop",
+    "article": "de",
+    "type": "noun",
+    "def": "een grote angst dat het niet goed zal komen",
+    "tr": "umutsuzluk, çaresizlik",
+    "en": "despair",
+    "ar": "يأس",
+    "fr": "désespoir"
+  },
+  {
+    "nl": "dunbevolkt",
+    "type": "adj",
+    "def": "met weinig inwoners",
+    "tr": "seyrek nüfuslu",
+    "en": "sparsely populated",
+    "ar": "قليل السكان",
+    "fr": "peu peuplé"
+  },
+  {
+    "nl": "enigszins",
+    "type": "adv",
+    "def": "een beetje",
+    "tr": "biraz, bir ölçüde",
+    "en": "somewhat",
+    "ar": "إلى حدّ ما",
+    "fr": "quelque peu"
+  },
+  {
+    "nl": "eveneens",
+    "type": "adv",
+    "def": "ook",
+    "tr": "aynı şekilde, keza",
+    "en": "likewise, also",
+    "ar": "كذلك، أيضًا",
+    "fr": "également"
+  },
+  {
+    "nl": "grijpen",
+    "type": "verb",
+    "perfectum": "gegrepen",
+    "imperfectum": "greep",
+    "def": "met de handen pakken",
+    "tr": "kavramak, tutmak",
+    "en": "to grab, to seize",
+    "ar": "يمسك، يقبض على",
+    "fr": "saisir, attraper"
+  },
+  {
+    "nl": "herstel",
+    "article": "het",
+    "type": "noun",
+    "def": "verbeteren zodat het weer goed wordt",
+    "tr": "toparlanma, iyileşme",
+    "en": "recovery, repair",
+    "ar": "تعافٍ، إصلاح",
+    "fr": "rétablissement, réparation"
+  },
+  {
+    "nl": "imago",
+    "article": "het",
+    "type": "noun",
+    "def": "het beeld dat mensen hebben van iemand of iets",
+    "syn": [
+      "het image"
+    ],
+    "tr": "imaj",
+    "en": "image (public perception)",
+    "ar": "صورة (انطباع عام)",
+    "fr": "image (de marque)"
+  },
+  {
+    "nl": "rijk",
+    "article": "het",
+    "type": "noun",
+    "def": "de overheid",
+    "tr": "devlet, merkezî hükümet",
+    "en": "the State, central government",
+    "ar": "الدولة، الحكومة المركزية",
+    "fr": "l'État"
+  },
+  {
+    "nl": "stempel",
+    "article": "het",
+    "type": "noun",
+    "def": "het wordt zo genoemd",
+    "tr": "damga, yakıştırılan etiket",
+    "en": "label, stamp (attached to someone)",
+    "ar": "وصمة، تصنيف",
+    "fr": "étiquette, marque"
+  },
+  {
+    "nl": "heus",
+    "type": "adv",
+    "def": "echt; werkelijk",
+    "tr": "gerçekten, sahiden",
+    "en": "really, truly",
+    "ar": "حقًّا، فعلًا",
+    "fr": "vraiment"
+  },
+  {
+    "nl": "idyllisch",
+    "type": "adj",
+    "def": "op een idyllische plaats of in een idyllische situatie is er geen gevaar en is iedereen gelukkig",
+    "tr": "cennet gibi, huzurlu",
+    "en": "idyllic",
+    "ar": "مثالي الجمال، وادع",
+    "fr": "idyllique"
+  },
+  {
+    "nl": "kampen met",
+    "type": "verb",
+    "perfectum": "gekampt met",
+    "imperfectum": "kampte met",
+    "def": "last hebben van iets",
+    "tr": "-le boğuşmak, sorun yaşamak",
+    "en": "to struggle with, to face (a problem)",
+    "ar": "يعاني من، يواجه",
+    "fr": "être aux prises avec"
+  },
+  {
+    "nl": "leeglopen",
+    "type": "verb",
+    "perfectum": "leeggelopen",
+    "imperfectum": "liep leeg",
+    "def": "mensen trekken er weg",
+    "tr": "boşalmak (nüfus olarak)",
+    "en": "to empty out, to become depopulated",
+    "ar": "يفرغ من سكانه",
+    "fr": "se vider (de ses habitants)"
+  },
+  {
+    "nl": "materialistisch",
+    "type": "adj",
+    "def": "het feit dat sommige mensen alleen maar geïnteresseerd zijn in geld en spullen",
+    "tr": "materyalist",
+    "en": "materialistic",
+    "ar": "مادّي، ماديّ النزعة",
+    "fr": "matérialiste"
+  },
+  {
+    "nl": "nabij",
+    "type": "prep",
+    "def": "in de buurt van; dichtbij",
+    "tr": "yakınında",
+    "en": "near, close to",
+    "ar": "بالقرب من",
+    "fr": "près de, à proximité de"
+  },
+  {
+    "nl": "noodgedwongen",
+    "type": "adv",
+    "def": "omdat er geen andere oplossing is",
+    "tr": "mecburen, zorunluluktan",
+    "en": "out of necessity, perforce",
+    "ar": "اضطرارًا",
+    "fr": "par nécessité, contraint et forcé"
+  },
+  {
+    "nl": "omslaan",
+    "type": "verb",
+    "perfectum": "omgeslagen",
+    "imperfectum": "sloeg om",
+    "def": "veranderen",
+    "tr": "aniden değişmek, dönmek (hava, ruh hâli)",
+    "en": "to change abruptly, to turn (weather, mood)",
+    "ar": "ينقلب، يتغيّر فجأة",
+    "fr": "basculer, changer brusquement"
+  },
+  {
+    "nl": "sociologisch",
+    "type": "adj",
+    "def": "volgens de wetenschap die het gedrag van mensen bestudeert",
+    "tr": "sosyolojik",
+    "en": "sociological",
+    "ar": "اجتماعي (علم الاجتماع)",
+    "fr": "sociologique"
+  },
+  {
+    "nl": "stedelijk",
+    "type": "adj",
+    "def": "stedelijke dingen hebben te maken met een stad",
+    "tr": "kentsel",
+    "en": "urban",
+    "ar": "حضَري، مديني",
+    "fr": "urbain"
+  },
+  {
+    "nl": "verhelpen",
+    "type": "verb",
+    "perfectum": "verholpen",
+    "imperfectum": "verhielp",
+    "def": "weer goedmaken",
+    "syn": [
+      "herstellen"
+    ],
+    "tr": "gidermek, çözmek (aksaklığı)",
+    "en": "to remedy, to fix",
+    "ar": "يعالج، يصلح (خللًا)",
+    "fr": "remédier à, réparer"
+  },
+  {
+    "nl": "verloederen",
+    "type": "verb",
+    "perfectum": "verloederd",
+    "imperfectum": "verloederde",
+    "def": "langzaam steeds slechter, lelijker of viezer worden",
+    "tr": "çürümeye yüz tutmak, bakımsızlaşmak",
+    "en": "to deteriorate, to go to seed",
+    "ar": "يتدهور، يتردّى",
+    "fr": "se dégrader, se délabrer"
+  },
+  {
+    "nl": "voorgoed",
+    "type": "adv",
+    "def": "voor altijd",
+    "tr": "temelli, sonsuza dek",
+    "en": "for good, permanently",
+    "ar": "إلى الأبد، نهائيًا",
+    "fr": "pour de bon, définitivement"
+  },
+  {
+    "nl": "vooruitstrevend",
+    "type": "adj",
+    "def": "een vooruitstrevende persoon bedenkt en doet nieuwe dingen",
+    "syn": [
+      "progressief"
+    ],
+    "tr": "ilerici",
+    "en": "progressive, forward-thinking",
+    "ar": "تقدّمي",
+    "fr": "progressiste"
+  },
+  {
+    "nl": "zich veroorloven",
+    "type": "verb",
+    "perfectum": "zich veroorloofd",
+    "imperfectum": "veroorloofde zich",
+    "def": "je iets kunnen veroorloven: genoeg geld hebben om iets te kunnen doen",
+    "tr": "-e gücü yetmek, kendine izin vermek",
+    "en": "to afford, to allow oneself",
+    "ar": "يقدر على تحمّل تكلفة، يسمح لنفسه",
+    "fr": "se permettre, s'offrir"
+  },
+  {
+    "nl": "aarden",
+    "type": "verb",
+    "perfectum": "geaard",
+    "imperfectum": "aardde",
+    "def": "ergens kunnen wennen",
+    "tr": "yeni yere alışmak, uyum sağlamak",
+    "en": "to settle in, to feel at home",
+    "ar": "يتأقلم، يألف المكان",
+    "fr": "s'acclimater, se sentir chez soi"
+  },
+  {
+    "nl": "breien",
+    "type": "verb",
+    "perfectum": "gebreid",
+    "imperfectum": "breide",
+    "def": "met een speciale techniek iets maken van wol of ander materiaal (bijv. een trui of sokken breien)",
+    "tr": "örgü örmek",
+    "en": "to knit",
+    "ar": "يحيك بالصنّارة",
+    "fr": "tricoter"
+  },
+  {
+    "nl": "aanspraak",
+    "article": "de",
+    "type": "noun",
+    "def": "de keer dat mensen met je praten",
+    "tr": "sohbet edecek birinin olması",
+    "en": "company, someone to talk to",
+    "ar": "أنس، من يحادثك",
+    "fr": "compagnie, quelqu'un à qui parler"
+  },
+  {
+    "nl": "boon",
+    "article": "de",
+    "type": "noun",
+    "def": "een lange vrucht met zaden erin, die je als groente kunt eten",
+    "tr": "fasulye",
+    "en": "bean",
+    "ar": "فاصولياء",
+    "fr": "haricot"
+  },
+  {
+    "nl": "geit",
+    "article": "de",
+    "type": "noun",
+    "def": "een dier dat gras eet",
+    "tr": "keçi",
+    "en": "goat",
+    "ar": "ماعز",
+    "fr": "chèvre"
+  },
+  {
+    "nl": "heg",
+    "article": "de",
+    "type": "noun",
+    "def": "een dichte rij lage bomen of struiken als grens van bijv. een tuin",
+    "syn": [
+      "de haag"
+    ],
+    "tr": "çit (bitki)",
+    "en": "hedge",
+    "ar": "سياج نباتي",
+    "fr": "haie"
+  },
+  {
+    "nl": "kalmte",
+    "article": "de",
+    "type": "noun",
+    "def": "de rust",
+    "tr": "sakinlik, soğukkanlılık",
+    "en": "calmness, composure",
+    "ar": "هدوء، رباطة جأش",
+    "fr": "calme, sang-froid"
+  },
+  {
+    "nl": "klusjesman",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die klusjes doet (bijv. kleine reparaties in het huis)",
+    "tr": "tamirci, ev işleri ustası",
+    "en": "handyman",
+    "ar": "عامل تصليحات منزلية",
+    "fr": "homme à tout faire, bricoleur"
+  },
+  {
+    "nl": "omtrek",
+    "article": "de",
+    "type": "noun",
+    "def": "een gebied dat om iets heen ligt",
+    "syn": [
+      "de omgeving"
+    ],
+    "tr": "çevre, dolay",
+    "en": "vicinity, surrounding area",
+    "ar": "المحيط، الجوار",
+    "fr": "alentours, environs"
+  },
+  {
+    "nl": "ontvangst",
+    "article": "de",
+    "type": "noun",
+    "def": "je hebt het ontvangen; in handen gekregen",
+    "tr": "alma, teslim alma",
+    "en": "receipt (of something)",
+    "ar": "استلام، تلقٍّ",
+    "fr": "réception"
+  },
+  {
+    "nl": "rubriek",
+    "article": "de",
+    "type": "noun",
+    "def": "een deel van een krant, tijdschrift of televisieprogramma met telkens hetzelfde onderwerp",
+    "tr": "köşe, bölüm (gazetede)",
+    "en": "column, section (in a paper)",
+    "ar": "باب، زاوية (في صحيفة)",
+    "fr": "rubrique"
+  },
+  {
+    "nl": "saamhorigheid",
+    "article": "de",
+    "type": "noun",
+    "def": "het gevoel dat je bij elkaar hoort",
+    "tr": "birliktelik duygusu, dayanışma",
+    "en": "solidarity, togetherness",
+    "ar": "الترابط، روح الجماعة",
+    "fr": "solidarité, esprit de groupe"
+  },
+  {
+    "nl": "stok",
+    "article": "de",
+    "type": "noun",
+    "def": "een lang, dun, rond stuk hout",
+    "tr": "sopa, değnek",
+    "en": "stick",
+    "ar": "عصا",
+    "fr": "bâton"
+  },
+  {
+    "nl": "tractor",
+    "article": "de",
+    "type": "noun",
+    "def": "een voertuig met een sterke motor waarmee een boer op het land werkt",
+    "syn": [
+      "de trekker"
+    ],
+    "tr": "traktör",
+    "en": "tractor",
+    "ar": "جرّار زراعي",
+    "fr": "tracteur"
+  },
+  {
+    "nl": "vuist",
+    "article": "de",
+    "type": "noun",
+    "def": "een dichte hand",
+    "tr": "yumruk",
+    "en": "fist",
+    "ar": "قبضة اليد",
+    "fr": "poing"
+  },
+  {
+    "nl": "wol",
+    "article": "de",
+    "type": "noun",
+    "def": "het zachte, dikke haar van schapen, dat gebruikt wordt om kleding van te maken",
+    "tr": "yün",
+    "en": "wool",
+    "ar": "صوف",
+    "fr": "laine"
+  },
+  {
+    "nl": "fluiten",
+    "type": "verb",
+    "perfectum": "gefloten",
+    "imperfectum": "floot",
+    "def": "een hoog geluid maken door te blazen met ronde lippen",
+    "tr": "ıslık çalmak",
+    "en": "to whistle",
+    "ar": "يصفّر",
+    "fr": "siffler"
+  },
+  {
+    "nl": "ambacht",
+    "article": "het",
+    "type": "noun",
+    "def": "een beroep waarbij je iets met je handen maakt",
+    "tr": "zanaat, el sanatı mesleği",
+    "en": "craft, trade",
+    "ar": "حرفة يدوية",
+    "fr": "métier artisanal"
+  },
+  {
+    "nl": "fanatisme",
+    "article": "het",
+    "type": "noun",
+    "def": "heel fanatiek zijn; overdreven fel met iets bezig zijn",
+    "tr": "fanatiklik, aşırı tutkunluk",
+    "en": "fanaticism",
+    "ar": "تعصّب، حماسة مفرطة",
+    "fr": "fanatisme"
+  },
+  {
+    "nl": "lot",
+    "article": "het",
+    "type": "noun",
+    "def": "een briefje met een nummer waarmee je een prijs kunt winnen",
+    "tr": "piyango bileti",
+    "en": "lottery ticket",
+    "ar": "تذكرة يانصيب",
+    "fr": "billet de loterie"
+  },
+  {
+    "nl": "najaar",
+    "article": "het",
+    "type": "noun",
+    "def": "het seizoen tussen de zomer en de winter, waarin de bladeren van de bomen vallen en het kouder wordt",
+    "syn": [
+      "de herfst"
+    ],
+    "tr": "sonbahar",
+    "en": "autumn, fall",
+    "ar": "الخريف",
+    "fr": "automne"
+  },
+  {
+    "nl": "krom",
+    "type": "adj",
+    "def": "iets wat krom is, is gebogen (tegenstelling: recht)",
+    "tr": "eğri, bükük",
+    "en": "crooked, bent",
+    "ar": "معوجّ، منحنٍ",
+    "fr": "courbe, tordu"
+  },
+  {
+    "nl": "onderscheiden",
+    "type": "verb",
+    "perfectum": "onderscheiden",
+    "imperfectum": "onderscheidde",
+    "def": "als verschillend erkennen",
+    "tr": "ayırt etmek",
+    "en": "to distinguish",
+    "ar": "يميّز بين",
+    "fr": "distinguer"
+  },
+  {
+    "nl": "onvermoeibaar",
+    "type": "adj",
+    "def": "niet moe te krijgen",
+    "tr": "yorulmak bilmez",
+    "en": "tireless, indefatigable",
+    "ar": "لا يعرف الكلل",
+    "fr": "infatigable"
+  },
+  {
+    "nl": "opsteken",
+    "type": "verb",
+    "perfectum": "opgestoken",
+    "imperfectum": "stak op",
+    "def": "je hand omhoog doen",
+    "tr": "(elini) kaldırmak",
+    "en": "to raise (one's hand)",
+    "ar": "يرفع (يده)",
+    "fr": "lever (la main)"
+  },
+  {
+    "nl": "passeren",
+    "type": "verb",
+    "perfectum": "gepasseerd",
+    "imperfectum": "passeerde",
+    "def": "langs iemand of iets gaan",
+    "syn": [
+      "voorbijgaan"
+    ],
+    "tr": "geçmek, yanından geçmek",
+    "en": "to pass, to go past",
+    "ar": "يمرّ بجانب، يتجاوز",
+    "fr": "passer, dépasser"
+  },
+  {
+    "nl": "snoeien",
+    "type": "verb",
+    "perfectum": "gesnoeid",
+    "imperfectum": "snoeide",
+    "def": "takken van een boom of een struik af halen zodat die daarna mooier gaat groeien",
+    "tr": "budamak",
+    "en": "to prune",
+    "ar": "يقلّم",
+    "fr": "tailler, élaguer"
+  },
+  {
+    "nl": "tikken",
+    "type": "verb",
+    "perfectum": "getikt",
+    "imperfectum": "tikte",
+    "def": "een zacht, kort geluid maken",
+    "tr": "hafifçe vurmak, tıklamak",
+    "en": "to tap",
+    "ar": "ينقر",
+    "fr": "tapoter"
+  },
+  {
+    "nl": "toezien op",
+    "type": "verb",
+    "perfectum": "toegezien op",
+    "imperfectum": "zag toe op",
+    "def": "opletten",
+    "tr": "gözetmek, denetlemek",
+    "en": "to supervise, to oversee",
+    "ar": "يشرف على، يراقب",
+    "fr": "veiller à, surveiller"
+  },
+  {
+    "nl": "uitbreken",
+    "type": "verb",
+    "perfectum": "uitgebroken",
+    "imperfectum": "brak uit",
+    "def": "beginnen (van iets ergs, een oorlog, hongersnood, een pandemie, enz.)",
+    "tr": "patlak vermek (savaş, salgın)",
+    "en": "to break out (war, epidemic)",
+    "ar": "يندلع، يتفشّى",
+    "fr": "éclater, se déclarer"
+  },
+  {
+    "nl": "uitgestrekt",
+    "type": "adj",
+    "def": "een uitgestrekt gebied is heel groot en wijd",
+    "tr": "uçsuz bucaksız, geniş",
+    "en": "vast, extensive",
+    "ar": "شاسع، ممتدّ",
+    "fr": "vaste, étendu"
+  },
+  {
+    "nl": "weerhouden",
+    "type": "verb",
+    "perfectum": "weerhouden",
+    "imperfectum": "weerhield",
+    "def": "zorgen dat iemand iets niet doet",
+    "syn": [
+      "tegenhouden"
+    ],
+    "tr": "alıkoymak, engellemek",
+    "en": "to deter, to hold back",
+    "ar": "يمنع، يثني عن",
+    "fr": "retenir, dissuader"
+  },
+  {
+    "nl": "weids",
+    "type": "adj",
+    "def": "iets wat weids is, is groot en ruim",
+    "tr": "engin, ferah",
+    "en": "expansive, sweeping",
+    "ar": "فسيح، رحب",
+    "fr": "ample, dégagé"
+  }
+]

@@ -11,6 +11,13 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: '2026-09-07',
+    items: [
+      'B2 word pack added (~1500 words) with full translations (TR, EN, AR, FR), word types, and verb forms',
+      'B2 words include a Dutch definition — open the help button during a Dutch → Native quiz to see it, along with any synonyms',
+    ],
+  },
+  {
     date: '2026-07-02',
     items: [
       'Ask about Dutch added: ask free-form questions about Dutch grammar, vocabulary, or usage and pin the answers you want to keep',

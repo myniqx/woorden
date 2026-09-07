@@ -3,6 +3,8 @@ import { Modal } from './commons';
 interface HelpModalProps {
   title: string;
   content: string;
+  definition?: string;
+  synonyms?: string[];
   onClose: () => void;
 }
 
@@ -23,11 +25,21 @@ function formatContent(text: string): preact.JSX.Element[] {
   });
 }
 
-export function HelpModal({ title, content, onClose }: HelpModalProps) {
+export function HelpModal({ title, content, definition, synonyms, onClose }: HelpModalProps) {
   return (
     <Modal onClose={onClose} maxWidth="sm">
       <Modal.Header title={title} onClose={onClose} />
-      <Modal.Body>{formatContent(content)}</Modal.Body>
+      <Modal.Body>
+        {definition && (
+          <div class="mb-4 p-3 bg-primary-light rounded-md">
+            <p class="m-0 text-base text-text-primary leading-relaxed italic">{definition}</p>
+            {synonyms && synonyms.length > 0 && (
+              <p class="m-0 mt-2 text-sm text-text-secondary">= {synonyms.join(', ')}</p>
+            )}
+          </div>
+        )}
+        {formatContent(content)}
+      </Modal.Body>
     </Modal>
   );
 }

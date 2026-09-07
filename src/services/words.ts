@@ -63,6 +63,23 @@ import b1Data6 from '../data/b1-006.json';
 import b1Data7 from '../data/b1-007.json';
 import b1Data8 from '../data/b1-008.json';
 
+// B2 level words
+import b2Data1 from '../data/b2-001.json';
+import b2Data2 from '../data/b2-002.json';
+import b2Data3 from '../data/b2-003.json';
+import b2Data4 from '../data/b2-004.json';
+import b2Data5 from '../data/b2-005.json';
+import b2Data6 from '../data/b2-006.json';
+import b2Data7 from '../data/b2-007.json';
+import b2Data8 from '../data/b2-008.json';
+import b2Data9 from '../data/b2-009.json';
+import b2Data10 from '../data/b2-010.json';
+import b2Data11 from '../data/b2-011.json';
+import b2Data12 from '../data/b2-012.json';
+import b2Data13 from '../data/b2-013.json';
+import b2Data14 from '../data/b2-014.json';
+import b2Data15 from '../data/b2-015.json';
+
 // Keep a1 words in chunks
 const a1Chunks: WordEntry[][] = [
   a1Data1,
@@ -111,6 +128,25 @@ const b1Chunks: WordEntry[][] = [
   b1Data8,
 ] as WordEntry[][];
 
+// B2 chunks
+const b2Chunks: WordEntry[][] = [
+  b2Data1,
+  b2Data2,
+  b2Data3,
+  b2Data4,
+  b2Data5,
+  b2Data6,
+  b2Data7,
+  b2Data8,
+  b2Data9,
+  b2Data10,
+  b2Data11,
+  b2Data12,
+  b2Data13,
+  b2Data14,
+  b2Data15,
+] as WordEntry[][];
+
 // Word pack structure: level -> subpacks
 export interface WordPackLevel {
   chunks: WordEntry[][];
@@ -121,7 +157,12 @@ export const wordPackLevels: Record<string, WordPackLevel> = {
   A2: { chunks: a2Chunks },
   'A2+': { chunks: a2pChunks },
   B1: { chunks: b1Chunks },
+  B2: { chunks: b2Chunks },
 };
+
+export function wordKey(word: Pick<WordEntry, 'nl' | 'key'>): string {
+  return word.key ?? word.nl;
+}
 
 // Get all available level names
 export function getAvailableLevels(): string[] {

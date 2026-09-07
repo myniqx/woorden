@@ -1,6 +1,7 @@
 import type { Quiz, QuizType, QuizMode, QuizOption, Language } from '../types';
 import { selectWord, generateOptions } from './wordSelector';
 import { updateWordProgress, getSkillForQuizType } from './storage';
+import { wordKey } from './words';
 import { locales } from '../locales';
 
 export function createQuiz(quizType: QuizType, language: Language, mode: QuizMode = 'normal'): Quiz {
@@ -72,7 +73,7 @@ export function submitAnswer(quiz: Quiz, answerId: string | number): { isCorrect
     quiz.type === 'article' ? answerId === quiz.correctAnswer : answerId === quiz.word.id;
 
   const skill = getSkillForQuizType(quiz.type);
-  updateWordProgress(quiz.word.nl, skill, isCorrect);
+  updateWordProgress(wordKey(quiz.word), skill, isCorrect);
 
   return { isCorrect };
 }

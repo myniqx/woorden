@@ -1,5 +1,5 @@
 import type { Language, WordStats, AllWordStats, WordProgress, AllWordProgress, SkillProgress, SkillType, HistoryEntry } from '../types';
-import { words } from './words';
+import { words, wordKey } from './words';
 
 const STORAGE_KEY = 'woorden_app_data';
 const MAX_HISTORY_LENGTH = 20;
@@ -308,7 +308,7 @@ export function getWordStats(wordId: number): WordStats {
   }
 
   // Aggregate all skills for this word
-  const wordProgress = getWordProgress(word.nl);
+  const wordProgress = getWordProgress(wordKey(word));
   let totalSeen = 0, totalCorrect = 0, totalWrong = 0;
 
   for (const skill of Object.values(wordProgress.skills)) {
@@ -331,7 +331,7 @@ export function getWordStats(wordId: number): WordStats {
 export function updateWordStats(wordId: number, isCorrect: boolean): void {
   const word = words.find(w => w.id === wordId);
   if (word) {
-    updateWordProgress(word.nl, 'translationTo', isCorrect);
+    updateWordProgress(wordKey(word), 'translationTo', isCorrect);
   }
 }
 
@@ -401,7 +401,7 @@ export function getSkillStats(skill: SkillType): {
   total = relevantWords.length;
 
   for (const word of relevantWords) {
-    const skillProgress = appData.wordProgress[word.nl]?.skills[skill];
+    const skillProgress = appData.wordProgress[wordKey(word)]?.skills[skill];
     if (skillProgress && skillProgress.seen > 0) {
       seen++;
       if (skillProgress.masteredAt) {
@@ -440,7 +440,7 @@ export function getOverallStats(): {
   let difficult = 0;
 
   for (const word of words) {
-    const wordProgress = appData.wordProgress[word.nl];
+    const wordProgress = appData.wordProgress[wordKey(word)];
     if (wordProgress) {
       let wordSeen = false;
       let wordMastered = true;
@@ -791,9 +791,9 @@ export function getPinnedWords(quizType: string): string[] {
 }
 
 export function getPinnedWordCount(quizType: string): number {
-  const pinnedNls = getPinnedWords(quizType);
-  if (pinnedNls.length === 0) return 0;
-  return words.filter(w => pinnedNls.includes(w.nl)).length;
+  const pinnedKeys = getPinnedWords(quizType);
+  if (pinnedKeys.length === 0) return 0;
+  return words.filter(w => pinnedKeys.includes(wordKey(w))).length;
 }
 
 export function isPinned(quizType: string, wordNl: string): boolean {

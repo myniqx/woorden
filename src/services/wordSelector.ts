@@ -1,5 +1,5 @@
 import type { Word, Language, SkillType, QuizMode } from '../types';
-import { words, wordsWithArticles, getLevelWords, getWordLevel } from './words';
+import { words, wordsWithArticles, getLevelWords, getWordLevel, wordKey } from './words';
 import { getSkillProgress, getWordProgress, getOverallStats, getSkillStats, getSkillForQuizType, getPinnedWords } from './storage';
 
 const RECENT_THRESHOLD_MS = 60 * 1000; // 1 minute
@@ -14,8 +14,8 @@ interface WordScore {
 }
 
 function buildWordScore(word: Word, skill: SkillType): WordScore {
-  const progress = getSkillProgress(word.nl, skill);
-  const wordProgress = getWordProgress(word.nl);
+  const progress = getSkillProgress(wordKey(word), skill);
+  const wordProgress = getWordProgress(wordKey(word));
   const recentlySeen = wordProgress.lastSeen !== null && (Date.now() - wordProgress.lastSeen) < RECENT_THRESHOLD_MS;
 
   if (progress.seen === 0) {
@@ -65,8 +65,8 @@ export function selectWord(quizType: string = 'translation', mode: QuizMode = 'n
 
   // If pinned mode, filter to only pinned words that are in the active pool
   if (mode === 'pinned') {
-    const pinnedNls = getPinnedWords(quizType);
-    pool = pool.filter(w => pinnedNls.includes(w.nl));
+    const pinnedKeys = getPinnedWords(quizType);
+    pool = pool.filter(w => pinnedKeys.includes(wordKey(w)));
   }
 
   const scores = pool.map(word => buildWordScore(word, skill));

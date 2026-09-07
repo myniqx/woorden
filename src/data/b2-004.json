@@ -1,0 +1,1074 @@
+[
+  {
+    "nl": "aanvankelijk",
+    "type": "adv",
+    "def": "oorspronkelijk; in het begin",
+    "tr": "başlangıçta, ilk başta",
+    "en": "initially, at first",
+    "ar": "في البداية، مبدئيًا",
+    "fr": "initialement, au début"
+  },
+  {
+    "nl": "allesbehalve",
+    "type": "adv",
+    "def": "helemaal niet",
+    "syn": [
+      "geenszins"
+    ],
+    "tr": "hiç de değil, asla",
+    "en": "anything but, far from",
+    "ar": "أبعد ما يكون عن، إطلاقًا ليس",
+    "fr": "loin de là, tout sauf"
+  },
+  {
+    "nl": "afbeelding",
+    "article": "de",
+    "type": "noun",
+    "def": "een plaatje of tekening",
+    "tr": "resim, görsel",
+    "en": "image, picture",
+    "ar": "صورة، رسم",
+    "fr": "image, illustration"
+  },
+  {
+    "nl": "bezitter",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die iets bezit of heeft",
+    "tr": "sahip, mal sahibi",
+    "en": "owner, possessor",
+    "ar": "المالك، الحائز",
+    "fr": "possesseur, propriétaire"
+  },
+  {
+    "nl": "euforie",
+    "article": "de",
+    "type": "noun",
+    "def": "een toestand waarin je heel erg vrolijk bent",
+    "tr": "coşku, aşırı sevinç",
+    "en": "euphoria",
+    "ar": "نشوة، ابتهاج شديد",
+    "fr": "euphorie"
+  },
+  {
+    "nl": "oplichter",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die mensen oplicht: oneerlijk behandelen, vooral financieel",
+    "tr": "dolandırıcı",
+    "en": "swindler, con artist",
+    "ar": "محتال، نصّاب",
+    "fr": "escroc"
+  },
+  {
+    "nl": "reeks",
+    "article": "de",
+    "type": "noun",
+    "def": "een rij van dingen achter elkaar",
+    "syn": [
+      "de serie"
+    ],
+    "tr": "dizi, seri",
+    "en": "series, sequence",
+    "ar": "سلسلة، تتابع",
+    "fr": "série, suite"
+  },
+  {
+    "nl": "schending",
+    "article": "de",
+    "type": "noun",
+    "def": "het schenden of geschonden worden",
+    "tr": "ihlal",
+    "en": "violation, breach",
+    "ar": "انتهاك، خرق",
+    "fr": "violation, infraction"
+  },
+  {
+    "nl": "stroomversnelling",
+    "article": "de",
+    "type": "noun",
+    "def": "iets komt in een stroomversnelling: iets ontwikkelt zich plotseling sneller",
+    "tr": "hızlanma, ivme kazanma",
+    "en": "sudden acceleration (of events)",
+    "ar": "تسارع مفاجئ (في الأحداث)",
+    "fr": "accélération soudaine (des événements)"
+  },
+  {
+    "nl": "uitvinder",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die als eerste iets bedenkt en maakt",
+    "tr": "mucit",
+    "en": "inventor",
+    "ar": "مخترع",
+    "fr": "inventeur"
+  },
+  {
+    "nl": "uitwisseling",
+    "article": "de",
+    "type": "noun",
+    "def": "iets geven en er iets anders voor terugkrijgen",
+    "tr": "değiş tokuş, mübadele",
+    "en": "exchange",
+    "ar": "تبادل",
+    "fr": "échange"
+  },
+  {
+    "nl": "verspreiding",
+    "article": "de",
+    "type": "noun",
+    "def": "dat iets overal komt",
+    "tr": "yayılma, dağılım",
+    "en": "spread, distribution",
+    "ar": "انتشار، توزيع",
+    "fr": "diffusion, propagation"
+  },
+  {
+    "nl": "vrijblijvendheid",
+    "article": "de",
+    "type": "noun",
+    "def": "als iets vrijblijvend is, word je tot niets verplicht",
+    "tr": "bağlayıcı olmama, taahhütsüzlük",
+    "en": "non-commitment, lack of obligation",
+    "ar": "عدم الإلزام، انعدام الالتزام",
+    "fr": "absence d'engagement"
+  },
+  {
+    "nl": "domineren",
+    "type": "verb",
+    "perfectum": "gedomineerd",
+    "imperfectum": "domineerde",
+    "def": "meer invloed hebben dan de rest",
+    "syn": [
+      "overheersen"
+    ],
+    "tr": "hâkim olmak, baskın olmak",
+    "en": "to dominate",
+    "ar": "يهيمن، يسيطر",
+    "fr": "dominer"
+  },
+  {
+    "nl": "doorschieten",
+    "type": "verb",
+    "perfectum": "doorgeschoten",
+    "imperfectum": "schoot door",
+    "def": "te ver gaan",
+    "tr": "ölçüyü kaçırmak, aşırıya gitmek",
+    "en": "to overshoot, to go too far",
+    "ar": "يتجاوز الحد، يبالغ",
+    "fr": "aller trop loin, dépasser la mesure"
+  },
+  {
+    "nl": "doorzoeken",
+    "type": "verb",
+    "perfectum": "doorzocht",
+    "imperfectum": "doorzocht",
+    "def": "zoekend door iets heen gaan",
+    "tr": "arama yapmak, didik didik aramak",
+    "en": "to search through",
+    "ar": "يفتّش، يبحث في",
+    "fr": "fouiller"
+  },
+  {
+    "nl": "gedeeltelijk",
+    "type": "adj",
+    "def": "iets wat gedeeltelijk gebeurt, gebeurt voor een gedeelte, niet helemaal (tegenstelling: geheel)",
+    "tr": "kısmi, kısmen",
+    "en": "partial, partly",
+    "ar": "جزئي، جزئيًا",
+    "fr": "partiel, partiellement"
+  },
+  {
+    "nl": "grafisch",
+    "type": "adj",
+    "def": "iets wat grafisch is, heeft betrekking op plaatjes en beelden",
+    "tr": "grafik (görsel)",
+    "en": "graphic, graphical",
+    "ar": "رسومي، بياني",
+    "fr": "graphique"
+  },
+  {
+    "nl": "doolhof",
+    "article": "het",
+    "type": "noun",
+    "def": "een speciaal systeem van weggetjes waarbij je snel niet meer weet waar je bent, als spel",
+    "syn": [
+      "het labyrint"
+    ],
+    "tr": "labirent",
+    "en": "maze, labyrinth",
+    "ar": "متاهة",
+    "fr": "labyrinthe"
+  },
+  {
+    "nl": "gemak",
+    "article": "het",
+    "type": "noun",
+    "def": "een gemakkelijke omstandigheid",
+    "syn": [
+      "het comfort"
+    ],
+    "tr": "kolaylık, rahatlık",
+    "en": "ease, convenience",
+    "ar": "راحة، يُسر",
+    "fr": "aisance, commodité"
+  },
+  {
+    "nl": "speeltje",
+    "article": "het",
+    "type": "noun",
+    "def": "klein dingetje om mee te spelen",
+    "tr": "oyuncak (küçük)",
+    "en": "little toy",
+    "ar": "لعبة صغيرة",
+    "fr": "petit jouet"
+  },
+  {
+    "nl": "toetsenbord",
+    "article": "het",
+    "type": "noun",
+    "def": "het onderdeel van een computer waarop de toetsen zitten",
+    "tr": "klavye",
+    "en": "keyboard",
+    "ar": "لوحة المفاتيح",
+    "fr": "clavier"
+  },
+  {
+    "nl": "kortweg",
+    "type": "adv",
+    "def": "kort gezegd",
+    "tr": "kısaca, özetle",
+    "en": "in short, briefly",
+    "ar": "باختصار",
+    "fr": "en bref, en un mot"
+  },
+  {
+    "nl": "lanceren",
+    "type": "verb",
+    "perfectum": "gelanceerd",
+    "imperfectum": "lanceerde",
+    "def": "voor het eerst laten horen; bekendmaken",
+    "tr": "piyasaya sürmek, tanıtmak",
+    "en": "to launch, to introduce",
+    "ar": "يطلق، يقدّم لأول مرة",
+    "fr": "lancer"
+  },
+  {
+    "nl": "primitief",
+    "type": "adj",
+    "def": "heel eenvoudig",
+    "tr": "ilkel, basit",
+    "en": "primitive, very basic",
+    "ar": "بدائي، بسيط جدًا",
+    "fr": "primitif, rudimentaire"
+  },
+  {
+    "nl": "registreren",
+    "type": "verb",
+    "perfectum": "geregistreerd",
+    "imperfectum": "registreerde",
+    "def": "opnemen in een register (een officiële lijst met namen van mensen)",
+    "tr": "kaydetmek, kayda geçirmek",
+    "en": "to register, to record",
+    "ar": "يسجّل، يقيّد",
+    "fr": "enregistrer, inscrire"
+  },
+  {
+    "nl": "schenden",
+    "type": "verb",
+    "perfectum": "geschonden",
+    "imperfectum": "schond",
+    "def": "kapotmaken, niet doen wat je volgens een regel of een afspraak moet doen",
+    "tr": "ihlal etmek, çiğnemek",
+    "en": "to violate, to breach",
+    "ar": "ينتهك، يخرق",
+    "fr": "violer, enfreindre"
+  },
+  {
+    "nl": "signaleren",
+    "type": "verb",
+    "perfectum": "gesignaleerd",
+    "imperfectum": "signaleerde",
+    "def": "iets of iemand opmerken en dat laten weten",
+    "tr": "fark edip bildirmek, tespit etmek",
+    "en": "to spot and report, to signal",
+    "ar": "يرصد ويبلّغ، يلاحظ",
+    "fr": "signaler, repérer"
+  },
+  {
+    "nl": "spectaculair",
+    "type": "adj",
+    "def": "iets wat spectaculair is, valt op en is spannend om te zien",
+    "tr": "göz alıcı, çarpıcı",
+    "en": "spectacular",
+    "ar": "مذهل، لافت",
+    "fr": "spectaculaire"
+  },
+  {
+    "nl": "uitkomen",
+    "type": "verb",
+    "perfectum": "uitgekomen",
+    "imperfectum": "kwam uit",
+    "def": "werkelijkheid worden",
+    "tr": "gerçekleşmek (hayal, tahmin)",
+    "en": "to come true",
+    "ar": "يتحقّق",
+    "fr": "se réaliser"
+  },
+  {
+    "nl": "verreweg",
+    "type": "adv",
+    "def": "meer dan iets of iemand anders",
+    "syn": [
+      "veruit"
+    ],
+    "tr": "açık ara, çok daha fazla",
+    "en": "by far",
+    "ar": "بفارق كبير، إلى حد بعيد",
+    "fr": "de loin"
+  },
+  {
+    "nl": "aansporen",
+    "type": "verb",
+    "perfectum": "aangespoord",
+    "imperfectum": "spoorde aan",
+    "def": "met nadruk vragen om iets te doen of te laten",
+    "syn": [
+      "aanmanen"
+    ],
+    "tr": "teşvik etmek, ısrarla istemek",
+    "en": "to urge, to encourage",
+    "ar": "يحثّ، يحضّ",
+    "fr": "inciter, exhorter"
+  },
+  {
+    "nl": "afstemmen",
+    "type": "verb",
+    "perfectum": "afgestemd",
+    "imperfectum": "stemde af",
+    "def": "iets zo regelen dat het past bij iets anders",
+    "tr": "uyarlamak, uyumlu hâle getirmek",
+    "en": "to attune, to coordinate",
+    "ar": "يوائم، ينسّق",
+    "fr": "adapter, harmoniser"
+  },
+  {
+    "nl": "aldus",
+    "type": "adv",
+    "def": "om aan te geven wie de woorden gezegd heeft",
+    "tr": "böyle dedi, ... e göre",
+    "en": "thus, according to (quoting a speaker)",
+    "ar": "هكذا قال، وفقًا لـ",
+    "fr": "ainsi, selon (citant qqn)"
+  },
+  {
+    "nl": "bedienen",
+    "type": "verb",
+    "perfectum": "bediend",
+    "imperfectum": "bediende",
+    "def": "zorgen dat het werkt",
+    "tr": "kullanmak, çalıştırmak (cihaz)",
+    "en": "to operate (a device)",
+    "ar": "يشغّل، يتحكم بـ (جهاز)",
+    "fr": "faire fonctionner, manœuvrer"
+  },
+  {
+    "nl": "bekostigen",
+    "type": "verb",
+    "perfectum": "bekostigd",
+    "imperfectum": "bekostigde",
+    "def": "betalen",
+    "tr": "masrafını karşılamak, finanse etmek",
+    "en": "to finance, to pay for",
+    "ar": "يموّل، يتحمّل تكاليف",
+    "fr": "financer, payer les frais de"
+  },
+  {
+    "nl": "betrappen",
+    "type": "verb",
+    "perfectum": "betrapt",
+    "imperfectum": "betrapte",
+    "def": "zien dat iemand iets verkeerds of kwaads doet, terwijl je het eigenlijk niet mag zien",
+    "tr": "suçüstü yakalamak",
+    "en": "to catch (in the act)",
+    "ar": "يضبط متلبسًا",
+    "fr": "surprendre, prendre sur le fait"
+  },
+  {
+    "nl": "continu",
+    "type": "adj",
+    "def": "de hele tijd",
+    "syn": [
+      "constant, steeds, voortdurend"
+    ],
+    "tr": "sürekli, aralıksız",
+    "en": "continuous, constantly",
+    "ar": "مستمر، متواصل",
+    "fr": "continu, en permanence"
+  },
+  {
+    "nl": "constructie",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop iets gemaakt of gebouwd is",
+    "syn": [
+      "de bouw"
+    ],
+    "tr": "yapı, konstrüksiyon",
+    "en": "construction, structure",
+    "ar": "بنية، إنشاء",
+    "fr": "construction, structure"
+  },
+  {
+    "nl": "illustratie",
+    "article": "de",
+    "type": "noun",
+    "def": "het voorbeeld",
+    "tr": "örnek, örnekleme",
+    "en": "illustration, example",
+    "ar": "مثال توضيحي",
+    "fr": "illustration, exemple"
+  },
+  {
+    "nl": "innovatie",
+    "article": "de",
+    "type": "noun",
+    "def": "de situatie dat iets nieuws ingevoerd wordt",
+    "syn": [
+      "de vernieuwing"
+    ],
+    "tr": "yenilik, inovasyon",
+    "en": "innovation",
+    "ar": "ابتكار، تجديد",
+    "fr": "innovation"
+  },
+  {
+    "nl": "kelder",
+    "article": "de",
+    "type": "noun",
+    "def": "het deel van een gebouw onder de grond",
+    "tr": "bodrum, mahzen",
+    "en": "cellar, basement",
+    "ar": "قبو",
+    "fr": "cave, sous-sol"
+  },
+  {
+    "nl": "proefpersoon",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die meedoet aan een wetenschappelijk onderzoek",
+    "tr": "denek",
+    "en": "test subject",
+    "ar": "شخص خاضع للتجربة",
+    "fr": "sujet d'expérience, cobaye"
+  },
+  {
+    "nl": "sensor",
+    "article": "de",
+    "type": "noun",
+    "def": "apparaat dat bewegingen of geluiden opmerkt",
+    "tr": "sensör, algılayıcı",
+    "en": "sensor",
+    "ar": "مستشعر، حسّاس",
+    "fr": "capteur"
+  },
+  {
+    "nl": "wand",
+    "article": "de",
+    "type": "noun",
+    "def": "een muur in een ruimte",
+    "tr": "iç duvar",
+    "en": "wall (interior)",
+    "ar": "جدار داخلي",
+    "fr": "paroi, cloison"
+  },
+  {
+    "nl": "detecteren",
+    "type": "verb",
+    "perfectum": "gedetecteerd",
+    "imperfectum": "detecteerde",
+    "def": "waarnemen, vinden, merken dat iets zo is",
+    "tr": "algılamak, saptamak",
+    "en": "to detect",
+    "ar": "يكشف، يرصد",
+    "fr": "détecter"
+  },
+  {
+    "nl": "dienen",
+    "type": "verb",
+    "perfectum": "gediend",
+    "imperfectum": "diende",
+    "def": "bedoeld of geschikt zijn voor iets",
+    "tr": "hizmet etmek, yaramak",
+    "en": "to serve (a purpose)",
+    "ar": "يخدم، يصلح لـ",
+    "fr": "servir (à qch)"
+  },
+  {
+    "nl": "experimenteren",
+    "type": "verb",
+    "perfectum": "geëxperimenteerd",
+    "imperfectum": "experimenteerde",
+    "def": "proberen om te zien wat de mogelijkheden zijn",
+    "tr": "deney yapmak, denemek",
+    "en": "to experiment",
+    "ar": "يجرّب، يُجري تجارب",
+    "fr": "expérimenter"
+  },
+  {
+    "nl": "geavanceerd",
+    "type": "adj",
+    "def": "een geavanceerd apparaat is volgens alle moderne technieken gemaakt",
+    "tr": "gelişmiş, ileri teknolojili",
+    "en": "advanced (technology)",
+    "ar": "متطور، متقدّم تقنيًا",
+    "fr": "avancé, perfectionné"
+  },
+  {
+    "nl": "gedetailleerd",
+    "type": "adj",
+    "def": "iets dat gedetailleerd is, geeft heel precieze informatie, met veel details",
+    "tr": "ayrıntılı",
+    "en": "detailed",
+    "ar": "مفصّل",
+    "fr": "détaillé"
+  },
+  {
+    "nl": "experiment",
+    "article": "het",
+    "type": "noun",
+    "def": "een proef volgens wetenschappelijke regels",
+    "tr": "deney",
+    "en": "experiment",
+    "ar": "تجربة علمية",
+    "fr": "expérience (scientifique)"
+  },
+  {
+    "nl": "laboratorium",
+    "article": "het",
+    "type": "noun",
+    "def": "een ruimte, bijv. in een ziekenhuis, waar stoffen onderzocht en gemaakt worden",
+    "tr": "laboratuvar",
+    "en": "laboratory",
+    "ar": "مختبر",
+    "fr": "laboratoire"
+  },
+  {
+    "nl": "patroon",
+    "article": "het",
+    "type": "noun",
+    "def": "de manier waarop iets altijd gaat",
+    "tr": "örüntü, düzen",
+    "en": "pattern",
+    "ar": "نمط",
+    "fr": "schéma, modèle récurrent"
+  },
+  {
+    "nl": "sein",
+    "article": "het",
+    "type": "noun",
+    "def": "een geluid of een gebaar om iets duidelijk te maken of om te waarschuwen",
+    "syn": [
+      "het teken, het signaal"
+    ],
+    "tr": "işaret, sinyal",
+    "en": "signal, sign",
+    "ar": "إشارة، علامة",
+    "fr": "signal, signe"
+  },
+  {
+    "nl": "verbruik",
+    "article": "het",
+    "type": "noun",
+    "def": "hoeveel brandstof het nodig heeft",
+    "tr": "tüketim (yakıt, enerji)",
+    "en": "consumption (fuel, energy)",
+    "ar": "استهلاك (وقود، طاقة)",
+    "fr": "consommation (carburant, énergie)"
+  },
+  {
+    "nl": "zonnescherm",
+    "article": "het",
+    "type": "noun",
+    "def": "scherm voor een raam dat zonlicht tegenhoudt",
+    "tr": "güneşlik, tente",
+    "en": "sunshade, awning",
+    "ar": "مظلة شمسية، ستارة شمس",
+    "fr": "store, auvent"
+  },
+  {
+    "nl": "inschakelen",
+    "type": "verb",
+    "perfectum": "ingeschakeld",
+    "imperfectum": "schakelde in",
+    "def": "zorgen dat een apparaat gaat werken (tegenstelling: uitschakelen)",
+    "syn": [
+      "aanzetten"
+    ],
+    "tr": "açmak, çalıştırmak (cihaz)",
+    "en": "to switch on, to activate",
+    "ar": "يشغّل، يفعّل",
+    "fr": "allumer, mettre en marche"
+  },
+  {
+    "nl": "nauw",
+    "type": "adj",
+    "def": "heel dicht betrokken bij, heel sterk verbonden met",
+    "tr": "yakın, sıkı (ilişki)",
+    "en": "close (relationship, cooperation)",
+    "ar": "وثيق (علاقة، تعاون)",
+    "fr": "étroit (lien, collaboration)"
+  },
+  {
+    "nl": "omvatten",
+    "type": "verb",
+    "perfectum": "omvat",
+    "imperfectum": "omvatte",
+    "def": "als inhoud hebben",
+    "syn": [
+      "behelzen"
+    ],
+    "tr": "kapsamak, içermek",
+    "en": "to comprise, to encompass",
+    "ar": "يشمل، يتضمّن",
+    "fr": "comprendre, englober"
+  },
+  {
+    "nl": "optimaliseren",
+    "type": "verb",
+    "perfectum": "geoptimaliseerd",
+    "imperfectum": "optimaliseerde",
+    "def": "zo goed mogelijk maken",
+    "tr": "optimize etmek, en iyi hâle getirmek",
+    "en": "to optimize",
+    "ar": "يحسّن إلى الحد الأمثل",
+    "fr": "optimiser"
+  },
+  {
+    "nl": "publiek",
+    "type": "adj",
+    "def": "iets is publiek als het voor iedereen is",
+    "syn": [
+      "openbaar"
+    ],
+    "tr": "kamuya açık, umumi",
+    "en": "public (open to all)",
+    "ar": "عام، متاح للجميع",
+    "fr": "public (ouvert à tous)"
+  },
+  {
+    "nl": "reinigen",
+    "type": "verb",
+    "perfectum": "gereinigd",
+    "imperfectum": "reinigde",
+    "def": "schoonmaken",
+    "tr": "temizlemek, arıtmak",
+    "en": "to clean, to cleanse",
+    "ar": "ينظّف، يطهّر",
+    "fr": "nettoyer"
+  },
+  {
+    "nl": "tekortschieten",
+    "type": "verb",
+    "perfectum": "tekortgeschoten",
+    "imperfectum": "schoot tekort",
+    "def": "niet goed genoeg zijn",
+    "tr": "yetersiz kalmak",
+    "en": "to fall short",
+    "ar": "يقصّر، لا يفي بالغرض",
+    "fr": "être insuffisant, faillir"
+  },
+  {
+    "nl": "uniek",
+    "type": "adj",
+    "def": "iets wat uniek is, is heel bijzonder omdat er maar één van is",
+    "tr": "eşsiz, benzersiz",
+    "en": "unique",
+    "ar": "فريد",
+    "fr": "unique"
+  },
+  {
+    "nl": "verbruiken",
+    "type": "verb",
+    "perfectum": "verbruikt",
+    "imperfectum": "verbruikte",
+    "def": "opmaken door te gebruiken",
+    "tr": "tüketmek, harcamak",
+    "en": "to consume, to use up",
+    "ar": "يستهلك",
+    "fr": "consommer"
+  },
+  {
+    "nl": "verlagen",
+    "type": "verb",
+    "perfectum": "verlaagd",
+    "imperfectum": "verlaagde",
+    "def": "lager maken (tegenstelling: verhogen)",
+    "tr": "düşürmek, azaltmak",
+    "en": "to lower, to reduce",
+    "ar": "يخفّض",
+    "fr": "abaisser, réduire"
+  },
+  {
+    "nl": "verstoppen",
+    "type": "verb",
+    "perfectum": "verstopt",
+    "imperfectum": "verstopte",
+    "def": "iets naar een geheime plaats brengen, zodat niemand het kan vinden",
+    "syn": [
+      "verbergen"
+    ],
+    "tr": "saklamak, gizlemek",
+    "en": "to hide",
+    "ar": "يخبّئ، يخفي",
+    "fr": "cacher"
+  },
+  {
+    "nl": "voornamelijk",
+    "type": "adv",
+    "def": "meer dan iets anders",
+    "syn": [
+      "vooral"
+    ],
+    "tr": "esas olarak, başlıca",
+    "en": "mainly, primarily",
+    "ar": "بشكل رئيسي، أساسًا",
+    "fr": "principalement, surtout"
+  },
+  {
+    "nl": "autonoom",
+    "type": "adj",
+    "def": "iemand die autonoom is, doet wat hij of zij wil en hoeft niet met anderen samen te werken",
+    "syn": [
+      "zelfstandig"
+    ],
+    "tr": "özerk, bağımsız",
+    "en": "autonomous",
+    "ar": "مستقل ذاتيًا",
+    "fr": "autonome"
+  },
+  {
+    "nl": "beheersen",
+    "type": "verb",
+    "perfectum": "beheerst",
+    "imperfectum": "beheerste",
+    "def": "macht hebben over iets of iemand",
+    "tr": "hâkim olmak, kontrol etmek",
+    "en": "to control, to master",
+    "ar": "يسيطر على، يتحكّم في",
+    "fr": "maîtriser, contrôler"
+  },
+  {
+    "nl": "bronzen",
+    "type": "adj",
+    "def": "gemaakt van brons (een metaal)",
+    "tr": "bronz (malzemeden)",
+    "en": "bronze (made of)",
+    "ar": "برونزي (مصنوع من البرونز)",
+    "fr": "en bronze"
+  },
+  {
+    "nl": "aansprakelijkheid",
+    "article": "de",
+    "type": "noun",
+    "def": "de verantwoordelijkheid",
+    "tr": "sorumluluk (hukuki), mesuliyet",
+    "en": "liability, accountability",
+    "ar": "المسؤولية (القانونية)",
+    "fr": "responsabilité (juridique)"
+  },
+  {
+    "nl": "benadering",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop je iets doet of met iemand omgaat",
+    "syn": [
+      "de aanpak"
+    ],
+    "tr": "yaklaşım",
+    "en": "approach",
+    "ar": "نهج، مقاربة",
+    "fr": "approche"
+  },
+  {
+    "nl": "ethiek",
+    "article": "de",
+    "type": "noun",
+    "def": "de leer van wat goed is en wat verkeerd is",
+    "tr": "etik, ahlak felsefesi",
+    "en": "ethics",
+    "ar": "علم الأخلاق",
+    "fr": "éthique"
+  },
+  {
+    "nl": "filosofie",
+    "article": "de",
+    "type": "noun",
+    "def": "de wetenschap die het wezen van de dingen onderzoekt",
+    "syn": [
+      "de wijsbegeerte"
+    ],
+    "tr": "felsefe",
+    "en": "philosophy",
+    "ar": "الفلسفة",
+    "fr": "philosophie"
+  },
+  {
+    "nl": "impact",
+    "article": "de",
+    "type": "noun",
+    "def": "de invloed",
+    "syn": [
+      "het effect"
+    ],
+    "tr": "etki, tesir",
+    "en": "impact",
+    "ar": "تأثير، وقع",
+    "fr": "impact"
+  },
+  {
+    "nl": "industrialisatie",
+    "article": "de",
+    "type": "noun",
+    "def": "dat industrie steeds belangrijker wordt",
+    "tr": "sanayileşme",
+    "en": "industrialization",
+    "ar": "التصنيع",
+    "fr": "industrialisation"
+  },
+  {
+    "nl": "strijd",
+    "article": "de",
+    "type": "noun",
+    "def": "het gevecht",
+    "tr": "mücadele, savaş",
+    "en": "struggle, fight",
+    "ar": "صراع، كفاح",
+    "fr": "lutte, combat"
+  },
+  {
+    "nl": "studio",
+    "article": "de",
+    "type": "noun",
+    "def": "een ruimte voor het opnemen van muziek, films, tv-programma's of radioprogramma's",
+    "tr": "stüdyo",
+    "en": "studio",
+    "ar": "استوديو",
+    "fr": "studio"
+  },
+  {
+    "nl": "waardigheid",
+    "article": "de",
+    "type": "noun",
+    "def": "het met respect behandelen",
+    "tr": "onur, haysiyet",
+    "en": "dignity",
+    "ar": "كرامة",
+    "fr": "dignité"
+  },
+  {
+    "nl": "ethisch",
+    "type": "adj",
+    "def": "wat is het goede om te doen?",
+    "tr": "etik, ahlaki",
+    "en": "ethical",
+    "ar": "أخلاقي",
+    "fr": "éthique"
+  },
+  {
+    "nl": "brein",
+    "article": "het",
+    "type": "noun",
+    "def": "het verstand; de hersens",
+    "tr": "beyin, akıl",
+    "en": "brain, mind",
+    "ar": "الدماغ، العقل",
+    "fr": "cerveau, esprit"
+  },
+  {
+    "nl": "implantaat",
+    "article": "het",
+    "type": "noun",
+    "def": "iets lichaamvreemds dat door een arts wordt ingebracht in het lichaam",
+    "tr": "implant",
+    "en": "implant",
+    "ar": "زرعة طبية",
+    "fr": "implant"
+  },
+  {
+    "nl": "lijf",
+    "article": "het",
+    "type": "noun",
+    "def": "het lichaam",
+    "tr": "vücut, beden",
+    "en": "body",
+    "ar": "الجسد",
+    "fr": "corps"
+  },
+  {
+    "nl": "streven",
+    "article": "het",
+    "type": "noun",
+    "def": "het doel waar je naartoe werkt",
+    "tr": "hedef, gaye",
+    "en": "aim, aspiration",
+    "ar": "المسعى، الهدف المنشود",
+    "fr": "objectif, aspiration"
+  },
+  {
+    "nl": "tijdperk",
+    "article": "het",
+    "type": "noun",
+    "def": "een periode met een eigen karakter",
+    "syn": [
+      "het tijdvak"
+    ],
+    "tr": "çağ, dönem",
+    "en": "era, age",
+    "ar": "حقبة، عصر",
+    "fr": "ère, époque"
+  },
+  {
+    "nl": "werktuig",
+    "article": "het",
+    "type": "noun",
+    "def": "een voorwerp dat bedoeld is om een bepaald werk mee te verrichten",
+    "tr": "alet, araç",
+    "en": "tool, implement",
+    "ar": "أداة",
+    "fr": "outil, instrument"
+  },
+  {
+    "nl": "inrichten",
+    "type": "verb",
+    "perfectum": "ingericht",
+    "imperfectum": "richtte in",
+    "def": "ergens meubels plaatsen, zodat je er kunt gaan wonen",
+    "tr": "döşemek, düzenlemek (ev)",
+    "en": "to furnish, to set up (a space)",
+    "ar": "يؤثّث، يجهّز (مكانًا)",
+    "fr": "aménager, meubler"
+  },
+  {
+    "nl": "intuïtief",
+    "type": "adj",
+    "def": "iemand die intuïtief werkt, werkt met zijn gevoel",
+    "syn": [
+      "gevoelsmatig"
+    ],
+    "tr": "sezgisel",
+    "en": "intuitive",
+    "ar": "حدسي",
+    "fr": "intuitif"
+  },
+  {
+    "nl": "inzetten",
+    "type": "verb",
+    "perfectum": "ingezet",
+    "imperfectum": "zette in",
+    "def": "een bepaalde taak geven; gebruiken",
+    "tr": "görevlendirmek, devreye sokmak",
+    "en": "to deploy, to put to use",
+    "ar": "ينشر، يستخدم (لمهمة)",
+    "fr": "déployer, mettre à contribution"
+  },
+  {
+    "nl": "kenmerkend",
+    "type": "adj",
+    "def": "iets wat kenmerkend is voor iets anders, maakt dat je het daaraan kunt herkennen",
+    "syn": [
+      "typisch"
+    ],
+    "tr": "karakteristik, ayırt edici",
+    "en": "characteristic, distinctive",
+    "ar": "مميّز، خاصّ بـ",
+    "fr": "caractéristique"
+  },
+  {
+    "nl": "kil",
+    "type": "adj",
+    "def": "iemand die kil is, is niet aardig of hartelijk; een kille situatie heeft een slechte sfeer",
+    "syn": [
+      "koel, afstandelijk"
+    ],
+    "tr": "soğuk, mesafeli (kişi, ortam)",
+    "en": "chilly, cold (manner, atmosphere)",
+    "ar": "فاتر، بارد (في المعاملة أو الأجواء)",
+    "fr": "froid, glacial (attitude, ambiance)"
+  },
+  {
+    "nl": "kruipen",
+    "type": "verb",
+    "perfectum": "gekropen",
+    "imperfectum": "kroop",
+    "def": "langzaam voortbewegen, op handen en voeten bewegen als een baby",
+    "tr": "emeklemek, sürünmek",
+    "en": "to crawl, to creep",
+    "ar": "يزحف، يحبو",
+    "fr": "ramper, marcher à quatre pattes"
+  },
+  {
+    "nl": "mits",
+    "type": "conj",
+    "def": "alleen als …; op voorwaarde dat …",
+    "tr": "şartıyla, yeter ki",
+    "en": "provided that",
+    "ar": "بشرط أن",
+    "fr": "à condition que, pourvu que"
+  },
+  {
+    "nl": "overbodig",
+    "type": "adj",
+    "def": "overbodige zaken zijn niet nodig",
+    "syn": [
+      "onnodig"
+    ],
+    "tr": "gereksiz, fazlalık",
+    "en": "superfluous, redundant",
+    "ar": "زائد عن الحاجة، غير ضروري",
+    "fr": "superflu, inutile"
+  },
+  {
+    "nl": "vechten",
+    "type": "verb",
+    "perfectum": "gevochten",
+    "imperfectum": "vocht",
+    "def": "ruziemaken",
+    "tr": "kavga etmek, dövüşmek",
+    "en": "to fight",
+    "ar": "يتشاجر، يقاتل",
+    "fr": "se battre"
+  },
+  {
+    "nl": "verantwoord",
+    "type": "adj",
+    "def": "over iets dat verantwoord is, is goed nagedacht",
+    "syn": [
+      "veilig"
+    ],
+    "tr": "sorumlu, makul (iyi düşünülmüş)",
+    "en": "responsible, justified (well considered)",
+    "ar": "مسؤول، مدروس",
+    "fr": "responsable, judicieux"
+  },
+  {
+    "nl": "vernederend",
+    "type": "adj",
+    "def": "iemand zo behandelen dat hij zich dom of zwak voelt",
+    "tr": "aşağılayıcı, küçük düşürücü",
+    "en": "humiliating",
+    "ar": "مهين، محقِّر",
+    "fr": "humiliant"
+  },
+  {
+    "nl": "voeren",
+    "type": "verb",
+    "perfectum": "gevoerd",
+    "imperfectum": "voerde",
+    "def": "eten geven",
+    "tr": "yem vermek, beslemek (hayvan)",
+    "en": "to feed (an animal)",
+    "ar": "يُطعم (حيوانًا)",
+    "fr": "nourrir, donner à manger"
+  }
+]

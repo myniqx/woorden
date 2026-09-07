@@ -1,0 +1,1060 @@
+[
+  {
+    "nl": "concurreren",
+    "type": "verb",
+    "perfectum": "geconcurreerd",
+    "imperfectum": "concurreerde",
+    "def": "proberen hetzelfde te bereiken als iemand anders door beter te zijn",
+    "tr": "rekabet etmek",
+    "en": "to compete",
+    "ar": "ينافس",
+    "fr": "concurrencer, rivaliser"
+  },
+  {
+    "nl": "borst",
+    "article": "de",
+    "type": "noun",
+    "def": "het deel van je lichaam aan de voorkant waar je hart achter zit (zich op de borst kloppen: trots zijn op iets wat je gedaan hebt)",
+    "tr": "göğüs",
+    "en": "chest, breast",
+    "ar": "صدر",
+    "fr": "poitrine"
+  },
+  {
+    "nl": "concurrentie",
+    "article": "de",
+    "type": "noun",
+    "def": "de situatie dat je concurrent van iemand bent",
+    "tr": "rekabet",
+    "en": "competition (business rivalry)",
+    "ar": "منافسة",
+    "fr": "concurrence"
+  },
+  {
+    "nl": "echo",
+    "article": "de",
+    "type": "noun",
+    "def": "een filmpje van de binnenkant van je lichaam, vooral van een kindje dat nog niet is geboren",
+    "syn": [
+      "de echografie"
+    ],
+    "tr": "ultrason",
+    "en": "ultrasound scan",
+    "ar": "تصوير بالموجات فوق الصوتية",
+    "fr": "échographie"
+  },
+  {
+    "nl": "econoom",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die economie heeft gestudeerd",
+    "tr": "iktisatçı, ekonomist",
+    "en": "economist",
+    "ar": "خبير اقتصادي",
+    "fr": "économiste"
+  },
+  {
+    "nl": "gynaecoloog",
+    "article": "de",
+    "type": "noun",
+    "def": "een arts speciaal voor ziekten van vrouwen",
+    "tr": "kadın doğum uzmanı",
+    "en": "gynaecologist",
+    "ar": "طبيب نساء",
+    "fr": "gynécologue"
+  },
+  {
+    "nl": "heup",
+    "article": "de",
+    "type": "noun",
+    "def": "elk van de twee zijkanten van je lichaam waar je been aan je bovenlichaam zit",
+    "tr": "kalça",
+    "en": "hip",
+    "ar": "ورك",
+    "fr": "hanche"
+  },
+  {
+    "nl": "indicator",
+    "article": "de",
+    "type": "noun",
+    "def": "aanwijzing voor de aanwezigheid van iets anders",
+    "tr": "gösterge",
+    "en": "indicator",
+    "ar": "مؤشر",
+    "fr": "indicateur"
+  },
+  {
+    "nl": "inkoop",
+    "article": "de",
+    "type": "noun",
+    "def": "de keer dat je inkoopt voor een winkel of een bedrijf",
+    "tr": "satın alma (işletme)",
+    "en": "purchasing, procurement",
+    "ar": "الشراء، المشتريات",
+    "fr": "achat (approvisionnement)"
+  },
+  {
+    "nl": "middenmoot",
+    "article": "de",
+    "type": "noun",
+    "def": "de groep die niet heel goed en niet heel slecht is",
+    "tr": "orta sıralar, orta grup",
+    "en": "midfield, middle group",
+    "ar": "الفئة المتوسطة",
+    "fr": "milieu de tableau"
+  },
+  {
+    "nl": "ranglijst",
+    "article": "de",
+    "type": "noun",
+    "def": "een lijst met namen waarbij de besten bovenaan staan en de slechtsten onderaan",
+    "tr": "sıralama listesi",
+    "en": "ranking, league table",
+    "ar": "قائمة الترتيب",
+    "fr": "classement"
+  },
+  {
+    "nl": "sterfte",
+    "article": "de",
+    "type": "noun",
+    "def": "het feit dat mensen of dieren sterven; het aantal mensen of dieren dat sterft door een bepaalde oorzaak",
+    "tr": "ölüm oranı",
+    "en": "mortality",
+    "ar": "معدل الوفيات",
+    "fr": "mortalité"
+  },
+  {
+    "nl": "toegankelijkheid",
+    "article": "de",
+    "type": "noun",
+    "def": "toegankelijke dingen en mensen kun je makkelijk bereiken",
+    "tr": "erişilebilirlik",
+    "en": "accessibility",
+    "ar": "إمكانية الوصول",
+    "fr": "accessibilité"
+  },
+  {
+    "nl": "verhouding",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop mensen met elkaar omgaan; de manier waarop dingen met elkaar te maken hebben",
+    "syn": [
+      "de betrekking",
+      "de relatie"
+    ],
+    "tr": "ilişki / oran",
+    "en": "relationship / ratio",
+    "ar": "علاقة / نسبة",
+    "fr": "relation / rapport"
+  },
+  {
+    "nl": "verlaging",
+    "article": "de",
+    "type": "noun",
+    "def": "lager maken (tegenstelling: verhoging)",
+    "tr": "indirim, düşürme",
+    "en": "reduction, lowering",
+    "ar": "تخفيض",
+    "fr": "baisse, réduction"
+  },
+  {
+    "nl": "verloskundige",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die zwangere vrouwen helpt bij de bevalling",
+    "syn": [
+      "de vroedvrouw"
+    ],
+    "tr": "ebe",
+    "en": "midwife",
+    "ar": "قابلة",
+    "fr": "sage-femme"
+  },
+  {
+    "nl": "element",
+    "article": "het",
+    "type": "noun",
+    "def": "een deel van een groter geheel",
+    "syn": [
+      "het aspect"
+    ],
+    "tr": "unsur, öge",
+    "en": "element, component",
+    "ar": "عنصر",
+    "fr": "élément"
+  },
+  {
+    "nl": "hoogtepunt",
+    "article": "het",
+    "type": "noun",
+    "def": "het belangrijkste, het grootste aantal (tegenstelling: het dieptepunt)",
+    "syn": [
+      "de climax"
+    ],
+    "tr": "doruk noktası, zirve",
+    "en": "highlight, peak",
+    "ar": "ذروة",
+    "fr": "point culminant, apogée"
+  },
+  {
+    "nl": "ministerie",
+    "article": "het",
+    "type": "noun",
+    "def": "een afdeling van de regering die zich met een bepaalde taak bezighoudt",
+    "tr": "bakanlık",
+    "en": "ministry",
+    "ar": "وزارة",
+    "fr": "ministère"
+  },
+  {
+    "nl": "stelsel",
+    "article": "het",
+    "type": "noun",
+    "def": "de afspraken, regels enz. van een systeem",
+    "tr": "sistem, düzen",
+    "en": "system",
+    "ar": "نظام",
+    "fr": "système, régime"
+  },
+  {
+    "nl": "ongeacht",
+    "type": "prep",
+    "def": "zonder dat wat je noemt invloed heeft",
+    "syn": [
+      "onafhankelijk van"
+    ],
+    "tr": "-e bakılmaksızın",
+    "en": "regardless of",
+    "ar": "بغض النظر عن",
+    "fr": "indépendamment de"
+  },
+  {
+    "nl": "oplopen",
+    "type": "verb",
+    "perfectum": "opgelopen",
+    "imperfectum": "liep op",
+    "def": "steeds meer worden",
+    "tr": "artmak, yükselmek",
+    "en": "to increase, to mount up",
+    "ar": "يتزايد، يرتفع",
+    "fr": "augmenter, monter"
+  },
+  {
+    "nl": "overzetten",
+    "type": "verb",
+    "perfectum": "overgezet",
+    "imperfectum": "zette over",
+    "def": "verplaatsen; van het één overgaan naar het ander",
+    "tr": "aktarmak, taşımak",
+    "en": "to transfer, to move over",
+    "ar": "ينقل، يحوّل",
+    "fr": "transférer"
+  },
+  {
+    "nl": "pasgeboren",
+    "type": "adj",
+    "def": "net geboren",
+    "tr": "yeni doğmuş",
+    "en": "newborn",
+    "ar": "حديث الولادة",
+    "fr": "nouveau-né"
+  },
+  {
+    "nl": "privaat",
+    "type": "adj",
+    "def": "particulier, in het besit van een persoon (tegenstelling: publiek: vanuit de overheid)",
+    "tr": "özel (kamuya ait olmayan)",
+    "en": "private (not public)",
+    "ar": "خاص (غير حكومي)",
+    "fr": "privé (non public)"
+  },
+  {
+    "nl": "scoren",
+    "type": "verb",
+    "perfectum": "gescoord",
+    "imperfectum": "scoorde",
+    "def": "een punt maken in een wedstrijd of bij een test",
+    "tr": "sayı yapmak, puan almak",
+    "en": "to score",
+    "ar": "يسجّل نقطة",
+    "fr": "marquer (un point)"
+  },
+  {
+    "nl": "solidair",
+    "type": "adj",
+    "def": "als je solidair bent met iemand, voel je je met die persoon verbonden en wil je hem of haar steunen",
+    "tr": "dayanışma içinde",
+    "en": "in solidarity, supportive",
+    "ar": "متضامن",
+    "fr": "solidaire"
+  },
+  {
+    "nl": "uitpakken",
+    "type": "verb",
+    "perfectum": "uitgepakt",
+    "imperfectum": "pakte uit",
+    "def": "op een bepaalde manier aflopen",
+    "tr": "sonuçlanmak (belirli şekilde)",
+    "en": "to turn out (a certain way)",
+    "ar": "ينتهي إلى، يؤول",
+    "fr": "se solder, tourner (d'une certaine façon)"
+  },
+  {
+    "nl": "vorderen",
+    "type": "verb",
+    "perfectum": "gevorderd",
+    "imperfectum": "vorderde",
+    "def": "verder komen",
+    "tr": "ilerlemek",
+    "en": "to progress, to advance",
+    "ar": "يتقدّم",
+    "fr": "progresser, avancer"
+  },
+  {
+    "nl": "wegsturen",
+    "type": "verb",
+    "perfectum": "weggestuurd",
+    "imperfectum": "stuurde weg",
+    "def": "naar een andere plaats laten gaan",
+    "tr": "göndermek, uzaklaştırmak",
+    "en": "to send away",
+    "ar": "يصرف، يبعد",
+    "fr": "renvoyer, faire partir"
+  },
+  {
+    "nl": "welvarend",
+    "type": "adj",
+    "def": "met welvarende mensen of gebieden gaat het goed",
+    "tr": "müreffeh, varlıklı",
+    "en": "prosperous, affluent",
+    "ar": "مزدهر، ميسور",
+    "fr": "prospère"
+  },
+  {
+    "nl": "afkeuren",
+    "type": "verb",
+    "perfectum": "afgekeurd",
+    "imperfectum": "keurde af",
+    "def": "niet geschikt vinden voor een bepaalde taak",
+    "tr": "uygun bulmamak, reddetmek",
+    "en": "to reject, to declare unfit",
+    "ar": "يرفض، يعتبره غير صالح",
+    "fr": "refuser, déclarer inapte"
+  },
+  {
+    "nl": "bergafwaarts",
+    "type": "adv",
+    "def": "het gaat steeds slechter",
+    "tr": "kötüye gidiş içinde",
+    "en": "downhill (getting worse)",
+    "ar": "نحو الأسوأ، في تدهور",
+    "fr": "en déclin, à la baisse"
+  },
+  {
+    "nl": "chronisch",
+    "type": "adj",
+    "def": "een chronische ziekte verdwijnt nooit helemaal",
+    "syn": [
+      "langdurig"
+    ],
+    "tr": "kronik",
+    "en": "chronic",
+    "ar": "مزمن",
+    "fr": "chronique"
+  },
+  {
+    "nl": "cardioloog",
+    "article": "de",
+    "type": "noun",
+    "def": "een dokter in het ziekenhuis die problemen aan het hart behandelt",
+    "tr": "kardiyolog",
+    "en": "cardiologist",
+    "ar": "طبيب قلب",
+    "fr": "cardiologue"
+  },
+  {
+    "nl": "diabetes",
+    "article": "de",
+    "type": "noun",
+    "def": "een ziekte waarbij je te veel suiker in je bloed hebt",
+    "syn": [
+      "de suikerziekte"
+    ],
+    "tr": "şeker hastalığı",
+    "en": "diabetes",
+    "ar": "مرض السكري",
+    "fr": "diabète"
+  },
+  {
+    "nl": "koolhydraat",
+    "article": "de",
+    "type": "noun",
+    "def": "koolhydraten (een combinatie van koolstof-, waterstof- en zuurstofatomen) zitten in bijna alles wat je eet: zetmeel, suikers en vezels",
+    "tr": "karbonhidrat",
+    "en": "carbohydrate",
+    "ar": "كربوهيدرات",
+    "fr": "glucide"
+  },
+  {
+    "nl": "leefstijl",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier van leven; gezond en ongezond gedrag/keuzes",
+    "tr": "yaşam tarzı",
+    "en": "lifestyle",
+    "ar": "نمط الحياة",
+    "fr": "mode de vie"
+  },
+  {
+    "nl": "lotgenoot",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand in dezelfde vervelende situatie als iemand anders",
+    "tr": "kader arkadaşı, aynı durumu yaşayan kişi",
+    "en": "fellow sufferer",
+    "ar": "شريك في المحنة",
+    "fr": "compagnon d'infortune"
+  },
+  {
+    "nl": "medicatie",
+    "article": "de",
+    "type": "noun",
+    "def": "een middel tegen een ziekte",
+    "syn": [
+      "het medicijn",
+      "het geneesmiddel"
+    ],
+    "tr": "ilaç tedavisi",
+    "en": "medication",
+    "ar": "دواء، علاج دوائي",
+    "fr": "médication, traitement"
+  },
+  {
+    "nl": "missie",
+    "article": "de",
+    "type": "noun",
+    "def": "een speciale opdracht of taak",
+    "tr": "misyon, özel görev",
+    "en": "mission",
+    "ar": "مهمة",
+    "fr": "mission"
+  },
+  {
+    "nl": "noodzaak",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat dringend is",
+    "tr": "zorunluluk, gereklilik",
+    "en": "necessity",
+    "ar": "ضرورة",
+    "fr": "nécessité"
+  },
+  {
+    "nl": "revalidatie",
+    "article": "de",
+    "type": "noun",
+    "def": "weer zo goed mogelijk leren bewegen na een ongeluk of een ziekte",
+    "tr": "rehabilitasyon",
+    "en": "rehabilitation",
+    "ar": "إعادة تأهيل",
+    "fr": "rééducation"
+  },
+  {
+    "nl": "spuit",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorwerp met een nauwe opening, om mee te spuiten",
+    "tr": "şırınga, enjektör",
+    "en": "syringe",
+    "ar": "حقنة",
+    "fr": "seringue"
+  },
+  {
+    "nl": "terugval",
+    "article": "de",
+    "type": "noun",
+    "def": "weer in een slechtere situatie komen",
+    "tr": "geriye düşüş, nüksetme",
+    "en": "relapse, setback",
+    "ar": "انتكاسة",
+    "fr": "rechute"
+  },
+  {
+    "nl": "voorgeschiedenis",
+    "article": "de",
+    "type": "noun",
+    "def": "wat er eerder allemaal gebeurd is",
+    "tr": "geçmiş, önceki öykü",
+    "en": "history, background",
+    "ar": "التاريخ السابق، الخلفية",
+    "fr": "antécédents"
+  },
+  {
+    "nl": "waarde",
+    "article": "de",
+    "type": "noun",
+    "def": "een getal dat is gemeten, bijv. bloedwaarde",
+    "tr": "değer (ölçüm)",
+    "en": "value, reading (measurement)",
+    "ar": "قيمة مقاسة",
+    "fr": "valeur (mesurée)"
+  },
+  {
+    "nl": "werkvloer",
+    "article": "de",
+    "type": "noun",
+    "def": "letterlijk de vloer van de werkplek, werkplaats of fabriek, waar de werknemers werken",
+    "tr": "iş sahası, çalışma alanı",
+    "en": "shop floor, workplace",
+    "ar": "أرضية العمل، موقع العمل",
+    "fr": "atelier, terrain (lieu de travail)"
+  },
+  {
+    "nl": "doordringen",
+    "type": "verb",
+    "perfectum": "doorgedrongen",
+    "imperfectum": "drong door",
+    "def": "helemaal duidelijk worden voor iemand; beseffen, begrijpen",
+    "tr": "kafasına dank etmek, iyice anlaşılmak",
+    "en": "to sink in, to penetrate",
+    "ar": "يترسّخ في الذهن، ينفذ",
+    "fr": "pénétrer, faire son chemin (dans l'esprit)"
+  },
+  {
+    "nl": "duizelig",
+    "type": "adj",
+    "def": "als je duizelig bent, lijkt alles om je heen te draaien, en lijkt het alsof je gaat vallen",
+    "syn": [
+      "draaierig"
+    ],
+    "tr": "başı dönen",
+    "en": "dizzy",
+    "ar": "يشعر بدوار",
+    "fr": "pris de vertige"
+  },
+  {
+    "nl": "genezen",
+    "type": "verb",
+    "perfectum": "genezen",
+    "imperfectum": "genas",
+    "def": "beter worden",
+    "tr": "iyileşmek",
+    "en": "to heal, to recover",
+    "ar": "يُشفى، يتعافى",
+    "fr": "guérir"
+  },
+  {
+    "nl": "consult",
+    "article": "het",
+    "type": "noun",
+    "def": "een gesprek met iemand die advies geeft (vaak met een dokter)",
+    "tr": "muayene, danışma görüşmesi",
+    "en": "consultation",
+    "ar": "استشارة",
+    "fr": "consultation"
+  },
+  {
+    "nl": "traject",
+    "article": "het",
+    "type": "noun",
+    "def": "een deel van een weg of van een spoorweg",
+    "tr": "güzergah, yol kesimi",
+    "en": "stretch, route section",
+    "ar": "مسار، مقطع طريق",
+    "fr": "tronçon, trajet"
+  },
+  {
+    "nl": "verzuim",
+    "article": "het",
+    "type": "noun",
+    "def": "iets niet doen wat wel van je verwacht wordt (niet naar school of werk gaan)",
+    "tr": "devamsızlık",
+    "en": "absenteeism",
+    "ar": "التغيّب",
+    "fr": "absentéisme"
+  },
+  {
+    "nl": "injecteren",
+    "type": "verb",
+    "perfectum": "geïnjecteerd",
+    "imperfectum": "injecteerde",
+    "def": "het inbrengen van een medicijn met een naald",
+    "syn": [
+      "prikken"
+    ],
+    "tr": "enjekte etmek",
+    "en": "to inject",
+    "ar": "يحقن",
+    "fr": "injecter"
+  },
+  {
+    "nl": "kostenbesparend",
+    "type": "adj",
+    "def": "minder kosten maken; minder geld aan iets uitgeven",
+    "tr": "maliyet tasarrufu sağlayan",
+    "en": "cost-saving",
+    "ar": "موفّر للتكاليف",
+    "fr": "économique, générant des économies"
+  },
+  {
+    "nl": "levenslang",
+    "type": "adj",
+    "def": "iets wat levenslang duurt, duurt de rest van je leven",
+    "tr": "ömür boyu",
+    "en": "lifelong",
+    "ar": "مدى الحياة",
+    "fr": "à vie"
+  },
+  {
+    "nl": "opbloeien",
+    "type": "verb",
+    "perfectum": "opgebloeid",
+    "imperfectum": "bloeide op",
+    "def": "tot bloei komen, veel beter gaan",
+    "tr": "canlanmak, serpilmek",
+    "en": "to flourish, to blossom",
+    "ar": "يزدهر",
+    "fr": "s'épanouir"
+  },
+  {
+    "nl": "prominent",
+    "type": "adj",
+    "def": "een prominente persoon of zaak is belangrijk",
+    "tr": "önde gelen",
+    "en": "prominent",
+    "ar": "بارز",
+    "fr": "éminent, de premier plan"
+  },
+  {
+    "nl": "radicaal",
+    "type": "adj",
+    "def": "iemand met een radicale mening wil grote veranderingen",
+    "syn": [
+      "grondig"
+    ],
+    "tr": "radikal, köklü",
+    "en": "radical",
+    "ar": "جذري",
+    "fr": "radical"
+  },
+  {
+    "nl": "rap",
+    "type": "adj",
+    "def": "als je iets rap doet, doe je het snel",
+    "tr": "hızlı, çabuk",
+    "en": "quick, swift",
+    "ar": "سريع",
+    "fr": "rapide, preste"
+  },
+  {
+    "nl": "schrappen",
+    "type": "verb",
+    "perfectum": "geschrapt",
+    "imperfectum": "schrapte",
+    "def": "ergens uit halen; verwijderen",
+    "tr": "silmek, çıkarmak (listeden)",
+    "en": "to delete, to scrap",
+    "ar": "يشطب، يحذف",
+    "fr": "supprimer, rayer"
+  },
+  {
+    "nl": "schrikbarend",
+    "type": "adj",
+    "def": "verschrikkelijk; erg hevig",
+    "tr": "ürkütücü derecede, korkunç",
+    "en": "alarming, appalling",
+    "ar": "مروّع، مفزع",
+    "fr": "effroyable, alarmant"
+  },
+  {
+    "nl": "slank",
+    "type": "adj",
+    "def": "iemand die slank is, is mager / dun op een mooie manier",
+    "tr": "ince, fit",
+    "en": "slim, slender",
+    "ar": "رشيق",
+    "fr": "mince, svelte"
+  },
+  {
+    "nl": "slepen",
+    "type": "verb",
+    "perfectum": "gesleept",
+    "imperfectum": "sleepte",
+    "def": "iets over de grond laten schuiven door eraan te trekken (met moeite)",
+    "tr": "sürüklemek",
+    "en": "to drag, to haul",
+    "ar": "يجرّ، يسحب",
+    "fr": "traîner, remorquer"
+  },
+  {
+    "nl": "uitwisselen",
+    "type": "verb",
+    "perfectum": "uitgewisseld",
+    "imperfectum": "wisselde uit",
+    "def": "iets geven en er iets anders voor terugkrijgen",
+    "tr": "alışverişinde bulunmak, karşılıklı paylaşmak",
+    "en": "to exchange",
+    "ar": "يتبادل",
+    "fr": "échanger"
+  },
+  {
+    "nl": "zorgelijk",
+    "type": "adj",
+    "def": "zorgelijke zaken zijn zaken waarover je zorgen hebt",
+    "syn": [
+      "zorgwekkend"
+    ],
+    "tr": "endişe verici",
+    "en": "worrying, concerning",
+    "ar": "مقلق",
+    "fr": "préoccupant"
+  },
+  {
+    "nl": "afstaan",
+    "type": "verb",
+    "perfectum": "afgestaan",
+    "imperfectum": "stond af",
+    "def": "iets van jezelf aan iemand anders geven",
+    "tr": "devretmek, vazgeçip vermek",
+    "en": "to give up, to cede",
+    "ar": "يتنازل عن، يتخلى عن",
+    "fr": "céder"
+  },
+  {
+    "nl": "binnenlopen",
+    "type": "verb",
+    "perfectum": "binnengelopen",
+    "imperfectum": "liep binnen",
+    "def": "lopend naar binnen gaan",
+    "tr": "içeri girmek (yürüyerek)",
+    "en": "to walk in",
+    "ar": "يدخل سيراً",
+    "fr": "entrer (à pied)"
+  },
+  {
+    "nl": "dakloos",
+    "type": "adj",
+    "def": "iemand die dakloos is, heeft geen huis",
+    "tr": "evsiz",
+    "en": "homeless",
+    "ar": "بلا مأوى",
+    "fr": "sans-abri"
+  },
+  {
+    "nl": "alcoholist",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die verslaafd is aan alcohol",
+    "tr": "alkolik",
+    "en": "alcoholic",
+    "ar": "مدمن كحول",
+    "fr": "alcoolique"
+  },
+  {
+    "nl": "benodigdheid",
+    "article": "de",
+    "type": "noun",
+    "def": "iets dat je ergens voor nodig hebt",
+    "tr": "gerekli malzeme",
+    "en": "requisite, necessary item",
+    "ar": "مستلزم، حاجة",
+    "fr": "fourniture, article nécessaire"
+  },
+  {
+    "nl": "capaciteit",
+    "article": "de",
+    "type": "noun",
+    "def": "de grootste hoeveelheid die iets kan bevatten of verwerken",
+    "tr": "kapasite",
+    "en": "capacity",
+    "ar": "سعة، طاقة استيعابية",
+    "fr": "capacité"
+  },
+  {
+    "nl": "cliënt",
+    "article": "de",
+    "type": "noun",
+    "def": "een klant, bijv. in een winkel of bij de dokter",
+    "tr": "müşteri, danışan",
+    "en": "client",
+    "ar": "عميل، مراجِع",
+    "fr": "client"
+  },
+  {
+    "nl": "dagbesteding",
+    "article": "de",
+    "type": "noun",
+    "def": "een plek waar mensen naar toe kunnen gaan om onder begeleiding met andere mensen activiteiten te ondernemen (bijv. voor eenzame ouderen)",
+    "tr": "gündüz etkinlik merkezi",
+    "en": "day activity programme",
+    "ar": "برنامج أنشطة نهارية",
+    "fr": "accueil de jour, activités de jour"
+  },
+  {
+    "nl": "faciliteit",
+    "article": "de",
+    "type": "noun",
+    "def": "een middel dat aanwezig is en dat je voor een bepaald doel kunt gebruiken",
+    "syn": [
+      "de voorziening"
+    ],
+    "tr": "olanak, tesis",
+    "en": "facility",
+    "ar": "مرفق، تسهيلات",
+    "fr": "installation, équipement"
+  },
+  {
+    "nl": "inschrijving",
+    "article": "de",
+    "type": "noun",
+    "def": "officieel opschrijven dat iemand aan iets mee wil doen",
+    "tr": "kayıt, kayıt olma",
+    "en": "registration, enrolment",
+    "ar": "تسجيل",
+    "fr": "inscription"
+  },
+  {
+    "nl": "opvang",
+    "article": "de",
+    "type": "noun",
+    "def": "de eerste hulp aan mensen met problemen",
+    "tr": "barınma ve destek hizmeti",
+    "en": "shelter, initial support care",
+    "ar": "إيواء ورعاية أولية",
+    "fr": "accueil, prise en charge"
+  },
+  {
+    "nl": "participatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het meedoen aan …; het deelnemen aan ...",
+    "tr": "katılım",
+    "en": "participation",
+    "ar": "مشاركة",
+    "fr": "participation"
+  },
+  {
+    "nl": "scan",
+    "article": "de",
+    "type": "noun",
+    "def": "een analyse; een onderzoek",
+    "tr": "tarama, inceleme",
+    "en": "scan, assessment",
+    "ar": "فحص، مسح",
+    "fr": "scan, analyse"
+  },
+  {
+    "nl": "scholing",
+    "article": "de",
+    "type": "noun",
+    "def": "onderwijs, meestal voor een bepaald beroep",
+    "syn": [
+      "de educatie"
+    ],
+    "tr": "mesleki eğitim",
+    "en": "training, schooling",
+    "ar": "تدريب، تعليم مهني",
+    "fr": "formation"
+  },
+  {
+    "nl": "schuld",
+    "article": "de",
+    "type": "noun",
+    "def": "het geld dat je nog moet betalen",
+    "tr": "borç",
+    "en": "debt",
+    "ar": "دَين",
+    "fr": "dette"
+  },
+  {
+    "nl": "variant",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat net een beetje anders is dan het oorspronkelijke; een andere versie",
+    "tr": "varyant, çeşitleme",
+    "en": "variant",
+    "ar": "نسخة مختلفة، متغيّر",
+    "fr": "variante"
+  },
+  {
+    "nl": "besef",
+    "article": "het",
+    "type": "noun",
+    "def": "het begrip; het inzicht",
+    "syn": [
+      "de notie"
+    ],
+    "tr": "farkındalık, idrak",
+    "en": "awareness, realization",
+    "ar": "إدراك، وعي",
+    "fr": "conscience, prise de conscience"
+  },
+  {
+    "nl": "bestaan",
+    "article": "het",
+    "type": "noun",
+    "def": "het zijn; het leven",
+    "tr": "varoluş, yaşam",
+    "en": "existence",
+    "ar": "الوجود",
+    "fr": "existence"
+  },
+  {
+    "nl": "isolement",
+    "article": "het",
+    "type": "noun",
+    "def": "de situatie dat iemand weinig of geen contact heeft met andere mensen",
+    "syn": [
+      "de afzondering"
+    ],
+    "tr": "yalıtılmışlık, izolasyon",
+    "en": "isolation",
+    "ar": "عزلة",
+    "fr": "isolement"
+  },
+  {
+    "nl": "levensonderhoud",
+    "article": "het",
+    "type": "noun",
+    "def": "het geld dat je nodig hebt om van te kunnen leven",
+    "tr": "geçim",
+    "en": "livelihood, living expenses",
+    "ar": "المعيشة، نفقات العيش",
+    "fr": "subsistance"
+  },
+  {
+    "nl": "loket",
+    "article": "het",
+    "type": "noun",
+    "def": "een kamertje dat aan één kant open is, waar je bijv. informatie kunt krijgen",
+    "tr": "gişe",
+    "en": "counter, service window",
+    "ar": "شبّاك خدمة",
+    "fr": "guichet"
+  },
+  {
+    "nl": "onderscheid",
+    "article": "het",
+    "type": "noun",
+    "def": "het verschil",
+    "tr": "ayrım",
+    "en": "distinction",
+    "ar": "تمييز، فرق",
+    "fr": "distinction"
+  },
+  {
+    "nl": "mijden",
+    "type": "verb",
+    "perfectum": "gemeden",
+    "imperfectum": "meed",
+    "def": "zorgen dat je iets of iemand niet ziet of ontmoet",
+    "syn": [
+      "ontwijken"
+    ],
+    "tr": "kaçınmak, uzak durmak",
+    "en": "to avoid, to shun",
+    "ar": "يتجنّب",
+    "fr": "éviter, fuir"
+  },
+  {
+    "nl": "participeren",
+    "type": "verb",
+    "perfectum": "geparticipeerd",
+    "imperfectum": "participeerde",
+    "def": "meedoen",
+    "syn": [
+      "deelnemen"
+    ],
+    "tr": "katılmak",
+    "en": "to participate",
+    "ar": "يشارك",
+    "fr": "participer"
+  },
+  {
+    "nl": "rampzalig",
+    "type": "adj",
+    "def": "rampzalige gebeurtenissen zijn heel erg",
+    "syn": [
+      "desastreus"
+    ],
+    "tr": "felaket, yıkıcı",
+    "en": "disastrous",
+    "ar": "كارثي",
+    "fr": "désastreux"
+  },
+  {
+    "nl": "realiseren",
+    "type": "verb",
+    "perfectum": "gerealiseerd",
+    "imperfectum": "realiseerde",
+    "def": "zorgen dat iets werkelijkheid wordt",
+    "syn": [
+      "uitvoeren"
+    ],
+    "tr": "gerçekleştirmek",
+    "en": "to realize, to bring about",
+    "ar": "يحقّق، ينفّذ",
+    "fr": "réaliser, concrétiser"
+  },
+  {
+    "nl": "regulier",
+    "type": "adj",
+    "def": "iets dat regulier is, is gewoon en standaard",
+    "tr": "olağan, standart",
+    "en": "regular, standard",
+    "ar": "عادي، اعتيادي",
+    "fr": "ordinaire, classique"
+  },
+  {
+    "nl": "snurken",
+    "type": "verb",
+    "perfectum": "gesnurkt",
+    "imperfectum": "snurkte",
+    "def": "harde geluiden in je neus of je keel maken terwijl je slaapt",
+    "tr": "horlamak",
+    "en": "to snore",
+    "ar": "يشخر",
+    "fr": "ronfler"
+  },
+  {
+    "nl": "veelal",
+    "type": "adv",
+    "def": "meestal",
+    "syn": [
+      "vaak"
+    ],
+    "tr": "çoğunlukla",
+    "en": "mostly, usually",
+    "ar": "غالباً",
+    "fr": "le plus souvent"
+  },
+  {
+    "nl": "veelvuldig",
+    "type": "adj",
+    "def": "iets wat veelvuldig gebeurt, gebeurt vaak",
+    "tr": "sık sık olan",
+    "en": "frequent",
+    "ar": "متكرر",
+    "fr": "fréquent"
+  },
+  {
+    "nl": "verbreken",
+    "type": "verb",
+    "perfectum": "verbroken",
+    "imperfectum": "verbrak",
+    "def": "niet langer laten doorgaan",
+    "tr": "kesmek, koparmak (ilişki, bağlantı)",
+    "en": "to break off, to sever",
+    "ar": "يقطع، ينهي",
+    "fr": "rompre, interrompre"
+  },
+  {
+    "nl": "volwaardig",
+    "type": "adj",
+    "def": "volledig; voor de volle waarde",
+    "tr": "tam donanımlı, tam değerinde",
+    "en": "full-fledged, full-value",
+    "ar": "كامل الأهلية، كامل القيمة",
+    "fr": "à part entière"
+  }
+]

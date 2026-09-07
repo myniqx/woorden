@@ -1,0 +1,1062 @@
+[
+  {
+    "nl": "aanbrengen",
+    "type": "verb",
+    "perfectum": "aangebracht",
+    "imperfectum": "bracht aan",
+    "def": "ergens iets plaatsen; een balans aanbrengen",
+    "tr": "yerleştirmek, takmak",
+    "en": "to apply, to install",
+    "ar": "يُركّب، يضع",
+    "fr": "appliquer, installer"
+  },
+  {
+    "nl": "aangrijpen",
+    "type": "verb",
+    "perfectum": "aangegrepen",
+    "imperfectum": "greep aan",
+    "def": "pakken; nemen; gebruiken",
+    "tr": "yakalamak, (fırsatı) değerlendirmek",
+    "en": "to seize, to grasp (an opportunity)",
+    "ar": "يغتنم، ينتهز",
+    "fr": "saisir (une occasion)"
+  },
+  {
+    "nl": "afbeelden",
+    "type": "verb",
+    "perfectum": "afgebeeld",
+    "imperfectum": "beeldde af",
+    "def": "een afbeelding maken",
+    "tr": "resmetmek, tasvir etmek",
+    "en": "to depict, to portray",
+    "ar": "يصوّر، يمثّل",
+    "fr": "représenter, dépeindre"
+  },
+  {
+    "nl": "afschaffing",
+    "article": "de",
+    "type": "noun",
+    "def": "het besluit om een einde te maken aan iets",
+    "syn": [
+      "opheffen"
+    ],
+    "tr": "kaldırma, ilga (bir uygulamanın)",
+    "en": "abolition",
+    "ar": "إلغاء",
+    "fr": "abolition"
+  },
+  {
+    "nl": "boei",
+    "article": "de",
+    "type": "noun",
+    "def": "een ijzeren voorwerp om iemands handen of voeten vast te maken",
+    "tr": "pranga, kelepçe",
+    "en": "shackle, fetter",
+    "ar": "قيد، غُلّ",
+    "fr": "fers, entrave"
+  },
+  {
+    "nl": "dankbaarheid",
+    "article": "de",
+    "type": "noun",
+    "def": "dankbaar zijn (iemand die dankbaar is, is blij met wat hij of zij gekregen heeft)",
+    "syn": [
+      "erkentelijk"
+    ],
+    "tr": "minnettarlık",
+    "en": "gratitude",
+    "ar": "امتنان",
+    "fr": "gratitude"
+  },
+  {
+    "nl": "diversiteit",
+    "article": "de",
+    "type": "noun",
+    "def": "alle verschillende vormen",
+    "tr": "çeşitlilik",
+    "en": "diversity",
+    "ar": "تنوّع",
+    "fr": "diversité"
+  },
+  {
+    "nl": "dwang",
+    "article": "de",
+    "type": "noun",
+    "def": "de sterke druk waardoor je iets moet doen",
+    "tr": "zorlama, baskı",
+    "en": "coercion, compulsion",
+    "ar": "إكراه، إجبار",
+    "fr": "contrainte"
+  },
+  {
+    "nl": "herdenking",
+    "article": "de",
+    "type": "noun",
+    "def": "het officieel denken aan een belangrijke gebeurtenis in het verleden",
+    "tr": "anma töreni",
+    "en": "commemoration",
+    "ar": "إحياء ذكرى",
+    "fr": "commémoration"
+  },
+  {
+    "nl": "natie",
+    "article": "de",
+    "type": "noun",
+    "def": "een volk dat in één land woont",
+    "tr": "ulus, millet",
+    "en": "nation",
+    "ar": "أمّة",
+    "fr": "nation"
+  },
+  {
+    "nl": "onderdrukking",
+    "article": "de",
+    "type": "noun",
+    "def": "mensen in een positie dwingen waarin ze weinig of geen vrijheid meer hebben",
+    "tr": "baskı, zulüm",
+    "en": "oppression",
+    "ar": "قمع، اضطهاد",
+    "fr": "oppression"
+  },
+  {
+    "nl": "schaduw",
+    "article": "de",
+    "type": "noun",
+    "def": "een donkere plaats waar het licht niet kan schijnen omdat iemand of iets ervoor staat",
+    "tr": "gölge",
+    "en": "shadow, shade",
+    "ar": "ظلّ",
+    "fr": "ombre"
+  },
+  {
+    "nl": "slaaf",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die eigendom is van iemand anders en niet over zijn of haar eigen leven mag beslissen",
+    "tr": "köle",
+    "en": "slave",
+    "ar": "عبد",
+    "fr": "esclave"
+  },
+  {
+    "nl": "viering",
+    "article": "de",
+    "type": "noun",
+    "def": "het vieren van; feestelijk herdenken",
+    "tr": "kutlama",
+    "en": "celebration",
+    "ar": "احتفال",
+    "fr": "célébration"
+  },
+  {
+    "nl": "etnisch",
+    "type": "adj",
+    "def": "etnische zaken hebben te maken met een volk of met volkeren",
+    "tr": "etnik",
+    "en": "ethnic",
+    "ar": "عِرقي، إثني",
+    "fr": "ethnique"
+  },
+  {
+    "nl": "herzien",
+    "type": "verb",
+    "perfectum": "herzien",
+    "imperfectum": "herzag",
+    "def": "aanpassen en zorgen dat het beter wordt",
+    "syn": [
+      "verbeteren",
+      "corrigeren"
+    ],
+    "tr": "gözden geçirmek, revize etmek",
+    "en": "to revise",
+    "ar": "يُنقّح، يراجع",
+    "fr": "réviser"
+  },
+  {
+    "nl": "bewustzijn",
+    "article": "het",
+    "type": "noun",
+    "def": "de situatie dat je heel goed weet hoe iets zit: je bent je er bewust van",
+    "tr": "bilinç, farkındalık",
+    "en": "consciousness, awareness",
+    "ar": "وعي، إدراك",
+    "fr": "conscience"
+  },
+  {
+    "nl": "bezit",
+    "article": "het",
+    "type": "noun",
+    "def": "iets dat je bezit of hebt",
+    "tr": "mülk, sahip olunan şey",
+    "en": "possession, property",
+    "ar": "مُلكية، ممتلكات",
+    "fr": "possession, bien"
+  },
+  {
+    "nl": "geschenk",
+    "article": "het",
+    "type": "noun",
+    "def": "het cadeau; de gift",
+    "tr": "hediye, armağan",
+    "en": "gift, present",
+    "ar": "هدية",
+    "fr": "cadeau, présent"
+  },
+  {
+    "nl": "gezag",
+    "article": "het",
+    "type": "noun",
+    "def": "de persoon of de instelling die de officiële macht heeft",
+    "tr": "otorite, yetke",
+    "en": "authority",
+    "ar": "سلطة",
+    "fr": "autorité"
+  },
+  {
+    "nl": "hulpmiddel",
+    "article": "het",
+    "type": "noun",
+    "def": "een apparaat, voorwerp enz. waardoor je iets makkelijker kunt doen",
+    "tr": "yardımcı araç, gereç",
+    "en": "aid, tool",
+    "ar": "وسيلة مساعدة، أداة",
+    "fr": "outil, moyen auxiliaire"
+  },
+  {
+    "nl": "kolonialisme",
+    "article": "het",
+    "type": "noun",
+    "def": "landen die overzeese gebieden overheersen, deze gebieden zijn dan 'gekoloniseerd'",
+    "tr": "sömürgecilik",
+    "en": "colonialism",
+    "ar": "الاستعمار",
+    "fr": "colonialisme"
+  },
+  {
+    "nl": "object",
+    "article": "het",
+    "type": "noun",
+    "def": "het voorwerp",
+    "syn": [
+      "het ding"
+    ],
+    "tr": "nesne, obje",
+    "en": "object",
+    "ar": "شيء، جسم",
+    "fr": "objet"
+  },
+  {
+    "nl": "verzet",
+    "article": "het",
+    "type": "noun",
+    "def": "gedrag waarmee je probeert te voorkomen dat er iets gebeurt wat je niet wilt",
+    "syn": [
+      "de tegenstand"
+    ],
+    "tr": "direniş",
+    "en": "resistance",
+    "ar": "مقاومة",
+    "fr": "résistance"
+  },
+  {
+    "nl": "historisch",
+    "type": "adj",
+    "def": "historische zaken gaan over de geschiedenis",
+    "tr": "tarihsel",
+    "en": "historical",
+    "ar": "تاريخي",
+    "fr": "historique"
+  },
+  {
+    "nl": "ingaan",
+    "type": "verb",
+    "perfectum": "ingegaan",
+    "imperfectum": "ging in",
+    "def": "beginnen",
+    "tr": "yürürlüğe girmek, başlamak",
+    "en": "to take effect, to commence",
+    "ar": "يبدأ، يدخل حيّز التنفيذ",
+    "fr": "entrer en vigueur, commencer"
+  },
+  {
+    "nl": "koloniaal",
+    "type": "adj",
+    "def": "koloniale zaken gaan over koloniën (landen die door een ander land ver weg wordt bestuurd, vooral vanwege handel met dat land)",
+    "tr": "sömürge (ile ilgili)",
+    "en": "colonial",
+    "ar": "استعماري",
+    "fr": "colonial"
+  },
+  {
+    "nl": "maatschappelijk",
+    "type": "adj",
+    "def": "iets wat maatschappelijk is, heeft met de maatschappij te maken",
+    "syn": [
+      "sociaal"
+    ],
+    "tr": "toplumsal",
+    "en": "societal, social",
+    "ar": "مجتمعي، اجتماعي",
+    "fr": "sociétal, social"
+  },
+  {
+    "nl": "machtig",
+    "type": "adj",
+    "def": "iemand die veel macht heeft (veel invloed door zijn baan of zijn rol)",
+    "tr": "güçlü, nüfuzlu",
+    "en": "powerful",
+    "ar": "قويّ، ذو نفوذ",
+    "fr": "puissant"
+  },
+  {
+    "nl": "opdragen",
+    "type": "verb",
+    "perfectum": "opgedragen",
+    "imperfectum": "droeg op",
+    "def": "tegen iemand zeggen wat hij of zij moet doen",
+    "tr": "görevlendirmek, emretmek",
+    "en": "to instruct, to order",
+    "ar": "يكلّف، يأمر",
+    "fr": "charger de, ordonner"
+  },
+  {
+    "nl": "overhandigen",
+    "type": "verb",
+    "perfectum": "overhandigd",
+    "imperfectum": "overhandigde",
+    "def": "in handen geven",
+    "tr": "elden teslim etmek",
+    "en": "to hand over",
+    "ar": "يسلّم باليد",
+    "fr": "remettre en main propre"
+  },
+  {
+    "nl": "rechtmatig",
+    "type": "adj",
+    "def": "iets wat rechtmatig is, is volgens de wet",
+    "tr": "hukuka uygun, meşru",
+    "en": "lawful, rightful",
+    "ar": "مشروع، قانوني",
+    "fr": "légitime, licite"
+  },
+  {
+    "nl": "samenstellen",
+    "type": "verb",
+    "perfectum": "samengesteld",
+    "imperfectum": "stelde samen",
+    "def": "een geheel maken uit verschillende dingen",
+    "syn": [
+      "vormen"
+    ],
+    "tr": "oluşturmak, derlemek",
+    "en": "to compile, to assemble",
+    "ar": "يؤلّف، يجمّع",
+    "fr": "composer, constituer"
+  },
+  {
+    "nl": "stammen uit",
+    "type": "verb",
+    "perfectum": "gestamd uit",
+    "imperfectum": "stamde uit",
+    "def": "gemaakt zijn of ontstaan zijn in een bepaalde tijd",
+    "tr": "-den kalma olmak, -e dayanmak",
+    "en": "to date from, to originate from",
+    "ar": "يعود إلى، ينحدر من",
+    "fr": "dater de, provenir de"
+  },
+  {
+    "nl": "uitvinden",
+    "type": "verb",
+    "perfectum": "uitgevonden",
+    "imperfectum": "vond uit",
+    "def": "als eerste bedenken en maken",
+    "tr": "icat etmek",
+    "en": "to invent",
+    "ar": "يخترع",
+    "fr": "inventer"
+  },
+  {
+    "nl": "vernieuwen",
+    "type": "verb",
+    "perfectum": "vernieuwd",
+    "imperfectum": "vernieuwde",
+    "def": "helemaal of voor een deel nieuw maken",
+    "tr": "yenilemek",
+    "en": "to renew, to renovate",
+    "ar": "يجدّد",
+    "fr": "renouveler, rénover"
+  },
+  {
+    "nl": "veroveren",
+    "type": "verb",
+    "perfectum": "veroverd",
+    "imperfectum": "veroverde",
+    "def": "gaan bezitten na een gevecht",
+    "tr": "fethetmek, ele geçirmek",
+    "en": "to conquer, to capture",
+    "ar": "يغزو، يستولي على",
+    "fr": "conquérir"
+  },
+  {
+    "nl": "vertolken",
+    "type": "verb",
+    "perfectum": "vertolkt",
+    "imperfectum": "vertolkte",
+    "def": "uitdrukken; laten horen of laten zien",
+    "tr": "dile getirmek, yorumlamak (sanatta)",
+    "en": "to express, to interpret (a role, a feeling)",
+    "ar": "يعبّر عن، يؤدّي",
+    "fr": "exprimer, interpréter"
+  },
+  {
+    "nl": "voorstellen",
+    "type": "verb",
+    "perfectum": "voorgesteld",
+    "imperfectum": "stelde voor",
+    "def": "de bedoeling hebben op iets of iemand te lijken",
+    "syn": [
+      "representeren"
+    ],
+    "tr": "temsil etmek, göstermek",
+    "en": "to represent, to depict",
+    "ar": "يمثّل، يجسّد",
+    "fr": "représenter"
+  },
+  {
+    "nl": "academisch",
+    "type": "adj",
+    "def": "iets wat academisch is, heeft te maken met de universiteit",
+    "syn": [
+      "wetenschappelijk"
+    ],
+    "tr": "akademik",
+    "en": "academic",
+    "ar": "أكاديمي",
+    "fr": "académique"
+  },
+  {
+    "nl": "afremmen",
+    "type": "verb",
+    "perfectum": "afgeremd",
+    "imperfectum": "remde af",
+    "def": "zorgen dat iemand of iets langzamer gaat",
+    "tr": "yavaşlatmak, frenlemek",
+    "en": "to slow down, to curb",
+    "ar": "يبطّئ، يكبح",
+    "fr": "ralentir, freiner"
+  },
+  {
+    "nl": "bestrijken",
+    "type": "verb",
+    "perfectum": "bestreken",
+    "imperfectum": "bestreek",
+    "def": "helemaal bereiken",
+    "syn": [
+      "beslaan"
+    ],
+    "tr": "kapsamak (alan olarak)",
+    "en": "to cover (an area, a range)",
+    "ar": "يغطّي، يشمل",
+    "fr": "couvrir (une étendue)"
+  },
+  {
+    "nl": "chaotisch",
+    "type": "adj",
+    "def": "iemand die chaotisch is, is niet netjes en precies; iets dat chaotisch is, is niet goed georganiseerd",
+    "tr": "dağınık, karmakarışık",
+    "en": "chaotic",
+    "ar": "فوضوي",
+    "fr": "chaotique"
+  },
+  {
+    "nl": "beïnvloeding",
+    "article": "de",
+    "type": "noun",
+    "def": "de invloed van het één op het ander waardoor er dingen veranderen",
+    "tr": "etkileme, etki altına alma",
+    "en": "influencing, exertion of influence",
+    "ar": "التأثير في",
+    "fr": "influence exercée"
+  },
+  {
+    "nl": "input",
+    "article": "de",
+    "type": "noun",
+    "def": "invoer",
+    "tr": "girdi",
+    "en": "input",
+    "ar": "مُدخَل",
+    "fr": "apport, input"
+  },
+  {
+    "nl": "nieuwkomer",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die ergens nog maar kort is of kort werkt",
+    "syn": [
+      "de nieuweling"
+    ],
+    "tr": "yeni gelen kişi",
+    "en": "newcomer",
+    "ar": "وافد جديد",
+    "fr": "nouveau venu"
+  },
+  {
+    "nl": "stabiliteit",
+    "article": "de",
+    "type": "noun",
+    "def": "rust, weinig verandering",
+    "tr": "istikrar",
+    "en": "stability",
+    "ar": "استقرار",
+    "fr": "stabilité"
+  },
+  {
+    "nl": "taalkundige",
+    "article": "de",
+    "type": "noun",
+    "def": "de taalwetenschapper",
+    "tr": "dilbilimci",
+    "en": "linguist",
+    "ar": "عالِم لغويات",
+    "fr": "linguiste"
+  },
+  {
+    "nl": "tweetaligheid",
+    "article": "de",
+    "type": "noun",
+    "def": "twee talen sprekend",
+    "tr": "iki dillilik",
+    "en": "bilingualism",
+    "ar": "ثنائية اللغة",
+    "fr": "bilinguisme"
+  },
+  {
+    "nl": "uniformiteit",
+    "article": "de",
+    "type": "noun",
+    "def": "eenvormigheid; gelijkvormigheid",
+    "tr": "tekdüzelik, aynılık",
+    "en": "uniformity",
+    "ar": "تجانس، توحّد الشكل",
+    "fr": "uniformité"
+  },
+  {
+    "nl": "geheel",
+    "type": "adj",
+    "def": "heel; totaal; compleet",
+    "tr": "bütün, tamamen",
+    "en": "entire, wholly",
+    "ar": "كامل، كلّيًا",
+    "fr": "entier, entièrement"
+  },
+  {
+    "nl": "geografisch",
+    "type": "adj",
+    "def": "volgens de geografie (de wetenschap over de aarde, de aardrijkskunde)",
+    "tr": "coğrafi",
+    "en": "geographical",
+    "ar": "جغرافي",
+    "fr": "géographique"
+  },
+  {
+    "nl": "gokken",
+    "type": "verb",
+    "perfectum": "gegokt",
+    "imperfectum": "gokte",
+    "def": "een spel spelen waarbij het toevallig is of je wint of verliest",
+    "tr": "kumar oynamak",
+    "en": "to gamble",
+    "ar": "يقامر",
+    "fr": "jouer (aux jeux de hasard)"
+  },
+  {
+    "nl": "grammaticaal",
+    "type": "adj",
+    "def": "een zin die grammaticaal is, is juist volgens de regels van de grammatica",
+    "tr": "dilbilgisel, gramer açısından doğru",
+    "en": "grammatical",
+    "ar": "نحوي، سليم نحويًا",
+    "fr": "grammatical"
+  },
+  {
+    "nl": "gruwelijk",
+    "type": "adj",
+    "def": "iets wat gruwelijk is, geeft een heel naar gevoel",
+    "syn": [
+      "afschuwelijk",
+      "huiveringwekkend"
+    ],
+    "tr": "korkunç, dehşet verici",
+    "en": "gruesome, horrific",
+    "ar": "بشِع، مروّع",
+    "fr": "atroce, horrible"
+  },
+  {
+    "nl": "dialect",
+    "article": "het",
+    "type": "noun",
+    "def": "een taal die in een gebied wordt gesproken, en die een beetje anders is dan de officiële taal",
+    "tr": "lehçe, ağız",
+    "en": "dialect",
+    "ar": "لهجة",
+    "fr": "dialecte"
+  },
+  {
+    "nl": "domein",
+    "article": "het",
+    "type": "noun",
+    "def": "een bepaald gebied",
+    "tr": "alan, saha (konu alanı)",
+    "en": "domain, field",
+    "ar": "مجال، ميدان",
+    "fr": "domaine"
+  },
+  {
+    "nl": "verschijnsel",
+    "article": "het",
+    "type": "noun",
+    "def": "een gebeurtenis die je kunt zien en ervaren",
+    "syn": [
+      "het fenomeen"
+    ],
+    "tr": "olgu, fenomen",
+    "en": "phenomenon",
+    "ar": "ظاهرة",
+    "fr": "phénomène"
+  },
+  {
+    "nl": "mengen",
+    "type": "verb",
+    "perfectum": "gemengd",
+    "imperfectum": "mengde",
+    "def": "door elkaar doen, zodat het één geheel wordt",
+    "syn": [
+      "mixen"
+    ],
+    "tr": "karıştırmak",
+    "en": "to mix, to blend",
+    "ar": "يخلط، يمزج",
+    "fr": "mélanger"
+  },
+  {
+    "nl": "oppikken",
+    "type": "verb",
+    "perfectum": "opgepikt",
+    "imperfectum": "pikte op",
+    "def": "te weten komen, leren",
+    "tr": "kapmak (bilgiyi), öğrenivermek",
+    "en": "to pick up (knowledge)",
+    "ar": "يلتقط (معلومة)، يتعلّم عرضًا",
+    "fr": "attraper, apprendre sur le tas"
+  },
+  {
+    "nl": "primair",
+    "type": "adj",
+    "def": "primaire zaken zijn het belangrijkst",
+    "tr": "birincil, öncelikli",
+    "en": "primary",
+    "ar": "أساسي، أوّلي",
+    "fr": "primaire, primordial"
+  },
+  {
+    "nl": "tweetalig",
+    "type": "adj",
+    "def": "tweetalige mensen spreken twee talen en denken in twee talen",
+    "syn": [
+      "bilinguaal"
+    ],
+    "tr": "iki dilli",
+    "en": "bilingual",
+    "ar": "ثنائي اللغة",
+    "fr": "bilingue"
+  },
+  {
+    "nl": "überhaupt",
+    "type": "adv",
+    "def": "in het geheel",
+    "syn": [
+      "sowieso"
+    ],
+    "tr": "zaten, hiç (genel olarak)",
+    "en": "at all, in the first place",
+    "ar": "أصلًا، على الإطلاق",
+    "fr": "en général, tout court"
+  },
+  {
+    "nl": "versimpelen",
+    "type": "verb",
+    "perfectum": "versimpeld",
+    "imperfectum": "versimpelde",
+    "def": "makkelijker maken",
+    "tr": "basitleştirmek",
+    "en": "to simplify",
+    "ar": "يبسّط",
+    "fr": "simplifier"
+  },
+  {
+    "nl": "wonderlijk",
+    "type": "adj",
+    "def": "wonderlijke zaken zijn vreemd en bijzonder",
+    "tr": "tuhaf ve şaşırtıcı",
+    "en": "strange, curious",
+    "ar": "غريب وعجيب",
+    "fr": "étrange, singulier"
+  },
+  {
+    "nl": "zich verzetten",
+    "type": "verb",
+    "perfectum": "zich verzet",
+    "imperfectum": "verzette zich",
+    "def": "proberen te voorkomen dat er iets gebeurt wat je niet wilt",
+    "tr": "direnmek, karşı koymak",
+    "en": "to resist, to oppose",
+    "ar": "يقاوم، يعارض",
+    "fr": "s'opposer, résister"
+  },
+  {
+    "nl": "belanden",
+    "type": "verb",
+    "perfectum": "beland",
+    "imperfectum": "belandde",
+    "def": "ergens komen",
+    "syn": [
+      "terechtkomen"
+    ],
+    "tr": "sonunda bir yere düşmek, varmak",
+    "en": "to end up (somewhere)",
+    "ar": "ينتهي به المطاف في",
+    "fr": "atterrir, échouer (quelque part)"
+  },
+  {
+    "nl": "afloop",
+    "article": "de",
+    "type": "noun",
+    "def": "het einde; het slot",
+    "tr": "son, akıbet",
+    "en": "outcome, ending",
+    "ar": "نهاية، خاتمة",
+    "fr": "issue, fin"
+  },
+  {
+    "nl": "bek",
+    "article": "de",
+    "type": "noun",
+    "def": "de mond van een dier",
+    "tr": "hayvan ağzı, gaga",
+    "en": "mouth (of an animal), snout",
+    "ar": "فم الحيوان",
+    "fr": "gueule, bec"
+  },
+  {
+    "nl": "genade",
+    "article": "de",
+    "type": "noun",
+    "def": "de situatie dat je geen straf krijgt terwijl je die wel verdiende",
+    "tr": "merhamet, af",
+    "en": "mercy, clemency",
+    "ar": "رحمة، عفو",
+    "fr": "grâce, clémence"
+  },
+  {
+    "nl": "interpretatie",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop iemand iets begrijpt of uitlegt",
+    "tr": "yorum, yorumlama",
+    "en": "interpretation",
+    "ar": "تفسير، تأويل",
+    "fr": "interprétation"
+  },
+  {
+    "nl": "middeleeuwen",
+    "article": "de",
+    "type": "noun",
+    "def": "de tijd tussen ongeveer 500 en 1500 na Christus",
+    "tr": "Orta Çağ",
+    "en": "the Middle Ages",
+    "ar": "العصور الوسطى",
+    "fr": "le Moyen Âge"
+  },
+  {
+    "nl": "moraal",
+    "article": "de",
+    "type": "noun",
+    "def": "de moraal van het verhaal: een wijze les",
+    "tr": "kıssadan hisse, ahlaki ders",
+    "en": "moral (of a story)",
+    "ar": "العِبرة، المغزى الأخلاقي",
+    "fr": "morale (d'une histoire)"
+  },
+  {
+    "nl": "oorsprong",
+    "article": "de",
+    "type": "noun",
+    "def": "het punt waar iets begint",
+    "tr": "köken, kaynak",
+    "en": "origin",
+    "ar": "أصل، منشأ",
+    "fr": "origine"
+  },
+  {
+    "nl": "overlevering",
+    "article": "de",
+    "type": "noun",
+    "def": "het feit dat oude verhalen of gewoonten doorgegeven worden van generatie op generatie",
+    "tr": "sözlü gelenek, rivayet",
+    "en": "oral tradition, lore",
+    "ar": "تراث متوارث، رواية شفهية",
+    "fr": "tradition orale"
+  },
+  {
+    "nl": "stamboom",
+    "article": "de",
+    "type": "noun",
+    "def": "een lijst van mensen die familie zijn van elkaar, die laat zien wat de familierelaties zijn en hoe de familie er in het verleden uitzag",
+    "tr": "soy ağacı",
+    "en": "family tree",
+    "ar": "شجرة العائلة",
+    "fr": "arbre généalogique"
+  },
+  {
+    "nl": "versie",
+    "article": "de",
+    "type": "noun",
+    "def": "elk van de manieren waarop iets wordt verteld of uitgevoerd",
+    "tr": "sürüm, varyant",
+    "en": "version",
+    "ar": "نسخة، رواية",
+    "fr": "version"
+  },
+  {
+    "nl": "geëmancipeerd",
+    "type": "adj",
+    "def": "vrijgemaakt; gelijkgesteld (je niet laten belemmeren door maatschappelijke normen die te maken hebben met bijvoorbeeld sekse of huidskleur)",
+    "tr": "özgürleşmiş, eşit haklara kavuşmuş",
+    "en": "emancipated",
+    "ar": "مُتحرِّر، نال المساواة",
+    "fr": "émancipé"
+  },
+  {
+    "nl": "grof",
+    "type": "adj",
+    "def": "iemand of iets dat grof is, is helemaal niet beleefd of niet netjes",
+    "tr": "kaba",
+    "en": "rude, coarse",
+    "ar": "فظّ، خشن",
+    "fr": "grossier"
+  },
+  {
+    "nl": "hedendaags",
+    "type": "adj",
+    "def": "hedendaagse dingen zijn modern en van deze tijd",
+    "tr": "çağdaş, günümüze ait",
+    "en": "contemporary, present-day",
+    "ar": "معاصر",
+    "fr": "contemporain, actuel"
+  },
+  {
+    "nl": "dutje",
+    "article": "het",
+    "type": "noun",
+    "def": "een dutje doen",
+    "syn": [
+      "kort slapen"
+    ],
+    "tr": "şekerleme, kısa uyku",
+    "en": "nap",
+    "ar": "غفوة، قيلولة",
+    "fr": "sieste, petit somme"
+  },
+  {
+    "nl": "volksverhaal",
+    "article": "het",
+    "type": "noun",
+    "def": "een verhaal dat al generaties lang mondeling wordt overgedragen, waar vaak verschillende versies van zijn",
+    "tr": "halk hikâyesi",
+    "en": "folk tale",
+    "ar": "حكاية شعبية",
+    "fr": "conte populaire"
+  },
+  {
+    "nl": "hulpeloos",
+    "type": "adj",
+    "def": "iemand die hulpeloos is, kan zichzelf niet helpen en heeft geen hulp",
+    "tr": "çaresiz, yardıma muhtaç",
+    "en": "helpless",
+    "ar": "عاجز، لا حول له",
+    "fr": "impuissant, désemparé"
+  },
+  {
+    "nl": "inluiden",
+    "type": "verb",
+    "perfectum": "ingeluid",
+    "imperfectum": "luidde in",
+    "def": "het begin zijn van iets",
+    "tr": "başlangıcı olmak, müjdelemek",
+    "en": "to usher in, to herald",
+    "ar": "يُؤذِن ببداية، يستهلّ",
+    "fr": "inaugurer, annoncer"
+  },
+  {
+    "nl": "jongvolwassen",
+    "type": "adj",
+    "def": "tussen de leeftijd 15 en 25, de periode waarin iemand volwassen wordt",
+    "tr": "genç yetişkin (15-25 yaş)",
+    "en": "young adult",
+    "ar": "شابّ بالغ (١٥-٢٥)",
+    "fr": "jeune adulte"
+  },
+  {
+    "nl": "moreel",
+    "type": "adj",
+    "def": "morele zaken hebben te maken met opvattingen over hoe je hoort te leven",
+    "tr": "ahlaki",
+    "en": "moral",
+    "ar": "أخلاقي",
+    "fr": "moral"
+  },
+  {
+    "nl": "naakt",
+    "type": "adj",
+    "def": "als je naakt bent, heb je geen kleren aan; bloot",
+    "tr": "çıplak",
+    "en": "naked, nude",
+    "ar": "عارٍ",
+    "fr": "nu"
+  },
+  {
+    "nl": "neerschieten",
+    "type": "verb",
+    "perfectum": "neergeschoten",
+    "imperfectum": "schoot neer",
+    "def": "iemand met een schot doden of verwonden",
+    "tr": "vurmak (silahla)",
+    "en": "to shoot (down)",
+    "ar": "يطلق النار فيُصيب أو يقتل",
+    "fr": "abattre (d'un coup de feu)"
+  },
+  {
+    "nl": "ongedeerd",
+    "type": "adj",
+    "def": "iemand die ongedeerd is, heeft een ongeluk gehad, maar is niet gewond geraakt",
+    "tr": "yara almamış, sağ salim",
+    "en": "unharmed, unhurt",
+    "ar": "سالم، دون إصابة",
+    "fr": "indemne"
+  },
+  {
+    "nl": "ontsnappen",
+    "type": "verb",
+    "perfectum": "ontsnapt",
+    "imperfectum": "ontsnapte",
+    "def": "op een slimme manier weggaan van een plaats waar je moest blijven",
+    "tr": "kaçmak, firar etmek",
+    "en": "to escape",
+    "ar": "يهرب، يفرّ",
+    "fr": "s'échapper, s'évader"
+  },
+  {
+    "nl": "opduiken",
+    "type": "verb",
+    "perfectum": "opgedoken",
+    "imperfectum": "dook op",
+    "def": "opeens ergens zijn",
+    "tr": "ansızın ortaya çıkmak",
+    "en": "to pop up, to surface",
+    "ar": "يظهر فجأة",
+    "fr": "surgir, faire surface"
+  },
+  {
+    "nl": "opeten",
+    "type": "verb",
+    "perfectum": "opgegeten",
+    "imperfectum": "at op",
+    "def": "eten tot er niets meer is",
+    "tr": "yiyip bitirmek",
+    "en": "to eat up",
+    "ar": "يأكل حتى النهاية",
+    "fr": "manger entièrement, finir"
+  },
+  {
+    "nl": "pakkend",
+    "type": "adj",
+    "def": "een pakkend verhaal is een leuk, interessant verhaal",
+    "tr": "sürükleyici, ilgi çekici",
+    "en": "gripping, catchy",
+    "ar": "آسر، شائق",
+    "fr": "captivant, accrocheur"
+  },
+  {
+    "nl": "verslinden",
+    "type": "verb",
+    "perfectum": "verslonden",
+    "imperfectum": "verslond",
+    "def": "helemaal opeten",
+    "tr": "yutmak, silip süpürmek",
+    "en": "to devour",
+    "ar": "يلتهم",
+    "fr": "dévorer"
+  },
+  {
+    "nl": "verwant",
+    "type": "adj",
+    "def": "verwante mensen of dingen zijn met elkaar verbonden of lijken op elkaar",
+    "tr": "akraba, ilişkili",
+    "en": "related, kindred",
+    "ar": "قريب، ذو صلة",
+    "fr": "apparenté"
+  },
+  {
+    "nl": "voorbijkomen",
+    "type": "verb",
+    "perfectum": "voorbijgekomen",
+    "imperfectum": "kwam voorbij",
+    "def": "langskomen",
+    "tr": "yanından geçmek, önüne çıkmak",
+    "en": "to pass by, to come along",
+    "ar": "يمرّ بجانب، يعرض له",
+    "fr": "passer, se présenter"
+  },
+  {
+    "nl": "voorheen",
+    "type": "adv",
+    "def": "in het verleden",
+    "syn": [
+      "vroeger"
+    ],
+    "tr": "önceden, eskiden",
+    "en": "formerly, previously",
+    "ar": "سابقًا، فيما مضى",
+    "fr": "autrefois, auparavant"
+  },
+  {
+    "nl": "voortkomen uit",
+    "type": "verb",
+    "perfectum": "voortgekomen uit",
+    "imperfectum": "kwam voort uit",
+    "def": "ontstaan door iets; een gevolg zijn van iets",
+    "tr": "-den doğmak, -den kaynaklanmak",
+    "en": "to stem from, to arise from",
+    "ar": "ينشأ عن، ينبثق من",
+    "fr": "découler de, provenir de"
+  },
+  {
+    "nl": "wreed",
+    "type": "adj",
+    "def": "iets wat wreed is, is gemeen en helemaal niet eerlijk; iemand die wreed is, doet heel gemene dingen",
+    "tr": "zalim, gaddar",
+    "en": "cruel",
+    "ar": "قاسٍ، وحشي",
+    "fr": "cruel"
+  },
+  {
+    "nl": "zelfredzaam",
+    "type": "adj",
+    "def": "het feit dat je voor jezelf kunt zorgen in de samenleving",
+    "tr": "kendi kendine yetebilen",
+    "en": "self-reliant, self-sufficient",
+    "ar": "معتمد على نفسه",
+    "fr": "autonome"
+  }
+]

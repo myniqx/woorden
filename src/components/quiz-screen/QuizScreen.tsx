@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from 'preact/hooks';
 import type { QuizType, QuizMode, Language, Quiz } from '../../types';
 import { createQuiz, submitAnswer } from '../../services/quiz';
 import { canPinInQuizType, isPinned, togglePin, getSkillProgress, getSkillForQuizType } from '../../services/storage';
+import { wordKey } from '../../services/words';
 import { OptionButton } from './OptionButton';
 import { HelpModal } from '../HelpModal';
 import { ExampleZin } from './ExampleZin';
@@ -153,7 +154,7 @@ export function QuizScreen({ quizType, quizMode = 'normal', onAnswer }: QuizScre
     setSelectedId(null);
     setShowResult(false);
     if (canPinInQuizType(quizType)) {
-      setPinned(isPinned(quizType, newQuiz.word.nl));
+      setPinned(isPinned(quizType, wordKey(newQuiz.word)));
     }
   }, [quizType, language, quizMode]);
 
@@ -176,7 +177,7 @@ export function QuizScreen({ quizType, quizMode = 'normal', onAnswer }: QuizScre
 
   const handlePinToggle = () => {
     if (!quiz || !canPin) return;
-    const newPinned = togglePin(quizType, quiz.word.nl);
+    const newPinned = togglePin(quizType, wordKey(quiz.word));
     setPinned(newPinned);
   };
 
@@ -185,7 +186,7 @@ export function QuizScreen({ quizType, quizMode = 'normal', onAnswer }: QuizScre
   }
 
   const skill = getSkillForQuizType(quizType);
-  const progress = showResult ? getSkillProgress(quiz.word.nl, skill) : null;
+  const progress = showResult ? getSkillProgress(wordKey(quiz.word), skill) : null;
   const isCorrect = showResult ? quiz.options.find(o => o.id === selectedId)?.isCorrect : null;
 
   const wordTypeLabel: Record<string, string> = {
@@ -227,7 +228,13 @@ export function QuizScreen({ quizType, quizMode = 'normal', onAnswer }: QuizScre
       )}
 
       {showHelp && help?.content && (
-        <HelpModal title={help.title} content={help.content} onClose={() => setShowHelp(false)} />
+        <HelpModal
+          title={help.title}
+          content={help.content}
+          definition={quiz.type === 'dutchToNative' ? quiz.word.def : undefined}
+          synonyms={quiz.type === 'dutchToNative' ? quiz.word.syn : undefined}
+          onClose={() => setShowHelp(false)}
+        />
       )}
     </div>
   );

@@ -10,6 +10,7 @@ import {
   updateWordProgress,
 } from '../../services/storage';
 import { selectWord } from '../../services/wordSelector';
+import { wordKey } from '../../services/words';
 import { compareIgnoringAccents } from '../../utils/textUtils';
 import { HelpModal } from '../HelpModal';
 import { Button, QuizCard, ResultBanner } from '../commons';
@@ -101,7 +102,7 @@ interface InputQuizScreenProps {
 }
 
 interface QuizState {
-  wordNl: string;
+  wordKey: string;
   wordType: string;
   questionText: string;
   subtext: string;
@@ -174,7 +175,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
     }
 
     setQuiz({
-      wordNl: word.nl,
+      wordKey: wordKey(word),
       wordType: word.type,
       questionText,
       subtext,
@@ -186,7 +187,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
     setShowResult(false);
     setIsCorrect(false);
     if (canPinInQuizType(quizType)) {
-      setPinned(isPinned(quizType, word.nl));
+      setPinned(isPinned(quizType, wordKey(word)));
     }
 
     setTimeout(() => {
@@ -206,7 +207,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
       setShowResult(true);
 
       const skill = getSkillForQuizType(quizType);
-      updateWordProgress(quiz.wordNl, skill, true);
+      updateWordProgress(quiz.wordKey, skill, true);
       onAnswer?.();
 
       setTimeout(() => {
@@ -222,7 +223,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
     setShowResult(true);
 
     const skill = getSkillForQuizType(quizType);
-    updateWordProgress(quiz.wordNl, skill, false);
+    updateWordProgress(quiz.wordKey, skill, false);
     onAnswer?.();
 
     setTimeout(() => {
@@ -232,7 +233,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
 
   const handlePinToggle = () => {
     if (!quiz || !canPin) return;
-    const newPinned = togglePin(quizType, quiz.wordNl);
+    const newPinned = togglePin(quizType, quiz.wordKey);
     setPinned(newPinned);
   };
 
@@ -241,7 +242,7 @@ export function InputQuizScreen({ quizType, quizMode = 'normal', onAnswer }: Inp
   }
 
   const skill = getSkillForQuizType(quizType);
-  const progress = getSkillProgress(quiz.wordNl, skill);
+  const progress = getSkillProgress(quiz.wordKey, skill);
 
   const wordTypeLabel: Record<string, string> = {
     noun: t.wordType.noun, verb: t.wordType.verb, adj: t.wordType.adj,

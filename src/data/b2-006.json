@@ -1,0 +1,1008 @@
+[
+  {
+    "nl": "aangrijpend",
+    "type": "adj",
+    "def": "iets wat aangrijpend is, maakt veel indruk",
+    "tr": "dokunaklı, sarsıcı",
+    "en": "moving, poignant",
+    "ar": "مؤثّر، يهزّ المشاعر",
+    "fr": "poignant, bouleversant"
+  },
+  {
+    "nl": "bedrijven",
+    "type": "verb",
+    "perfectum": "bedreven",
+    "imperfectum": "bedreef",
+    "def": "doen; verrichten; uitvoeren",
+    "tr": "yapmak, icra etmek",
+    "en": "to practise, to carry out (an activity)",
+    "ar": "يمارس، يقوم بـ",
+    "fr": "pratiquer, exercer"
+  },
+  {
+    "nl": "beschrijvend",
+    "type": "adj",
+    "def": "vertellend, schetsend",
+    "tr": "betimleyici, tasvir edici",
+    "en": "descriptive",
+    "ar": "وصفي",
+    "fr": "descriptif"
+  },
+  {
+    "nl": "bespreekbaar",
+    "type": "adj",
+    "def": "als iets bespreekbaar is, kan erover gesproken worden omdat het misschien mogelijk is",
+    "tr": "görüşülebilir, tartışmaya açık",
+    "en": "open to discussion, negotiable",
+    "ar": "قابل للنقاش",
+    "fr": "négociable, discutable"
+  },
+  {
+    "nl": "bijblijven",
+    "type": "verb",
+    "perfectum": "bijgebleven",
+    "imperfectum": "bleef bij",
+    "def": "onthouden, niet vergeten",
+    "tr": "akılda kalmak",
+    "en": "to stick in one's memory",
+    "ar": "يعلق في الذاكرة",
+    "fr": "rester en mémoire"
+  },
+  {
+    "nl": "bundel",
+    "article": "de",
+    "type": "noun",
+    "def": "een boek waarin losse stukken tekst verzameld zijn",
+    "tr": "derleme, seçki",
+    "en": "anthology, collection (of texts)",
+    "ar": "مجموعة نصوص، ديوان",
+    "fr": "recueil"
+  },
+  {
+    "nl": "dichter",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die gedichten schrijft",
+    "tr": "şair",
+    "en": "poet",
+    "ar": "شاعر",
+    "fr": "poète"
+  },
+  {
+    "nl": "editie",
+    "article": "de",
+    "type": "noun",
+    "def": "een bepaalde druk van bijv. een boek of een krant",
+    "syn": ["de uitgave"],
+    "tr": "baskı, sayı (yayın)",
+    "en": "edition",
+    "ar": "طبعة، إصدار",
+    "fr": "édition"
+  },
+  {
+    "nl": "inspiratie",
+    "article": "de",
+    "type": "noun",
+    "def": "de kracht om nieuwe ideeën te krijgen",
+    "syn": ["de bezieling"],
+    "tr": "ilham",
+    "en": "inspiration",
+    "ar": "إلهام",
+    "fr": "inspiration"
+  },
+  {
+    "nl": "literatuur",
+    "article": "de",
+    "type": "noun",
+    "def": "verhalen en gedichten die als kunst bedoeld zijn",
+    "tr": "edebiyat",
+    "en": "literature",
+    "ar": "الأدب",
+    "fr": "littérature"
+  },
+  {
+    "nl": "observator",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die goed kijkt naar hoe iets gaat of wat iemand doet",
+    "tr": "gözlemci",
+    "en": "observer",
+    "ar": "مراقب، ملاحِظ",
+    "fr": "observateur"
+  },
+  {
+    "nl": "overgave",
+    "article": "de",
+    "type": "noun",
+    "def": "met veel aandacht en enthousiasme",
+    "tr": "kendini verme, adanmışlık",
+    "en": "devotion, abandon (full dedication)",
+    "ar": "تفانٍ، انغماس كامل",
+    "fr": "dévouement, abandon (total)"
+  },
+  {
+    "nl": "poëzie",
+    "article": "de",
+    "type": "noun",
+    "def": "gedichten: korte teksten volgens bepaalde regels, waarin dingen nét anders gezegd worden",
+    "tr": "şiir (tür)",
+    "en": "poetry",
+    "ar": "الشعر",
+    "fr": "poésie"
+  },
+  {
+    "nl": "schilder",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die schilderijen maakt",
+    "syn": ["de kunstschilder"],
+    "tr": "ressam",
+    "en": "painter (artist)",
+    "ar": "رسّام",
+    "fr": "peintre (artiste)"
+  },
+  {
+    "nl": "tekening",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorstelling op papier die met potlood, pen of krijt is gemaakt",
+    "tr": "çizim, resim (karakalem)",
+    "en": "drawing",
+    "ar": "رسم (بالقلم)",
+    "fr": "dessin"
+  },
+  {
+    "nl": "worsteling",
+    "article": "de",
+    "type": "noun",
+    "def": "met veel moeite proberen",
+    "tr": "mücadele, çabalama",
+    "en": "struggle",
+    "ar": "صراع، كفاح شاقّ",
+    "fr": "lutte, combat intérieur"
+  },
+  {
+    "nl": "ziel",
+    "article": "de",
+    "type": "noun",
+    "def": "het onzichtbare deel van de mens dat volgens gelovigen na de dood verder leeft (met hart en ziel: met alles wat je hebt, met volledige overtuiging)",
+    "tr": "ruh",
+    "en": "soul",
+    "ar": "الروح",
+    "fr": "âme"
+  },
+  {
+    "nl": "deels",
+    "type": "adv",
+    "def": "voor een gedeelte",
+    "syn": ["gedeeltelijk"],
+    "tr": "kısmen",
+    "en": "partly",
+    "ar": "جزئيًا",
+    "fr": "en partie"
+  },
+  {
+    "nl": "dwalen",
+    "type": "verb",
+    "perfectum": "gedwaald",
+    "imperfectum": "dwaalde",
+    "def": "ergens lopen of rijden zonder een duidelijk doel",
+    "tr": "başıboş dolaşmak",
+    "en": "to wander, to roam",
+    "ar": "يتجوّل بلا هدف، يتيه",
+    "fr": "errer, vagabonder"
+  },
+  {
+    "nl": "fascinerend",
+    "type": "adj",
+    "def": "een persoon of een zaak die fascinerend is, is heel interessant",
+    "syn": ["boeiend"],
+    "tr": "büyüleyici, çok ilgi çekici",
+    "en": "fascinating",
+    "ar": "آسر، ساحر الاهتمام",
+    "fr": "fascinant"
+  },
+  {
+    "nl": "gespecialiseerd",
+    "type": "adj",
+    "def": "heel veel weten over een bepaald onderwerp; een specialist",
+    "tr": "uzmanlaşmış",
+    "en": "specialized",
+    "ar": "متخصّص",
+    "fr": "spécialisé"
+  },
+  {
+    "nl": "debuut",
+    "article": "het",
+    "type": "noun",
+    "def": "iets waarmee je debuteert, bijv. een boek (debuteren: voor de eerste keer optreden / publiceren)",
+    "tr": "ilk eser, çıkış (debüt)",
+    "en": "debut",
+    "ar": "العمل الأول، الظهور الأول",
+    "fr": "début, premier ouvrage"
+  },
+  {
+    "nl": "hart",
+    "article": "het",
+    "type": "noun",
+    "def": "het deel van je lichaam links achter je borst, waar het bloed doorheen beweegt (met hart en ziel: met alles wat je hebt, met volledige overtuiging)",
+    "tr": "kalp",
+    "en": "heart",
+    "ar": "القلب",
+    "fr": "cœur"
+  },
+  {
+    "nl": "kunstwerk",
+    "article": "het",
+    "type": "noun",
+    "def": "iets dat kunst is, zoals een schilderij of een beeld",
+    "tr": "sanat eseri",
+    "en": "work of art",
+    "ar": "عمل فني",
+    "fr": "œuvre d'art"
+  },
+  {
+    "nl": "inspireren",
+    "type": "verb",
+    "perfectum": "geïnspireerd",
+    "imperfectum": "inspireerde",
+    "def": "nieuwe ideeën geven",
+    "tr": "ilham vermek",
+    "en": "to inspire",
+    "ar": "يُلهم",
+    "fr": "inspirer"
+  },
+  {
+    "nl": "inspirerend",
+    "type": "adj",
+    "def": "iets geeft je nieuwe ideeën",
+    "tr": "ilham verici",
+    "en": "inspiring",
+    "ar": "مُلهِم",
+    "fr": "inspirant"
+  },
+  {
+    "nl": "kleurrijk",
+    "type": "adj",
+    "def": "met veel kleuren",
+    "tr": "renkli, rengârenk",
+    "en": "colourful",
+    "ar": "زاهي الألوان",
+    "fr": "coloré, haut en couleur"
+  },
+  {
+    "nl": "leiden",
+    "type": "verb",
+    "perfectum": "geleid",
+    "imperfectum": "leidde",
+    "def": "de leiding nemen, de baas zijn",
+    "tr": "yönetmek, liderlik etmek",
+    "en": "to lead, to head",
+    "ar": "يقود، يرأس",
+    "fr": "diriger, mener"
+  },
+  {
+    "nl": "symboliseren",
+    "type": "verb",
+    "perfectum": "gesymboliseerd",
+    "imperfectum": "symboliseerde",
+    "def": "een symbool zijn van iets (iets dat ook iets anders betekent dan de gewone betekenis)",
+    "tr": "simgelemek, temsil etmek",
+    "en": "to symbolize",
+    "ar": "يرمز إلى",
+    "fr": "symboliser"
+  },
+  {
+    "nl": "uiteenlopend",
+    "type": "adj",
+    "def": "verschillen; anders zijn",
+    "tr": "çeşitli, birbirinden farklı",
+    "en": "diverse, varying",
+    "ar": "متباين، متنوّع",
+    "fr": "divers, variés"
+  },
+  {
+    "nl": "worstelen",
+    "type": "verb",
+    "perfectum": "geworsteld",
+    "imperfectum": "worstelde",
+    "def": "erg twijfelen, ergens erg mee zitten",
+    "tr": "boğuşmak, içsel mücadele vermek",
+    "en": "to struggle (with sth)",
+    "ar": "يصارع، يعاني من (أمر)",
+    "fr": "se débattre (avec qch)"
+  },
+  {
+    "nl": "activeren",
+    "type": "verb",
+    "perfectum": "geactiveerd",
+    "imperfectum": "activeerde",
+    "def": "geschikt maken voor gebruik, zorgen dat iets werkt",
+    "tr": "etkinleştirmek, aktive etmek",
+    "en": "to activate",
+    "ar": "يفعّل، ينشّط",
+    "fr": "activer"
+  },
+  {
+    "nl": "baanbrekend",
+    "type": "adj",
+    "def": "iets wat een nieuwe richting opent, vooral in wetenschap, kunst en techniek",
+    "tr": "çığır açan, öncü",
+    "en": "groundbreaking, pioneering",
+    "ar": "رائد، فاتح آفاق جديدة",
+    "fr": "révolutionnaire, novateur"
+  },
+  {
+    "nl": "bevorderen",
+    "type": "verb",
+    "perfectum": "bevorderd",
+    "imperfectum": "bevorderde",
+    "def": "zorgen dat iets groter, beter enz. wordt",
+    "syn": ["verbeteren"],
+    "tr": "teşvik etmek, geliştirmek",
+    "en": "to promote, to further",
+    "ar": "يعزّز، ينهض بـ",
+    "fr": "favoriser, promouvoir"
+  },
+  {
+    "nl": "bevorderlijk",
+    "type": "adj",
+    "def": "iets wat een gunstige invloed heeft",
+    "tr": "yararlı, olumlu etkisi olan",
+    "en": "conducive, beneficial",
+    "ar": "مُفضٍ إلى الخير، نافع",
+    "fr": "bénéfique, propice"
+  },
+  {
+    "nl": "cirkel",
+    "article": "de",
+    "type": "noun",
+    "def": "de kring; de ring",
+    "syn": ["het rondje"],
+    "tr": "daire, çember",
+    "en": "circle",
+    "ar": "دائرة",
+    "fr": "cercle"
+  },
+  {
+    "nl": "cognitie",
+    "article": "de",
+    "type": "noun",
+    "def": "vermogen om te kennen, te begrijpen",
+    "tr": "biliş, kavrama yetisi",
+    "en": "cognition",
+    "ar": "الإدراك المعرفي",
+    "fr": "cognition"
+  },
+  {
+    "nl": "drijfveer",
+    "article": "de",
+    "type": "noun",
+    "def": "de reden die iemand heeft om iets te doen",
+    "syn": ["het motief, de beweegreden"],
+    "tr": "güdü, saik",
+    "en": "motive, driving force",
+    "ar": "دافع، محرّك",
+    "fr": "motivation, mobile"
+  },
+  {
+    "nl": "drukpers",
+    "article": "de",
+    "type": "noun",
+    "def": "de machine waarmee boeken en kranten gedrukt worden",
+    "tr": "matbaa makinesi",
+    "en": "printing press",
+    "ar": "المطبعة (آلة الطباعة)",
+    "fr": "presse à imprimer"
+  },
+  {
+    "nl": "empathie",
+    "article": "de",
+    "type": "noun",
+    "def": "zich kunnen inleven in de situatie en de gevoelens van een ander",
+    "tr": "empati",
+    "en": "empathy",
+    "ar": "التعاطف الوجداني",
+    "fr": "empathie"
+  },
+  {
+    "nl": "fictie",
+    "article": "de",
+    "type": "noun",
+    "def": "iets dat niet echt gebeurd is (tegenstelling: de non-fictie)",
+    "tr": "kurgu",
+    "en": "fiction",
+    "ar": "الخيال الأدبي",
+    "fr": "fiction"
+  },
+  {
+    "nl": "lol",
+    "article": "de",
+    "type": "noun",
+    "def": "het plezier",
+    "syn": ["de pret"],
+    "tr": "eğlence, keyif",
+    "en": "fun",
+    "ar": "المرح، المتعة",
+    "fr": "amusement, rigolade"
+  },
+  {
+    "nl": "nieuwsgierigheid",
+    "article": "de",
+    "type": "noun",
+    "def": "graag nieuwe dingen willen leren en weten",
+    "tr": "merak",
+    "en": "curiosity",
+    "ar": "الفضول",
+    "fr": "curiosité"
+  },
+  {
+    "nl": "non-fictie",
+    "article": "de",
+    "type": "noun",
+    "def": "waargebeurd (tegenstelling: fictie)",
+    "tr": "kurgu dışı",
+    "en": "non-fiction",
+    "ar": "الأدب غير الخيالي",
+    "fr": "non-fiction"
+  },
+  {
+    "nl": "uitgeverij",
+    "article": "de",
+    "type": "noun",
+    "def": "een bedrijf dat boeken en tijdschriften uitgeeft",
+    "tr": "yayınevi",
+    "en": "publishing house",
+    "ar": "دار نشر",
+    "fr": "maison d'édition"
+  },
+  {
+    "nl": "verbeelding",
+    "article": "de",
+    "type": "noun",
+    "def": "de mogelijkheid om je dingen voor te stellen die niet echt zijn",
+    "syn": ["de fantasie"],
+    "tr": "hayal gücü",
+    "en": "imagination",
+    "ar": "الخيال، المخيّلة",
+    "fr": "imagination"
+  },
+  {
+    "nl": "vondst",
+    "article": "de",
+    "type": "noun",
+    "def": "iets dat je gevonden hebt of iets wat je bedacht hebt",
+    "tr": "buluş, keşif",
+    "en": "find, discovery",
+    "ar": "اكتشاف، لقية",
+    "fr": "trouvaille, découverte"
+  },
+  {
+    "nl": "empirisch",
+    "type": "adj",
+    "def": "op onderzoek gebaseerde kennis",
+    "tr": "ampirik, gözleme dayalı",
+    "en": "empirical",
+    "ar": "تجريبي (قائم على الملاحظة)",
+    "fr": "empirique"
+  },
+  {
+    "nl": "fysiek",
+    "type": "adj",
+    "def": "een fysiek probleem is een probleem met je lichaam (tegenstelling: psychisch, mentaal)",
+    "syn": ["lichamelijk"],
+    "tr": "fiziksel, bedensel",
+    "en": "physical (bodily)",
+    "ar": "جسدي، بدني",
+    "fr": "physique (corporel)"
+  },
+  {
+    "nl": "geletterd",
+    "type": "adj",
+    "def": "kunnen lezen en schrijven",
+    "tr": "okuryazar",
+    "en": "literate",
+    "ar": "متعلّم القراءة والكتابة",
+    "fr": "alphabétisé, lettré"
+  },
+  {
+    "nl": "personage",
+    "article": "het",
+    "type": "noun",
+    "def": "een persoon die voorkomt in een boek, een film enz.",
+    "tr": "karakter (kitap, film)",
+    "en": "character (in a story)",
+    "ar": "شخصية (في رواية أو فيلم)",
+    "fr": "personnage"
+  },
+  {
+    "nl": "schrift",
+    "article": "het",
+    "type": "noun",
+    "def": "de tekens van een taal",
+    "tr": "yazı (alfabe sistemi)",
+    "en": "script, writing system",
+    "ar": "الكتابة، نظام الخط",
+    "fr": "écriture (système)"
+  },
+  {
+    "nl": "stripverhaal",
+    "article": "het",
+    "type": "noun",
+    "def": "een verhaal dat met tekeningen wordt verteld",
+    "tr": "çizgi roman",
+    "en": "comic strip",
+    "ar": "قصة مصوّرة",
+    "fr": "bande dessinée"
+  },
+  {
+    "nl": "vermogen",
+    "article": "het",
+    "type": "noun",
+    "def": "iets dat iemand of iets kan",
+    "tr": "yeti, kabiliyet",
+    "en": "ability, capacity",
+    "ar": "قدرة، ملكة",
+    "fr": "capacité, faculté"
+  },
+  {
+    "nl": "welzijn",
+    "article": "het",
+    "type": "noun",
+    "def": "de toestand dat je alles hebt wat je nodig hebt en dat het goed met je gaat",
+    "tr": "refah, iyi olma hâli",
+    "en": "well-being, welfare",
+    "ar": "الرفاه، العافية",
+    "fr": "bien-être"
+  },
+  {
+    "nl": "nadrukkelijk",
+    "type": "adj",
+    "def": "als je iets nadrukkelijk zegt, zeg je het met nadruk",
+    "syn": ["expliciet"],
+    "tr": "vurgulu, açıkça",
+    "en": "emphatic, explicitly",
+    "ar": "بتأكيد، صراحةً",
+    "fr": "appuyé, expressément"
+  },
+  {
+    "nl": "oftewel",
+    "type": "conj",
+    "def": "anders gezegd",
+    "tr": "yani, bir başka deyişle",
+    "en": "or in other words",
+    "ar": "أي، بعبارة أخرى",
+    "fr": "autrement dit, ou encore"
+  },
+  {
+    "nl": "omzetten",
+    "type": "verb",
+    "perfectum": "omgezet",
+    "imperfectum": "zette om",
+    "def": "zo veranderen dat het iets anders wordt",
+    "syn": ["transformeren"],
+    "tr": "dönüştürmek, çevirmek",
+    "en": "to convert, to transform",
+    "ar": "يحوّل، يبدّل",
+    "fr": "convertir, transformer"
+  },
+  {
+    "nl": "optellen",
+    "type": "verb",
+    "perfectum": "opgeteld",
+    "imperfectum": "telde op",
+    "def": "tellen hoeveel de getallen of bedragen samen zijn",
+    "tr": "toplamak (matematik)",
+    "en": "to add up",
+    "ar": "يجمع (حسابيًا)",
+    "fr": "additionner"
+  },
+  {
+    "nl": "prikkelen",
+    "type": "verb",
+    "perfectum": "geprikkeld",
+    "imperfectum": "prikkelde",
+    "def": "zorgen dat iets gaat gebeuren",
+    "syn": ["aansporen, stimuleren"],
+    "tr": "kışkırtmak, uyarmak (harekete geçirmek)",
+    "en": "to stimulate, to spur on",
+    "ar": "يحفّز، يستثير",
+    "fr": "stimuler, aiguillonner"
+  },
+  {
+    "nl": "uitbrengen",
+    "type": "verb",
+    "perfectum": "uitgebracht",
+    "imperfectum": "bracht uit",
+    "def": "publiceren, gaan verkopen",
+    "tr": "yayımlamak, piyasaya çıkarmak",
+    "en": "to release, to publish",
+    "ar": "يصدر، يطرح للبيع",
+    "fr": "sortir, publier"
+  },
+  {
+    "nl": "uitgesproken",
+    "type": "adj",
+    "def": "heel erg; sterk",
+    "tr": "belirgin, son derece",
+    "en": "pronounced, decided (very marked)",
+    "ar": "بارز، واضح جدًا",
+    "fr": "prononcé, marqué"
+  },
+  {
+    "nl": "uitwijzen",
+    "type": "verb",
+    "perfectum": "uitgewezen",
+    "imperfectum": "wees uit",
+    "def": "als conclusie geven",
+    "tr": "göstermek, ortaya koymak (sonuç olarak)",
+    "en": "to show, to reveal (as a conclusion)",
+    "ar": "يُظهر، يبيّن (كنتيجة)",
+    "fr": "montrer, révéler (en conclusion)"
+  },
+  {
+    "nl": "zorgwekkend",
+    "type": "adj",
+    "def": "over iets wat zorgwekkend is, maak je je zorgen",
+    "tr": "endişe verici",
+    "en": "worrying, alarming",
+    "ar": "مقلق، مثير للقلق",
+    "fr": "inquiétant, préoccupant"
+  },
+  {
+    "nl": "aantrekken",
+    "type": "verb",
+    "perfectum": "aangetrokken",
+    "imperfectum": "trok aan",
+    "def": "zo zijn dat je het leuk vindt of graag wilt",
+    "tr": "cezbetmek, çekici gelmek",
+    "en": "to attract, to appeal to",
+    "ar": "يجذب، يستهوي",
+    "fr": "attirer, séduire"
+  },
+  {
+    "nl": "dapper",
+    "type": "adj",
+    "def": "iemand die dapper is, durft gevaarlijke dingen te doen",
+    "syn": ["moedig"],
+    "tr": "cesur, yiğit",
+    "en": "brave, courageous",
+    "ar": "شجاع",
+    "fr": "courageux, brave"
+  },
+  {
+    "nl": "actrice",
+    "article": "de",
+    "type": "noun",
+    "def": "een vrouw die acteert",
+    "tr": "kadın oyuncu, aktris",
+    "en": "actress",
+    "ar": "ممثّلة",
+    "fr": "actrice"
+  },
+  {
+    "nl": "geest",
+    "article": "de",
+    "type": "noun",
+    "def": "het deel van de mens dat volgens gelovige mensen overblijft na je dood",
+    "syn": ["de ziel"],
+    "tr": "ruh, tin",
+    "en": "spirit",
+    "ar": "الروح، النفس",
+    "fr": "esprit"
+  },
+  {
+    "nl": "hoofdrol",
+    "article": "de",
+    "type": "noun",
+    "def": "de belangrijkste rol in een toneelstuk of in een film",
+    "tr": "başrol",
+    "en": "leading role",
+    "ar": "الدور الرئيسي، البطولة",
+    "fr": "rôle principal"
+  },
+  {
+    "nl": "kam",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorwerp waarmee je je haar netjes kunt maken",
+    "tr": "tarak",
+    "en": "comb",
+    "ar": "مشط",
+    "fr": "peigne"
+  },
+  {
+    "nl": "oorbel",
+    "article": "de",
+    "type": "noun",
+    "def": "een sieraad dat je aan je oor hangt",
+    "tr": "küpe",
+    "en": "earring",
+    "ar": "قرط",
+    "fr": "boucle d'oreille"
+  },
+  {
+    "nl": "recensie",
+    "article": "de",
+    "type": "noun",
+    "def": "een artikel waarin iemand zijn of haar mening geeft over een boek, een film, een voorstelling enz.",
+    "syn": ["de bespreking"],
+    "tr": "eleştiri yazısı, inceleme",
+    "en": "review (of a book, film)",
+    "ar": "مراجعة نقدية",
+    "fr": "critique, recension"
+  },
+  {
+    "nl": "regisseur",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die bepaalt hoe een film, toneelstuk, radio- of televisieprogramma eruit gaat zien",
+    "tr": "yönetmen",
+    "en": "director (film, theatre)",
+    "ar": "مخرج",
+    "fr": "réalisateur, metteur en scène"
+  },
+  {
+    "nl": "schoonheid",
+    "article": "de",
+    "type": "noun",
+    "def": "het feit dat iemand of iets mooi is",
+    "syn": ["de pracht"],
+    "tr": "güzellik",
+    "en": "beauty",
+    "ar": "الجمال",
+    "fr": "beauté"
+  },
+  {
+    "nl": "slavernij",
+    "article": "de",
+    "type": "noun",
+    "def": "de toestand dat mensen niet vrij zijn omdat ze het bezit zijn van iemand anders",
+    "tr": "kölelik",
+    "en": "slavery",
+    "ar": "العبودية",
+    "fr": "esclavage"
+  },
+  {
+    "nl": "strijder",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die vecht; die veel moeite doet om iets te bereiken",
+    "tr": "savaşçı, mücadeleci",
+    "en": "fighter, campaigner",
+    "ar": "مقاتل، مناضل",
+    "fr": "combattant, militant"
+  },
+  {
+    "nl": "tegenpool",
+    "article": "de",
+    "type": "noun",
+    "def": "het tegenovergestelde",
+    "tr": "zıt kutup, karşıtı",
+    "en": "opposite, antithesis",
+    "ar": "النقيض، القطب المقابل",
+    "fr": "opposé, antipode"
+  },
+  {
+    "nl": "verwarring",
+    "article": "de",
+    "type": "noun",
+    "def": "de toestand dat mensen verward zijn",
+    "tr": "kafa karışıklığı, şaşkınlık",
+    "en": "confusion",
+    "ar": "ارتباك، تشوّش",
+    "fr": "confusion"
+  },
+  {
+    "nl": "zoektocht",
+    "article": "de",
+    "type": "noun",
+    "def": "een tocht om iets of iemand te zoeken",
+    "tr": "arayış",
+    "en": "quest, search",
+    "ar": "رحلة بحث، سعي",
+    "fr": "quête, recherche"
+  },
+  {
+    "nl": "doorvertellen",
+    "type": "verb",
+    "perfectum": "doorverteld",
+    "imperfectum": "vertelde door",
+    "def": "een verhaal of iets dat je weet aan een ander vertellen",
+    "tr": "başkasına aktarmak, yaymak (haber)",
+    "en": "to pass on (a story), to tell others",
+    "ar": "ينقل الخبر لآخرين",
+    "fr": "répéter, colporter (une histoire)"
+  },
+  {
+    "nl": "dromerig",
+    "type": "adj",
+    "def": "als in een droom",
+    "tr": "dalgın, rüya gibi",
+    "en": "dreamy",
+    "ar": "حالم، كأنه في حلم",
+    "fr": "rêveur"
+  },
+  {
+    "nl": "eigenzinnig",
+    "type": "adj",
+    "def": "iemand die eigenzinnig is, doet dingen op zijn of haar eigen manier",
+    "tr": "kendi bildiğini okuyan, dik başlı",
+    "en": "headstrong, idiosyncratic",
+    "ar": "عنيد، يفعل ما يراه بنفسه",
+    "fr": "obstiné, qui n'en fait qu'à sa tête"
+  },
+  {
+    "nl": "fenomenaal",
+    "type": "adj",
+    "def": "een fenomenale prestatie is heel bijzonder",
+    "syn": ["verbazingwekkend, buitengewoon"],
+    "tr": "olağanüstü, fenomenal",
+    "en": "phenomenal",
+    "ar": "استثنائي، خارق",
+    "fr": "phénoménal"
+  },
+  {
+    "nl": "huishouden",
+    "article": "het",
+    "type": "noun",
+    "def": "de bewoners van een huis",
+    "syn": ["de huishouding"],
+    "tr": "hane, ev halkı",
+    "en": "household",
+    "ar": "الأسرة المعيشية، أهل البيت",
+    "fr": "ménage, foyer"
+  },
+  {
+    "nl": "uitgangspunt",
+    "article": "het",
+    "type": "noun",
+    "def": "dat waarvan je uitgaat bij je doen of denken",
+    "syn": ["het principe"],
+    "tr": "çıkış noktası, temel ilke",
+    "en": "starting point, premise",
+    "ar": "منطلق، مبدأ أساسي",
+    "fr": "point de départ, principe"
+  },
+  {
+    "nl": "hypnotiseren",
+    "type": "verb",
+    "perfectum": "gehypnotiseerd",
+    "imperfectum": "hypnotiseerde",
+    "def": "iemand onder hypnose brengen",
+    "tr": "hipnotize etmek",
+    "en": "to hypnotize",
+    "ar": "ينوّم مغناطيسيًا",
+    "fr": "hypnotiser"
+  },
+  {
+    "nl": "intrigeren",
+    "type": "verb",
+    "perfectum": "geïntrigeerd",
+    "imperfectum": "intrigeerde",
+    "def": "belangstelling veroorzaken",
+    "syn": ["fascineren, boeien"],
+    "tr": "merak uyandırmak, ilgisini çekmek",
+    "en": "to intrigue",
+    "ar": "يثير الاهتمام والفضول",
+    "fr": "intriguer"
+  },
+  {
+    "nl": "kortaf",
+    "type": "adj",
+    "def": "iemand die kortaf is, gebruikt weinig woorden en is daardoor niet vriendelijk",
+    "tr": "ters, kısa kesen (soğuk)",
+    "en": "curt, abrupt",
+    "ar": "فظّ، مقتضب في الكلام",
+    "fr": "sec, brusque"
+  },
+  {
+    "nl": "magisch",
+    "type": "adj",
+    "def": "betoverend",
+    "tr": "büyülü",
+    "en": "magical",
+    "ar": "سحري",
+    "fr": "magique"
+  },
+  {
+    "nl": "naarmate",
+    "type": "conj",
+    "def": "naar verhouding dat (na 'naarmate' volgt altijd een vergrotende trap)",
+    "syn": ["naargelang"],
+    "tr": "dıkça (oranında)",
+    "en": "as, the more that",
+    "ar": "كلّما، بقدر ما",
+    "fr": "à mesure que"
+  },
+  {
+    "nl": "ongesteld",
+    "type": "adj",
+    "def": "als een vrouw ongesteld is, heeft ze haar maandelijkse verlies van bloed; menstruatie",
+    "tr": "âdet görmekte (regl)",
+    "en": "menstruating, having one's period",
+    "ar": "في فترة الحيض",
+    "fr": "indisposée, avoir ses règles"
+  },
+  {
+    "nl": "rationeel",
+    "type": "adj",
+    "def": "rationele mensen beslissen vanuit hun verstand en niet vanuit hun gevoel",
+    "syn": ["verstandelijk"],
+    "tr": "akılcı, rasyonel",
+    "en": "rational",
+    "ar": "عقلاني",
+    "fr": "rationnel"
+  },
+  {
+    "nl": "spijbelen",
+    "type": "verb",
+    "perfectum": "gespijbeld",
+    "imperfectum": "spijbelde",
+    "def": "niet naar school gaan terwijl dat wel moet",
+    "tr": "okul asmak, kırmak",
+    "en": "to play truant, to skip school",
+    "ar": "يتغيّب عن المدرسة دون عذر",
+    "fr": "sécher les cours"
+  },
+  {
+    "nl": "spiritueel",
+    "type": "adj",
+    "def": "de aandacht voor dingen die met het 'hogere' te maken hebben, bijv. voor geloof en voor God",
+    "tr": "manevi, ruhani",
+    "en": "spiritual",
+    "ar": "روحاني",
+    "fr": "spirituel"
+  },
+  {
+    "nl": "voorspelbaar",
+    "type": "adj",
+    "def": "voorspelbare dingen zijn gemakkelijk te voorspellen (je weet wat er gaat gebeuren)",
+    "tr": "öngörülebilir, tahmin edilebilir",
+    "en": "predictable",
+    "ar": "يمكن التنبؤ به",
+    "fr": "prévisible"
+  },
+  {
+    "nl": "waarnemen",
+    "type": "verb",
+    "perfectum": "waargenomen",
+    "imperfectum": "nam waar",
+    "def": "horen, zien, ruiken of voelen",
+    "tr": "algılamak, duyularla fark etmek",
+    "en": "to perceive",
+    "ar": "يدرك بالحواس، يلاحظ",
+    "fr": "percevoir"
+  },
+  {
+    "nl": "winderig",
+    "type": "adj",
+    "def": "het waait hard",
+    "tr": "rüzgârlı",
+    "en": "windy",
+    "ar": "عاصف، كثير الرياح",
+    "fr": "venteux"
+  },
+  {
+    "nl": "zich afspelen",
+    "type": "verb",
+    "perfectum": "zich afgespeeld",
+    "imperfectum": "speelde zich af",
+    "def": "plaatsvinden, het gebeurt op een bepaalde plek of in een bepaalde tijd",
+    "tr": "geçmek, cereyan etmek (olay)",
+    "en": "to take place, to be set (in a place or time)",
+    "ar": "تدور أحداثه، يجري في",
+    "fr": "se dérouler, se passer"
+  },
+  {
+    "nl": "zich identificeren",
+    "type": "verb",
+    "perfectum": "zich geïdentificeerd",
+    "imperfectum": "identificeerde zich",
+    "def": "zich herkennen in",
+    "tr": "özdeşleşmek, kendini bulmak",
+    "en": "to identify (with)",
+    "ar": "يتماهى مع، يجد نفسه في",
+    "fr": "s'identifier (à)"
+  }
+]

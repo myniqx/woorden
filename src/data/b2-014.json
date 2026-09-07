@@ -1,0 +1,1059 @@
+[
+  {
+    "nl": "blootleggen",
+    "type": "verb",
+    "perfectum": "blootgelegd",
+    "imperfectum": "legde bloot",
+    "def": "openbaar maken; duidelijk laten zien wat verborgen is",
+    "tr": "ortaya çıkarmak, açığa vurmak",
+    "en": "to expose, to reveal",
+    "ar": "يكشف عن",
+    "fr": "mettre au jour, révéler"
+  },
+  {
+    "nl": "autodidact",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die zijn kennis heeft gekregen door zelfstudie, zonder docent",
+    "tr": "kendi kendini yetiştirmiş kişi",
+    "en": "self-taught person, autodidact",
+    "ar": "عصامي التعلّم، مثقف ذاتيًا",
+    "fr": "autodidacte"
+  },
+  {
+    "nl": "bevinding",
+    "article": "de",
+    "type": "noun",
+    "def": "het resultaat van onderzoek",
+    "syn": [
+      "de conclusie"
+    ],
+    "tr": "bulgu (araştırma sonucu)",
+    "en": "finding (of research)",
+    "ar": "نتيجة بحث، استنتاج",
+    "fr": "constatation, résultat"
+  },
+  {
+    "nl": "bloei",
+    "article": "de",
+    "type": "noun",
+    "def": "een goede periode",
+    "syn": [
+      "de bloeitijd"
+    ],
+    "tr": "gelişme dönemi, altın çağ",
+    "en": "flourishing, heyday",
+    "ar": "ازدهار",
+    "fr": "essor, apogée"
+  },
+  {
+    "nl": "cel",
+    "article": "de",
+    "type": "noun",
+    "def": "elk van de heel kleine deeltjes waaruit alle levende wezens bestaan",
+    "tr": "hücre",
+    "en": "cell (biological)",
+    "ar": "خلية",
+    "fr": "cellule"
+  },
+  {
+    "nl": "geleerde",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die veel gestudeerd heeft en veel kennis heeft",
+    "tr": "âlim, bilgin",
+    "en": "scholar, learned person",
+    "ar": "عالِم، مثقف",
+    "fr": "savant, érudit"
+  },
+  {
+    "nl": "grondlegger",
+    "article": "de",
+    "type": "noun",
+    "def": "een persoon die begonnen is met een theorie, een leer enz., waarna die verder is ontwikkeld",
+    "tr": "kurucu, temelini atan kişi",
+    "en": "founder, originator",
+    "ar": "مؤسِّس، واضع الأسس",
+    "fr": "fondateur, initiateur"
+  },
+  {
+    "nl": "infectie",
+    "article": "de",
+    "type": "noun",
+    "def": "een ziekte op een plaats in je lichaam, veroorzaakt door een bacterie of een virus",
+    "tr": "enfeksiyon",
+    "en": "infection",
+    "ar": "عدوى، التهاب",
+    "fr": "infection"
+  },
+  {
+    "nl": "kop",
+    "article": "de",
+    "type": "noun",
+    "def": "de bovenkant van sommige dingen",
+    "tr": "üst kısım, tepe",
+    "en": "top, head (upper part)",
+    "ar": "أعلى الشيء، رأس",
+    "fr": "sommet, haut"
+  },
+  {
+    "nl": "lens",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorwerp van glas of plastic waar je doorheen kunt kijken en waardoor je de dingen kleiner of groter ziet",
+    "tr": "mercek, lens",
+    "en": "lens",
+    "ar": "عدسة",
+    "fr": "lentille"
+  },
+  {
+    "nl": "materie",
+    "article": "de",
+    "type": "noun",
+    "def": "dingen die je kunt zien en aanraken",
+    "syn": [
+      "de stof"
+    ],
+    "tr": "madde",
+    "en": "matter (physical substance)",
+    "ar": "مادة",
+    "fr": "matière"
+  },
+  {
+    "nl": "microscoop",
+    "article": "de",
+    "type": "noun",
+    "def": "een apparaat waarmee je heel kleine dingen kunt bekijken",
+    "tr": "mikroskop",
+    "en": "microscope",
+    "ar": "مجهر",
+    "fr": "microscope"
+  },
+  {
+    "nl": "ontdekking",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat ontdekt is; iets uitvinden wat nog niet bekend was",
+    "tr": "keşif",
+    "en": "discovery",
+    "ar": "اكتشاف",
+    "fr": "découverte"
+  },
+  {
+    "nl": "proef",
+    "article": "de",
+    "type": "noun",
+    "def": "een onderzoek om te kijken of iets of iemand aan de verwachtingen voldoet",
+    "tr": "deney, test",
+    "en": "test, experiment",
+    "ar": "تجربة، اختبار",
+    "fr": "essai, test"
+  },
+  {
+    "nl": "speculatie",
+    "article": "de",
+    "type": "noun",
+    "def": "een uitspraak waarbij men uitgaat van iets dat misschien helemaal niet waar is",
+    "tr": "spekülasyon, varsayıma dayalı iddia",
+    "en": "speculation",
+    "ar": "تكهّن، مضاربة فكرية",
+    "fr": "spéculation"
+  },
+  {
+    "nl": "ster",
+    "article": "de",
+    "type": "noun",
+    "def": "een hemellichaam dat bestaat uit gassen en dat licht geeft",
+    "tr": "yıldız (gökcismi)",
+    "en": "star (celestial body)",
+    "ar": "نجم",
+    "fr": "étoile"
+  },
+  {
+    "nl": "telescoop",
+    "article": "de",
+    "type": "noun",
+    "def": "een apparaat waarmee je de maan en de sterren kunt bekijken",
+    "tr": "teleskop",
+    "en": "telescope",
+    "ar": "تلسكوب، مقراب",
+    "fr": "télescope"
+  },
+  {
+    "nl": "waarneming",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat je waarneemt (zien, horen, ruiken of voelen)",
+    "syn": [
+      "de observatie"
+    ],
+    "tr": "gözlem, algı",
+    "en": "observation, perception",
+    "ar": "ملاحظة، إدراك حسّي",
+    "fr": "observation, perception"
+  },
+  {
+    "nl": "werking",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop iets werkt",
+    "tr": "işleyiş, çalışma biçimi",
+    "en": "workings, functioning",
+    "ar": "طريقة العمل، آلية",
+    "fr": "fonctionnement"
+  },
+  {
+    "nl": "individu",
+    "article": "het",
+    "type": "noun",
+    "def": "een persoon als eigen eenheid",
+    "syn": [
+      "de mens"
+    ],
+    "tr": "birey",
+    "en": "individual",
+    "ar": "فرد",
+    "fr": "individu"
+  },
+  {
+    "nl": "lef",
+    "article": "het",
+    "type": "noun",
+    "def": "de moed",
+    "tr": "cesaret, yürek",
+    "en": "guts, nerve",
+    "ar": "جرأة، شجاعة",
+    "fr": "cran, audace"
+  },
+  {
+    "nl": "organisme",
+    "article": "het",
+    "type": "noun",
+    "def": "een levend wezen",
+    "tr": "organizma",
+    "en": "organism",
+    "ar": "كائن حي",
+    "fr": "organisme"
+  },
+  {
+    "nl": "raadsel",
+    "article": "het",
+    "type": "noun",
+    "def": "een ingewikkelde vraag, waarbij het antwoord soms een grapje is",
+    "tr": "bilmece, muamma",
+    "en": "riddle, puzzle",
+    "ar": "لغز",
+    "fr": "énigme, devinette"
+  },
+  {
+    "nl": "textiel",
+    "article": "het",
+    "type": "noun",
+    "def": "stof, gemaakt van geweven draden",
+    "tr": "tekstil, dokuma kumaş",
+    "en": "textile",
+    "ar": "نسيج، منسوجات",
+    "fr": "textile"
+  },
+  {
+    "nl": "wezen",
+    "article": "het",
+    "type": "noun",
+    "def": "iets dat leeft, bijv. een plant of een mens",
+    "tr": "canlı varlık",
+    "en": "living being, creature",
+    "ar": "كائن حي",
+    "fr": "être (vivant)"
+  },
+  {
+    "nl": "inspecteren",
+    "type": "verb",
+    "perfectum": "geïnspecteerd",
+    "imperfectum": "inspecteerde",
+    "def": "iets bekijken om te controleren of het goed is",
+    "syn": [
+      "controleren"
+    ],
+    "tr": "denetlemek, teftiş etmek",
+    "en": "to inspect",
+    "ar": "يفحص، يعاين",
+    "fr": "inspecter"
+  },
+  {
+    "nl": "opzienbarend",
+    "type": "adj",
+    "def": "een opzienbarende gebeurtenis is heel bijzonder en krijgt daarom veel aandacht",
+    "tr": "büyük yankı uyandıran, sansasyonel",
+    "en": "sensational, startling",
+    "ar": "مثير للانتباه، مدوٍّ",
+    "fr": "sensationnel, retentissant"
+  },
+  {
+    "nl": "reeds",
+    "type": "adv",
+    "def": "eerder dan verwacht",
+    "syn": [
+      "al"
+    ],
+    "tr": "zaten, çoktan (resmî)",
+    "en": "already (formal)",
+    "ar": "سلفًا، بالفعل",
+    "fr": "déjà (soutenu)"
+  },
+  {
+    "nl": "revolutionair",
+    "type": "adj",
+    "def": "revolutionaire ideeën zijn zo bijzonder en nieuw dat ze een grote verandering veroorzaken",
+    "tr": "devrimci, çığır açan",
+    "en": "revolutionary",
+    "ar": "ثوري",
+    "fr": "révolutionnaire"
+  },
+  {
+    "nl": "scherpstellen",
+    "type": "verb",
+    "perfectum": "scherpgesteld",
+    "imperfectum": "stelde scherp",
+    "def": "door de positie aan te passen het beeld duidelijker en nauwkeuriger maken",
+    "tr": "netlemek, odaklamak (görüntü)",
+    "en": "to focus (an image)",
+    "ar": "يضبط البؤرة، يُوضّح الصورة",
+    "fr": "mettre au point (image)"
+  },
+  {
+    "nl": "slijpen",
+    "type": "verb",
+    "perfectum": "geslepen",
+    "imperfectum": "sleep",
+    "def": "scherp maken",
+    "tr": "bilemek",
+    "en": "to sharpen, to grind",
+    "ar": "يشحذ، يسنّ",
+    "fr": "aiguiser"
+  },
+  {
+    "nl": "suggereren",
+    "type": "verb",
+    "perfectum": "gesuggereerd",
+    "imperfectum": "suggereerde",
+    "def": "iemand iets laten denken zonder het direct te zeggen",
+    "tr": "ima etmek, telkin etmek",
+    "en": "to suggest, to imply",
+    "ar": "يلمّح، يوحي",
+    "fr": "suggérer, laisser entendre"
+  },
+  {
+    "nl": "uitzonderlijk",
+    "type": "adj",
+    "def": "iets wat uitzonderlijk is, komt niet vaak voor",
+    "tr": "olağanüstü, ender rastlanan",
+    "en": "exceptional",
+    "ar": "استثنائي، نادر",
+    "fr": "exceptionnel"
+  },
+  {
+    "nl": "vermogend",
+    "type": "adj",
+    "def": "iemand die vermogend is, is rijk",
+    "tr": "varlıklı, servet sahibi",
+    "en": "wealthy, affluent",
+    "ar": "ثري، ميسور",
+    "fr": "fortuné, aisé"
+  },
+  {
+    "nl": "aanwijzen",
+    "type": "verb",
+    "perfectum": "aangewezen",
+    "imperfectum": "wees aan",
+    "def": "met de vinger wijzen naar iemand of iets",
+    "tr": "işaret etmek, göstermek",
+    "en": "to point out, to indicate",
+    "ar": "يشير إلى",
+    "fr": "désigner, montrer du doigt"
+  },
+  {
+    "nl": "achterlopen",
+    "type": "verb",
+    "perfectum": "achtergelopen",
+    "imperfectum": "liep achter",
+    "def": "langzamer ontwikkelen",
+    "tr": "geri kalmak",
+    "en": "to lag behind",
+    "ar": "يتخلّف عن الركب",
+    "fr": "être en retard, prendre du retard"
+  },
+  {
+    "nl": "betwijfelen",
+    "type": "verb",
+    "perfectum": "betwijfeld",
+    "imperfectum": "betwijfelde",
+    "def": "twijfel hebben aan iets; iets niet zeker weten",
+    "tr": "şüphe duymak, kuşkulanmak",
+    "en": "to doubt",
+    "ar": "يشكّ في",
+    "fr": "douter de, mettre en doute"
+  },
+  {
+    "nl": "concluderen",
+    "type": "verb",
+    "perfectum": "geconcludeerd",
+    "imperfectum": "concludeerde",
+    "def": "een conclusie trekken",
+    "tr": "sonuç çıkarmak",
+    "en": "to conclude",
+    "ar": "يستنتج",
+    "fr": "conclure"
+  },
+  {
+    "nl": "aanleg",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat je goed kunt",
+    "syn": [
+      "het talent"
+    ],
+    "tr": "yetenek, kabiliyet",
+    "en": "aptitude, natural talent",
+    "ar": "استعداد فطري، موهبة",
+    "fr": "aptitude, don"
+  },
+  {
+    "nl": "belasting",
+    "article": "de",
+    "type": "noun",
+    "def": "de kracht waarmee iets op iets drukt; het gewicht",
+    "tr": "yük, yüklenme (basınç)",
+    "en": "load, strain",
+    "ar": "حِمل، ضغط",
+    "fr": "charge, contrainte"
+  },
+  {
+    "nl": "doorbraak",
+    "article": "de",
+    "type": "noun",
+    "def": "een belangrijk, plotseling succes",
+    "tr": "çığır açan başarı, atılım",
+    "en": "breakthrough",
+    "ar": "اختراق، إنجاز مفاجئ",
+    "fr": "percée"
+  },
+  {
+    "nl": "doorzetter",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die niet opgeeft",
+    "tr": "pes etmeyen kişi, azimli kişi",
+    "en": "persistent person, go-getter",
+    "ar": "شخص مثابر لا يستسلم",
+    "fr": "personne persévérante, battant"
+  },
+  {
+    "nl": "keerzijde",
+    "article": "de",
+    "type": "noun",
+    "def": "een negatieve kant van iets wat verder positief is",
+    "tr": "madalyonun öbür yüzü, olumsuz yön",
+    "en": "downside, flip side",
+    "ar": "الوجه الآخر، الجانب السلبي",
+    "fr": "revers de la médaille, inconvénient"
+  },
+  {
+    "nl": "nadruk",
+    "article": "de",
+    "type": "noun",
+    "def": "de kracht; de extra duidelijkheid",
+    "tr": "vurgu",
+    "en": "emphasis, stress",
+    "ar": "تشديد، تأكيد",
+    "fr": "accent, insistance"
+  },
+  {
+    "nl": "opzet",
+    "article": "de",
+    "type": "noun",
+    "def": "plan voor uitvoering",
+    "tr": "tasarı, kurgu (uygulama planı)",
+    "en": "setup, design (plan)",
+    "ar": "خطة تنفيذ، تصميم",
+    "fr": "conception, plan"
+  },
+  {
+    "nl": "prikkel",
+    "article": "de",
+    "type": "noun",
+    "def": "iets waardoor je iets gaat doen",
+    "syn": [
+      "de stimulans"
+    ],
+    "tr": "uyarıcı, teşvik",
+    "en": "stimulus, incentive",
+    "ar": "حافز، مُنبّه",
+    "fr": "stimulus, incitation"
+  },
+  {
+    "nl": "publicatie",
+    "article": "de",
+    "type": "noun",
+    "def": "een tekst die gepubliceerd is",
+    "syn": [
+      "de uitgave"
+    ],
+    "tr": "yayın (yayımlanmış metin)",
+    "en": "publication",
+    "ar": "منشور، إصدار",
+    "fr": "publication"
+  },
+  {
+    "nl": "studie",
+    "article": "de",
+    "type": "noun",
+    "def": "een onderzoek naar een verschijnsel",
+    "tr": "çalışma, inceleme (bilimsel)",
+    "en": "study (research)",
+    "ar": "دراسة بحثية",
+    "fr": "étude (recherche)"
+  },
+  {
+    "nl": "desalniettemin",
+    "type": "adv",
+    "def": "toch",
+    "tr": "yine de, buna rağmen",
+    "en": "nevertheless",
+    "ar": "ومع ذلك",
+    "fr": "néanmoins"
+  },
+  {
+    "nl": "bot",
+    "article": "het",
+    "type": "noun",
+    "def": "hard deel in het lichaam van mensen en dieren",
+    "tr": "kemik",
+    "en": "bone",
+    "ar": "عظم",
+    "fr": "os"
+  },
+  {
+    "nl": "congres",
+    "article": "het",
+    "type": "noun",
+    "def": "een aantal openbare lezingen over één onderwerp",
+    "syn": [
+      "het symposium"
+    ],
+    "tr": "kongre, bilimsel toplantı",
+    "en": "conference, congress",
+    "ar": "مؤتمر",
+    "fr": "congrès, colloque"
+  },
+  {
+    "nl": "genie",
+    "article": "het",
+    "type": "noun",
+    "def": "iemand die buitengewoon slim is",
+    "tr": "deha, dâhi",
+    "en": "genius",
+    "ar": "عبقري",
+    "fr": "génie"
+  },
+  {
+    "nl": "gewricht",
+    "article": "het",
+    "type": "noun",
+    "def": "de plaats waar twee botten bij elkaar komen, zodat een lichaamsdeel op die plaats kan bewegen",
+    "tr": "eklem",
+    "en": "joint (anatomical)",
+    "ar": "مفصل",
+    "fr": "articulation"
+  },
+  {
+    "nl": "heelal",
+    "article": "het",
+    "type": "noun",
+    "def": "de ruimte waarin de aarde, de sterren en de planeten zich bevinden",
+    "syn": [
+      "de kosmos"
+    ],
+    "tr": "evren, kâinat",
+    "en": "universe",
+    "ar": "الكون",
+    "fr": "univers"
+  },
+  {
+    "nl": "hormoon",
+    "article": "het",
+    "type": "noun",
+    "def": "een stof die in het lichaam gemaakt wordt en die de werking bijv. van de organen regelt",
+    "tr": "hormon",
+    "en": "hormone",
+    "ar": "هرمون",
+    "fr": "hormone"
+  },
+  {
+    "nl": "principe",
+    "article": "het",
+    "type": "noun",
+    "def": "de manier waarop iets werkt",
+    "tr": "prensip, çalışma ilkesi",
+    "en": "principle (how something works)",
+    "ar": "مبدأ عمل",
+    "fr": "principe (de fonctionnement)"
+  },
+  {
+    "nl": "mannelijk",
+    "type": "adj",
+    "def": "iets wat mannelijk is, is zoals je van een man verwacht (tegenstelling: vrouwelijk)",
+    "syn": [
+      "masculien"
+    ],
+    "tr": "erkeksi, eril",
+    "en": "masculine, manly",
+    "ar": "ذكوري، رجولي",
+    "fr": "masculin, viril"
+  },
+  {
+    "nl": "misgaan",
+    "type": "verb",
+    "perfectum": "misgegaan",
+    "imperfectum": "ging mis",
+    "def": "verkeerd gaan",
+    "syn": [
+      "mislopen"
+    ],
+    "tr": "ters gitmek",
+    "en": "to go wrong",
+    "ar": "يسير بشكل خاطئ، يفشل",
+    "fr": "mal tourner"
+  },
+  {
+    "nl": "vastlopen",
+    "type": "verb",
+    "perfectum": "vastgelopen",
+    "imperfectum": "liep vast",
+    "def": "in een moeilijke situatie komen en daardoor niet meer verder kunnen",
+    "tr": "çıkmaza girmek, tıkanmak",
+    "en": "to get stuck, to reach a deadlock",
+    "ar": "يعلق، يصل إلى طريق مسدود",
+    "fr": "s'enliser, être bloqué"
+  },
+  {
+    "nl": "veelbelovend",
+    "type": "adj",
+    "def": "van veelbelovende mensen of zaken verwacht men veel voor de toekomst",
+    "tr": "umut vadeden",
+    "en": "promising",
+    "ar": "واعد",
+    "fr": "prometteur"
+  },
+  {
+    "nl": "verheugd",
+    "type": "adj",
+    "def": "iemand die verheugd over iets is, is er blij om (tegenstelling: verdrietig)",
+    "tr": "memnun, sevinçli",
+    "en": "delighted, pleased",
+    "ar": "مسرور، مبتهج",
+    "fr": "ravi, réjoui"
+  },
+  {
+    "nl": "voltooien",
+    "type": "verb",
+    "perfectum": "voltooid",
+    "imperfectum": "voltooide",
+    "def": "werken aan iets tot het klaar is",
+    "syn": [
+      "afmaken"
+    ],
+    "tr": "tamamlamak",
+    "en": "to complete, to finish",
+    "ar": "يُنجز، يُتمّ",
+    "fr": "achever, terminer"
+  },
+  {
+    "nl": "wijten aan",
+    "type": "verb",
+    "perfectum": "geweten aan",
+    "imperfectum": "weet aan",
+    "def": "de oorzaak van iets vinden in iets",
+    "tr": "-e bağlamak, suçunu -e yüklemek",
+    "en": "to blame on, to attribute to",
+    "ar": "يعزو إلى، يُلقي اللوم على",
+    "fr": "imputer à, attribuer à"
+  },
+  {
+    "nl": "zinnig",
+    "type": "adj",
+    "def": "zinnige dingen zijn verstandig",
+    "tr": "makul, mantıklı",
+    "en": "sensible, meaningful",
+    "ar": "معقول، رشيد",
+    "fr": "sensé, judicieux"
+  },
+  {
+    "nl": "aanschouwen",
+    "type": "verb",
+    "perfectum": "aanschouwd",
+    "imperfectum": "aanschouwde",
+    "def": "kijken naar iemand of iets",
+    "syn": [
+      "bekijken"
+    ],
+    "tr": "seyretmek, temaşa etmek",
+    "en": "to behold, to observe",
+    "ar": "يشاهد، يتأمل",
+    "fr": "contempler"
+  },
+  {
+    "nl": "belangwekkend",
+    "type": "adj",
+    "def": "erg belangrijk en nuttig",
+    "tr": "dikkate değer, kayda değer",
+    "en": "noteworthy, significant",
+    "ar": "جدير بالاهتمام",
+    "fr": "notable, digne d'intérêt"
+  },
+  {
+    "nl": "astronaut",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die in de ruimte werkt",
+    "syn": [
+      "de kosmonaut"
+    ],
+    "tr": "astronot",
+    "en": "astronaut",
+    "ar": "رائد فضاء",
+    "fr": "astronaute"
+  },
+  {
+    "nl": "bol",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorwerp dat lijkt op een bal",
+    "tr": "küre",
+    "en": "sphere, orb",
+    "ar": "كرة، جسم كروي",
+    "fr": "sphère, boule"
+  },
+  {
+    "nl": "bom",
+    "article": "de",
+    "type": "noun",
+    "def": "een wapen in de vorm van een bol die ontploft en zo mensen doodt en dingen kapotmaakt",
+    "tr": "bomba",
+    "en": "bomb",
+    "ar": "قنبلة",
+    "fr": "bombe"
+  },
+  {
+    "nl": "fractie",
+    "article": "de",
+    "type": "noun",
+    "def": "een klein deel",
+    "tr": "cüzi kısım, zerre",
+    "en": "fraction, tiny part",
+    "ar": "جزء ضئيل، كسر",
+    "fr": "fraction, infime partie"
+  },
+  {
+    "nl": "kar",
+    "article": "de",
+    "type": "noun",
+    "def": "een eenvoudige wagen",
+    "tr": "araba (el arabası), kağnı",
+    "en": "cart",
+    "ar": "عربة يدوية",
+    "fr": "charrette"
+  },
+  {
+    "nl": "maan",
+    "article": "de",
+    "type": "noun",
+    "def": "de maan draait om de aarde en geeft 's nachts wat licht; ook om andere planeten draaien manen",
+    "tr": "ay (gökcismi)",
+    "en": "moon",
+    "ar": "قمر",
+    "fr": "lune"
+  },
+  {
+    "nl": "pandemie",
+    "article": "de",
+    "type": "noun",
+    "def": "een ziekte die zich over een heel land, een heel continent of de hele wereld verspreid",
+    "tr": "pandemi, küresel salgın",
+    "en": "pandemic",
+    "ar": "جائحة",
+    "fr": "pandémie"
+  },
+  {
+    "nl": "raket",
+    "article": "de",
+    "type": "noun",
+    "def": "een voertuig dat de lucht in geschoten wordt",
+    "tr": "roket",
+    "en": "rocket",
+    "ar": "صاروخ",
+    "fr": "fusée"
+  },
+  {
+    "nl": "ruimte",
+    "article": "de",
+    "type": "noun",
+    "def": "het gebied buiten de aarde, waar de sterren en planeten zich bevinden",
+    "syn": [
+      "het heelal",
+      "de kosmos"
+    ],
+    "tr": "uzay",
+    "en": "space (outer space)",
+    "ar": "الفضاء الخارجي",
+    "fr": "espace (cosmique)"
+  },
+  {
+    "nl": "ruimtevaart",
+    "article": "de",
+    "type": "noun",
+    "def": "het reizen door de ruimte",
+    "tr": "uzay yolculuğu, astronotik",
+    "en": "space travel, spaceflight",
+    "ar": "ملاحة فضائية",
+    "fr": "astronautique, voyage spatial"
+  },
+  {
+    "nl": "satelliet",
+    "article": "de",
+    "type": "noun",
+    "def": "een toestel dat rond de aarde of een andere planeet draait en dat informatie naar de aarde stuurt",
+    "tr": "uydu",
+    "en": "satellite",
+    "ar": "قمر صناعي",
+    "fr": "satellite"
+  },
+  {
+    "nl": "scheepvaart",
+    "article": "de",
+    "type": "noun",
+    "def": "het verkeer op het water",
+    "tr": "deniz taşımacılığı, gemicilik",
+    "en": "shipping, navigation",
+    "ar": "الملاحة البحرية",
+    "fr": "navigation maritime"
+  },
+  {
+    "nl": "sprong",
+    "article": "de",
+    "type": "noun",
+    "def": "de beweging die je maakt als je springt",
+    "tr": "sıçrayış, atlayış",
+    "en": "jump, leap",
+    "ar": "قفزة",
+    "fr": "saut, bond"
+  },
+  {
+    "nl": "voorraad",
+    "article": "de",
+    "type": "noun",
+    "def": "extra artikelen of producten om later te gebruiken",
+    "tr": "stok, yedek",
+    "en": "stock, supply",
+    "ar": "مخزون",
+    "fr": "stock, provision"
+  },
+  {
+    "nl": "woestijn",
+    "article": "de",
+    "type": "noun",
+    "def": "een heel warm en droog gebied met alleen maar zand, omdat er geen bomen en planten kunnen groeien",
+    "tr": "çöl",
+    "en": "desert",
+    "ar": "صحراء",
+    "fr": "désert"
+  },
+  {
+    "nl": "zuurstof",
+    "article": "de",
+    "type": "noun",
+    "def": "een gas dat in de lucht zit en dat mensen en dieren nodig hebben om te leven",
+    "tr": "oksijen",
+    "en": "oxygen",
+    "ar": "أكسجين",
+    "fr": "oxygène"
+  },
+  {
+    "nl": "fataal",
+    "type": "adj",
+    "def": "iets wat fataal is, heeft een zeer slechte afloop",
+    "tr": "ölümcül, feci sonuçlu",
+    "en": "fatal",
+    "ar": "قاتل، مشؤوم العواقب",
+    "fr": "fatal"
+  },
+  {
+    "nl": "fundamenteel",
+    "type": "adj",
+    "def": "fundamentele zaken zijn heel belangrijk",
+    "syn": [
+      "wezenlijk",
+      "essentieel"
+    ],
+    "tr": "temel, esaslı",
+    "en": "fundamental",
+    "ar": "أساسي، جوهري",
+    "fr": "fondamental"
+  },
+  {
+    "nl": "happen",
+    "type": "verb",
+    "perfectum": "gehapt",
+    "imperfectum": "hapte",
+    "def": "met je tanden eten in je mond nemen",
+    "tr": "ısırmak, kapmak (ağızla)",
+    "en": "to bite, to take a bite",
+    "ar": "يقضم، يلتقم",
+    "fr": "mordre, happer"
+  },
+  {
+    "nl": "herbruikbaar",
+    "type": "adj",
+    "def": "opnieuw te gebruiken",
+    "tr": "yeniden kullanılabilir",
+    "en": "reusable",
+    "ar": "قابل لإعادة الاستخدام",
+    "fr": "réutilisable"
+  },
+  {
+    "nl": "gegeven",
+    "article": "het",
+    "type": "noun",
+    "def": "een feit dat bekend is",
+    "tr": "veri, bilinen olgu",
+    "en": "given fact, datum",
+    "ar": "معطى، حقيقة معلومة",
+    "fr": "donnée, fait établi"
+  },
+  {
+    "nl": "instrument",
+    "article": "het",
+    "type": "noun",
+    "def": "een voorwerp waarmee je een precies werkje kunt doen",
+    "tr": "alet, enstrüman",
+    "en": "instrument, tool",
+    "ar": "أداة دقيقة، آلة",
+    "fr": "instrument"
+  },
+  {
+    "nl": "schip",
+    "article": "het",
+    "type": "noun",
+    "def": "de boot",
+    "tr": "gemi",
+    "en": "ship",
+    "ar": "سفينة",
+    "fr": "navire"
+  },
+  {
+    "nl": "stof",
+    "article": "het",
+    "type": "noun",
+    "def": "het grijze poeder dat dingen bedekt als er lang niet is schoongemaakt",
+    "tr": "toz",
+    "en": "dust",
+    "ar": "غبار",
+    "fr": "poussière"
+  },
+  {
+    "nl": "zonnestelsel",
+    "article": "het",
+    "type": "noun",
+    "def": "de zon samen met de hemellichamen die daaromheen draaien",
+    "tr": "güneş sistemi",
+    "en": "solar system",
+    "ar": "النظام الشمسي",
+    "fr": "système solaire"
+  },
+  {
+    "nl": "koloniseren",
+    "type": "verb",
+    "perfectum": "gekoloniseerd",
+    "imperfectum": "koloniseerde",
+    "def": "het land innemen; toe-eigenen",
+    "tr": "sömürgeleştirmek, kolonileştirmek",
+    "en": "to colonize",
+    "ar": "يستعمر",
+    "fr": "coloniser"
+  },
+  {
+    "nl": "kostbaar",
+    "type": "adj",
+    "def": "kostbare dingen zijn veel geld waard",
+    "tr": "kıymetli, pahalı",
+    "en": "valuable, precious",
+    "ar": "ثمين، غالٍ",
+    "fr": "précieux, coûteux"
+  },
+  {
+    "nl": "overtreffen",
+    "type": "verb",
+    "perfectum": "overtroffen",
+    "imperfectum": "overtrof",
+    "def": "beter zijn dan iemand of iets",
+    "tr": "geçmek, aşmak (üstün olmak)",
+    "en": "to surpass, to exceed",
+    "ar": "يتفوّق على",
+    "fr": "surpasser, dépasser"
+  },
+  {
+    "nl": "stikken",
+    "type": "verb",
+    "perfectum": "gestikt",
+    "imperfectum": "stikte",
+    "def": "sterven door gebrek aan lucht",
+    "tr": "boğulmak (havasızlıktan)",
+    "en": "to suffocate, to choke",
+    "ar": "يختنق",
+    "fr": "étouffer, suffoquer"
+  },
+  {
+    "nl": "thuishoren",
+    "type": "verb",
+    "perfectum": "thuisgehoord",
+    "imperfectum": "hoorde thuis",
+    "def": "op de juiste plaats zijn",
+    "tr": "ait olmak, yeri olmak",
+    "en": "to belong (in a place)",
+    "ar": "ينتمي إلى مكانه الصحيح",
+    "fr": "être à sa place, appartenir"
+  },
+  {
+    "nl": "uitermate",
+    "type": "adv",
+    "def": "zeer; erg",
+    "syn": [
+      "uiterst"
+    ],
+    "tr": "son derece, fevkalade",
+    "en": "extremely, exceedingly",
+    "ar": "للغاية، بشكل بالغ",
+    "fr": "extrêmement"
+  },
+  {
+    "nl": "volbrengen",
+    "type": "verb",
+    "perfectum": "volbracht",
+    "imperfectum": "volbracht",
+    "def": "tot het einde uitvoeren",
+    "tr": "yerine getirmek, başarıyla bitirmek",
+    "en": "to accomplish, to carry out fully",
+    "ar": "يُنجز، يُتمّ المهمة",
+    "fr": "accomplir, mener à bien"
+  },
+  {
+    "nl": "zweven",
+    "type": "verb",
+    "perfectum": "gezweefd",
+    "imperfectum": "zweefde",
+    "def": "zonder ergens op te steunen in de lucht blijven hangen",
+    "tr": "havada süzülmek, asılı kalmak",
+    "en": "to float, to hover",
+    "ar": "يحوم، يطفو في الهواء",
+    "fr": "flotter, planer"
+  }
+]

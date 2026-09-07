@@ -1,0 +1,1090 @@
+[
+  {
+    "nl": "afleiden",
+    "type": "verb",
+    "perfectum": "afgeleid",
+    "imperfectum": "leidde af",
+    "def": "zorgen dat iemands aandacht op iets anders gericht wordt",
+    "tr": "dikkatini dağıtmak",
+    "en": "to distract",
+    "ar": "يشتّت الانتباه",
+    "fr": "distraire"
+  },
+  {
+    "nl": "bindend",
+    "type": "adj",
+    "def": "een bindende afspraak is een afspraak waaraan je je moet houden",
+    "tr": "bağlayıcı",
+    "en": "binding",
+    "ar": "ملزم",
+    "fr": "contraignant"
+  },
+  {
+    "nl": "bot",
+    "type": "adj",
+    "def": "iemand die bot is, is helemaal niet vriendelijk",
+    "tr": "ters, kaba (davranış)",
+    "en": "blunt, curt",
+    "ar": "فظّ",
+    "fr": "brusque, sec"
+  },
+  {
+    "nl": "aanpak",
+    "article": "de",
+    "type": "noun",
+    "def": "een manier van werken",
+    "syn": [
+      "de methode"
+    ],
+    "tr": "yaklaşım, ele alış biçimi",
+    "en": "approach",
+    "ar": "نهج، أسلوب معالجة",
+    "fr": "approche"
+  },
+  {
+    "nl": "duim",
+    "article": "de",
+    "type": "noun",
+    "def": "de korte, dikke vinger aan de zijkant van je hand",
+    "tr": "başparmak",
+    "en": "thumb",
+    "ar": "إبهام",
+    "fr": "pouce"
+  },
+  {
+    "nl": "harmonie",
+    "article": "de",
+    "type": "noun",
+    "def": "de situatie dat dingen mooi samen klinken of goed bij elkaar passen",
+    "tr": "uyum, ahenk",
+    "en": "harmony",
+    "ar": "انسجام",
+    "fr": "harmonie"
+  },
+  {
+    "nl": "miscommunicatie",
+    "article": "de",
+    "type": "noun",
+    "def": "moeilijk contact met een ander; elkaar niet goed begrijpen",
+    "tr": "iletişim kopukluğu",
+    "en": "miscommunication",
+    "ar": "سوء تواصل",
+    "fr": "malentendu, mauvaise communication"
+  },
+  {
+    "nl": "opheldering",
+    "article": "de",
+    "type": "noun",
+    "def": "de duidelijkheid",
+    "tr": "açıklığa kavuşturma, aydınlatma",
+    "en": "clarification",
+    "ar": "توضيح، استيضاح",
+    "fr": "éclaircissement"
+  },
+  {
+    "nl": "passagier",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die reist in een auto, een trein, een vliegtuig enz.",
+    "tr": "yolcu",
+    "en": "passenger",
+    "ar": "راكب",
+    "fr": "passager"
+  },
+  {
+    "nl": "verduidelijking",
+    "article": "de",
+    "type": "noun",
+    "def": "duidelijker maken; maken dat je iets beter begrijpt",
+    "syn": [
+      "verhelderen"
+    ],
+    "tr": "açıklama, netleştirme",
+    "en": "clarification, explanation",
+    "ar": "إيضاح",
+    "fr": "clarification"
+  },
+  {
+    "nl": "veronderstelling",
+    "article": "de",
+    "type": "noun",
+    "def": "een gedachte die je als waar aanneemt",
+    "syn": [
+      "de hypothese"
+    ],
+    "tr": "varsayım",
+    "en": "assumption, supposition",
+    "ar": "افتراض",
+    "fr": "supposition, hypothèse"
+  },
+  {
+    "nl": "wenkbrauw",
+    "article": "de",
+    "type": "noun",
+    "def": "elk van de gebogen strepen haartjes boven je ogen",
+    "tr": "kaş",
+    "en": "eyebrow",
+    "ar": "حاجب",
+    "fr": "sourcil"
+  },
+  {
+    "nl": "zucht",
+    "article": "de",
+    "type": "noun",
+    "def": "lucht die je met geluid uit je mond laat komen, bijv. omdat je geen zin hebt in iets",
+    "tr": "iç çekiş, of çekme",
+    "en": "sigh",
+    "ar": "تنهيدة",
+    "fr": "soupir"
+  },
+  {
+    "nl": "fronsen",
+    "type": "verb",
+    "perfectum": "gefronst",
+    "imperfectum": "fronste",
+    "def": "een rimpel boven je ogen maken als je nadenkt of boos bent",
+    "tr": "kaşlarını çatmak",
+    "en": "to frown",
+    "ar": "يعبس، يقطّب حاجبيه",
+    "fr": "froncer les sourcils"
+  },
+  {
+    "nl": "gangbaar",
+    "type": "adj",
+    "def": "iets wat gangbaar is, wordt vaak in gewone situaties gebruikt",
+    "syn": [
+      "gebruikelijk",
+      "courant"
+    ],
+    "tr": "yaygın, geçerli",
+    "en": "common, current",
+    "ar": "شائع، متداول",
+    "fr": "courant, usuel"
+  },
+  {
+    "nl": "gezichtsverlies",
+    "article": "het",
+    "type": "noun",
+    "def": "het verlies van eer",
+    "tr": "itibar kaybı",
+    "en": "loss of face",
+    "ar": "فقدان ماء الوجه",
+    "fr": "perte de face"
+  },
+  {
+    "nl": "indirect",
+    "type": "adj",
+    "def": "iets wat indirect gebeurt, gebeurt niet via de makkelijkste of meest directe weg (tegenstelling: direct)",
+    "tr": "dolaylı",
+    "en": "indirect",
+    "ar": "غير مباشر",
+    "fr": "indirect"
+  },
+  {
+    "nl": "interpreteren",
+    "type": "verb",
+    "perfectum": "geïnterpreteerd",
+    "imperfectum": "interpreteerde",
+    "def": "iets op een bepaalde manier begrijpen of uitleggen",
+    "tr": "yorumlamak",
+    "en": "to interpret",
+    "ar": "يفسّر، يؤوّل",
+    "fr": "interpréter"
+  },
+  {
+    "nl": "kwetsen",
+    "type": "verb",
+    "perfectum": "gekwetst",
+    "imperfectum": "kwetste",
+    "def": "dingen zeggen die iemand pijn doen",
+    "tr": "kırmak, incitmek (sözle)",
+    "en": "to hurt, to offend (with words)",
+    "ar": "يجرح المشاعر",
+    "fr": "blesser, froisser"
+  },
+  {
+    "nl": "naderhand",
+    "type": "adv",
+    "def": "daarna; later",
+    "tr": "sonradan",
+    "en": "afterwards",
+    "ar": "فيما بعد",
+    "fr": "par la suite"
+  },
+  {
+    "nl": "omlaag",
+    "type": "adv",
+    "def": "naar beneden (tegenstelling: omhoog)",
+    "tr": "aşağıya",
+    "en": "down, downwards",
+    "ar": "إلى أسفل",
+    "fr": "vers le bas"
+  },
+  {
+    "nl": "onbeschoft",
+    "type": "adj",
+    "def": "onbeschoft gedrag is slecht gedrag waar anderen veel last van hebben",
+    "tr": "terbiyesiz, saygısız",
+    "en": "rude, insolent",
+    "ar": "وقح، قليل الأدب",
+    "fr": "grossier, impoli"
+  },
+  {
+    "nl": "onderdrukken",
+    "type": "verb",
+    "perfectum": "onderdrukt",
+    "imperfectum": "onderdrukte",
+    "def": "zorgen dat iets niet naar buiten komt",
+    "syn": [
+      "tegenhouden"
+    ],
+    "tr": "bastırmak (duygu)",
+    "en": "to suppress",
+    "ar": "يكبت، يقمع",
+    "fr": "réprimer, refouler"
+  },
+  {
+    "nl": "ontwijken",
+    "type": "verb",
+    "perfectum": "ontweken",
+    "imperfectum": "ontweek",
+    "def": "proberen niet te ontmoeten of te treffen",
+    "tr": "kaçınmak, atlatmak",
+    "en": "to avoid, to evade",
+    "ar": "يتفادى",
+    "fr": "éviter, esquiver"
+  },
+  {
+    "nl": "onverschillig",
+    "type": "adj",
+    "def": "onverschillige mensen hebben weinig interesse omdat ze dingen niet belangrijk vinden",
+    "tr": "kayıtsız, umursamaz",
+    "en": "indifferent",
+    "ar": "غير مبالٍ",
+    "fr": "indifférent"
+  },
+  {
+    "nl": "ophouden",
+    "type": "verb",
+    "perfectum": "opgehouden",
+    "imperfectum": "hield op",
+    "def": "zorgen dat iets een tijdje langzamer gaat of stopt",
+    "syn": [
+      "tegenhouden"
+    ],
+    "tr": "geciktirmek, oyalamak",
+    "en": "to hold up, to delay",
+    "ar": "يعرقل، يؤخّر",
+    "fr": "retarder, retenir"
+  },
+  {
+    "nl": "opsplitsen",
+    "type": "verb",
+    "perfectum": "opgesplitst",
+    "imperfectum": "splitste op",
+    "def": "in groepen verdelen",
+    "tr": "bölmek, gruplara ayırmak",
+    "en": "to split up, to divide",
+    "ar": "يقسّم إلى مجموعات",
+    "fr": "scinder, diviser"
+  },
+  {
+    "nl": "overbrengen",
+    "type": "verb",
+    "perfectum": "overgebracht",
+    "imperfectum": "bracht over",
+    "def": "duidelijk maken",
+    "tr": "aktarmak (mesaj, düşünce)",
+    "en": "to convey, to get across",
+    "ar": "ينقل، يوصل (فكرة)",
+    "fr": "transmettre, faire passer"
+  },
+  {
+    "nl": "poëtisch",
+    "type": "adj",
+    "def": "als van een dichter, heel mooi gezegd/geschreven",
+    "tr": "şiirsel",
+    "en": "poetic",
+    "ar": "شاعري",
+    "fr": "poétique"
+  },
+  {
+    "nl": "rechtzetten",
+    "type": "verb",
+    "perfectum": "rechtgezet",
+    "imperfectum": "zette recht",
+    "def": "herstellen; verbeteren",
+    "tr": "düzeltmek (hatayı)",
+    "en": "to set straight, to rectify",
+    "ar": "يصحّح، يقوّم",
+    "fr": "rectifier, mettre au clair"
+  },
+  {
+    "nl": "schetsen",
+    "type": "verb",
+    "perfectum": "geschetst",
+    "imperfectum": "schetste",
+    "def": "een schets maken (een snelle tekening of een korte beschrijving van hoe iets is of hoe iets moet worden)",
+    "tr": "taslağını çizmek, ana hatlarıyla anlatmak",
+    "en": "to sketch, to outline",
+    "ar": "يرسم تخطيطياً، يوجز",
+    "fr": "esquisser, brosser"
+  },
+  {
+    "nl": "weerspiegelen",
+    "type": "verb",
+    "perfectum": "weerspiegeld",
+    "imperfectum": "weerspiegelde",
+    "def": "een beeld van iets laten zien, zoals in een spiegel",
+    "syn": [
+      "reflecteren"
+    ],
+    "tr": "yansıtmak",
+    "en": "to reflect, to mirror",
+    "ar": "يعكس",
+    "fr": "refléter"
+  },
+  {
+    "nl": "wiebelen",
+    "type": "verb",
+    "perfectum": "gewiebeld",
+    "imperfectum": "wiebelde",
+    "def": "heen en weer bewegen",
+    "tr": "sallanmak, kıpırdanmak",
+    "en": "to wobble, to fidget",
+    "ar": "يتأرجح، يتململ",
+    "fr": "se balancer, gigoter"
+  },
+  {
+    "nl": "zich kenmerken",
+    "type": "verb",
+    "perfectum": "zich gekenmerkt",
+    "imperfectum": "kenmerkte zich",
+    "def": "een kenmerk vormen waaraan je iemand of iets kunt herkennen",
+    "syn": [
+      "typeren"
+    ],
+    "tr": "ile nitelenmek, özelliği olmak",
+    "en": "to be characterized (by)",
+    "ar": "يتميّز بـ",
+    "fr": "se caractériser"
+  },
+  {
+    "nl": "afstappen",
+    "type": "verb",
+    "perfectum": "afgestapt",
+    "imperfectum": "stapte af",
+    "def": "van een idee afstappen: niet meer bezig zijn met een plan",
+    "tr": "vazgeçmek (fikirden)",
+    "en": "to drop, to abandon (an idea)",
+    "ar": "يتخلّى عن (فكرة)",
+    "fr": "abandonner (une idée)"
+  },
+  {
+    "nl": "afvinken",
+    "type": "verb",
+    "perfectum": "afgevinkt",
+    "imperfectum": "vinkte af",
+    "def": "afstrepen; noteren dat iets gedaan is",
+    "tr": "işaretlemek (yapıldı diye)",
+    "en": "to tick off, to check off",
+    "ar": "يؤشّر على المنجز",
+    "fr": "cocher"
+  },
+  {
+    "nl": "baseren",
+    "type": "verb",
+    "perfectum": "gebaseerd",
+    "imperfectum": "baseerde",
+    "def": "als informatie gebruiken om je mening te vormen",
+    "syn": [
+      "funderen op"
+    ],
+    "tr": "dayandırmak",
+    "en": "to base (on)",
+    "ar": "يبني على، يستند إلى",
+    "fr": "fonder, baser"
+  },
+  {
+    "nl": "betogen",
+    "type": "verb",
+    "perfectum": "betoogd",
+    "imperfectum": "betoogde",
+    "def": "redenen geven om iets te bewijzen",
+    "syn": [
+      "beargumenteren"
+    ],
+    "tr": "savunmak, gerekçelendirmek",
+    "en": "to argue, to contend",
+    "ar": "يحاجج، يبرهن",
+    "fr": "argumenter, soutenir"
+  },
+  {
+    "nl": "aanname",
+    "article": "de",
+    "type": "noun",
+    "def": "iets dat je als als juist aanvaardt",
+    "syn": [
+      "de veronderstelling"
+    ],
+    "tr": "kabul, ön kabul",
+    "en": "assumption, premise",
+    "ar": "مسلّمة، افتراض مقبول",
+    "fr": "postulat, présupposé"
+  },
+  {
+    "nl": "evaluatie",
+    "article": "de",
+    "type": "noun",
+    "def": "onderzoeken en bespreken wat goed en wat slecht was aan iets",
+    "tr": "değerlendirme",
+    "en": "evaluation",
+    "ar": "تقييم",
+    "fr": "évaluation"
+  },
+  {
+    "nl": "raad",
+    "key": "raad-advies",
+    "article": "de",
+    "type": "noun",
+    "def": "de woorden waarmee je iemand zegt wat hij moet doen, om hem te helpen",
+    "syn": [
+      "het advies"
+    ],
+    "tr": "öğüt, nasihat",
+    "en": "advice, counsel",
+    "ar": "نصيحة",
+    "fr": "conseil"
+  },
+  {
+    "nl": "wanprestatie",
+    "article": "de",
+    "type": "noun",
+    "def": "een heel slechte prestatie",
+    "tr": "başarısız performans, fiyasko",
+    "en": "poor performance, failure to deliver",
+    "ar": "أداء سيئ للغاية، إخلال بالأداء",
+    "fr": "contre-performance"
+  },
+  {
+    "nl": "weergave",
+    "article": "de",
+    "type": "noun",
+    "def": "de manier waarop iets weergegeven wordt",
+    "tr": "sunum biçimi, gösterim",
+    "en": "representation, rendering",
+    "ar": "عرض، تمثيل",
+    "fr": "représentation, restitution"
+  },
+  {
+    "nl": "defensief",
+    "type": "adj",
+    "def": "een defensieve houding is een houding om jezelf te beschermen; verdedigend",
+    "tr": "savunmacı",
+    "en": "defensive",
+    "ar": "دفاعي",
+    "fr": "défensif"
+  },
+  {
+    "nl": "doorhebben",
+    "type": "verb",
+    "perfectum": "doorgehad",
+    "imperfectum": "had door",
+    "def": "begrijpen",
+    "tr": "çakmak, anlamak (farkına varmak)",
+    "en": "to catch on, to see through",
+    "ar": "يدرك، ينتبه إلى",
+    "fr": "piger, comprendre"
+  },
+  {
+    "nl": "criterium",
+    "article": "het",
+    "type": "noun",
+    "def": "de norm",
+    "syn": [
+      "de maatstaf"
+    ],
+    "tr": "ölçüt, kriter",
+    "en": "criterion",
+    "ar": "معيار",
+    "fr": "critère"
+  },
+  {
+    "nl": "signaal",
+    "article": "het",
+    "type": "noun",
+    "def": "een teken om iets te doen",
+    "syn": [
+      "het sein"
+    ],
+    "tr": "sinyal, işaret",
+    "en": "signal",
+    "ar": "إشارة",
+    "fr": "signal"
+  },
+  {
+    "nl": "tegendeel",
+    "article": "het",
+    "type": "noun",
+    "def": "iets wat precies andersom is",
+    "syn": [
+      "het tegenovergestelde"
+    ],
+    "tr": "aksi, tam tersi",
+    "en": "the opposite, the contrary",
+    "ar": "العكس، النقيض",
+    "fr": "le contraire"
+  },
+  {
+    "nl": "voorschrift",
+    "article": "het",
+    "type": "noun",
+    "def": "een regel die zegt wat iemand wel of niet moet doen",
+    "tr": "talimat, kural",
+    "en": "regulation, prescription",
+    "ar": "تعليمات، لائحة",
+    "fr": "prescription, consigne"
+  },
+  {
+    "nl": "zicht",
+    "article": "het",
+    "type": "noun",
+    "def": "het zien; de mogelijkheid om te zien",
+    "tr": "görüş, görüş mesafesi",
+    "en": "sight, visibility",
+    "ar": "الرؤية، مدى الرؤية",
+    "fr": "vue, visibilité"
+  },
+  {
+    "nl": "objectief",
+    "type": "adj",
+    "def": "iets dat objectief is, geeft alleen feiten en geeft geen oordeel (tegenstelling: subjectief)",
+    "tr": "nesnel, objektif",
+    "en": "objective",
+    "ar": "موضوعي",
+    "fr": "objectif"
+  },
+  {
+    "nl": "onderbouwen",
+    "type": "verb",
+    "perfectum": "onderbouwd",
+    "imperfectum": "onderbouwde",
+    "def": "redenen geven om je uitspraken te bewijzen",
+    "tr": "temellendirmek, gerekçelerle desteklemek",
+    "en": "to substantiate",
+    "ar": "يدعم بالحجج، يسند",
+    "fr": "étayer"
+  },
+  {
+    "nl": "onderschatten",
+    "type": "verb",
+    "perfectum": "onderschat",
+    "imperfectum": "onderschatte",
+    "def": "denken dat iemand of iets minder of slechter is dan hij, zij of het in werkelijkheid is (tegenstelling: overschatten)",
+    "tr": "hafife almak, küçümsemek",
+    "en": "to underestimate",
+    "ar": "يستهين بـ، يقلّل من شأن",
+    "fr": "sous-estimer"
+  },
+  {
+    "nl": "opbouwend",
+    "type": "adj",
+    "def": "constructief, opbouwend commentaar: commentaar waar je iets mee kan in de positieve zin",
+    "tr": "yapıcı",
+    "en": "constructive",
+    "ar": "بنّاء",
+    "fr": "constructif"
+  },
+  {
+    "nl": "openhartig",
+    "type": "adj",
+    "def": "iemand die openhartig is, vertelt dingen die persoonlijk of geheim zijn",
+    "tr": "açık sözlü, içini döken",
+    "en": "candid, open-hearted",
+    "ar": "صريح، مفتوح القلب",
+    "fr": "franc, sincère"
+  },
+  {
+    "nl": "opmerken",
+    "type": "verb",
+    "perfectum": "opgemerkt",
+    "imperfectum": "merkte op",
+    "def": "zien",
+    "syn": [
+      "waarnemen"
+    ],
+    "tr": "fark etmek",
+    "en": "to notice",
+    "ar": "يلاحظ",
+    "fr": "remarquer"
+  },
+  {
+    "nl": "opsommen",
+    "type": "verb",
+    "perfectum": "opgesomd",
+    "imperfectum": "somde op",
+    "def": "achter elkaar, op een rij, noemen",
+    "tr": "sıralamak, saymak (tek tek)",
+    "en": "to enumerate, to list",
+    "ar": "يعدّد",
+    "fr": "énumérer"
+  },
+  {
+    "nl": "overkomen",
+    "type": "verb",
+    "perfectum": "overgekomen",
+    "imperfectum": "kwam over",
+    "def": "een bepaalde indruk maken",
+    "tr": "izlenim bırakmak, öyle görünmek",
+    "en": "to come across (as)",
+    "ar": "يبدو، يترك انطباعاً",
+    "fr": "donner l'impression, passer pour"
+  },
+  {
+    "nl": "prijzen",
+    "type": "verb",
+    "perfectum": "geprezen",
+    "imperfectum": "prees",
+    "def": "tegen iemand zeggen dat hij of zij heel goed, slim enz.",
+    "tr": "övmek",
+    "en": "to praise",
+    "ar": "يمتدح، يثني على",
+    "fr": "louer, faire l'éloge de"
+  },
+  {
+    "nl": "stevig",
+    "type": "adj",
+    "def": "flink",
+    "syn": [
+      "fors"
+    ],
+    "tr": "sağlam, hatırı sayılır",
+    "en": "sturdy, substantial",
+    "ar": "متين، قوي",
+    "fr": "solide, robuste"
+  },
+  {
+    "nl": "subjectief",
+    "type": "adj",
+    "def": "een subjectief oordeel wordt beïnvloed door een persoonlijke mening (tegenstelling: objectief)",
+    "tr": "öznel, subjektif",
+    "en": "subjective",
+    "ar": "ذاتي",
+    "fr": "subjectif"
+  },
+  {
+    "nl": "tegenovergesteld",
+    "type": "adj",
+    "def": "iets wat tegenovergesteld is, is omgekeerd van betekenis of van richting",
+    "tr": "zıt, karşıt",
+    "en": "opposite",
+    "ar": "معاكس، مضاد",
+    "fr": "opposé, contraire"
+  },
+  {
+    "nl": "terugkoppelen",
+    "type": "verb",
+    "perfectum": "teruggekoppeld",
+    "imperfectum": "koppelde terug",
+    "def": "je waarnemingen voorleggen aan de achterban, aan je team, aan je werknemers",
+    "tr": "geri bildirim vermek",
+    "en": "to feed back, to report back",
+    "ar": "يقدّم تغذية راجعة",
+    "fr": "faire un retour, restituer"
+  },
+  {
+    "nl": "tussentijds",
+    "type": "adj",
+    "def": "tussen twee vaststaande tijdstippen, niet op de gewone tijd",
+    "tr": "ara dönem, geçici (ara zamanda yapılan)",
+    "en": "interim, in-between",
+    "ar": "مرحلي، بيني",
+    "fr": "intermédiaire, intérimaire"
+  },
+  {
+    "nl": "uiteenzetten",
+    "type": "verb",
+    "perfectum": "uiteengezet",
+    "imperfectum": "zette uiteen",
+    "def": "iets vertellen zodat anderen het begrijpen",
+    "syn": [
+      "verklaren"
+    ],
+    "tr": "ayrıntılı açıklamak, izah etmek",
+    "en": "to explain, to set out",
+    "ar": "يشرح، يعرض بالتفصيل",
+    "fr": "exposer, expliquer"
+  },
+  {
+    "nl": "verschuiven",
+    "type": "verb",
+    "perfectum": "verschoven",
+    "imperfectum": "verschoof",
+    "def": "verplaatsen",
+    "tr": "kaydırmak, ertelemek",
+    "en": "to shift, to move",
+    "ar": "يزيح، ينقل",
+    "fr": "déplacer, décaler"
+  },
+  {
+    "nl": "voorvallen",
+    "type": "verb",
+    "perfectum": "voorgevallen",
+    "imperfectum": "viel voor",
+    "def": "gebeuren, voorkomen",
+    "tr": "vuku bulmak, meydana gelmek",
+    "en": "to occur, to happen",
+    "ar": "يقع، يحدث",
+    "fr": "survenir, se produire"
+  },
+  {
+    "nl": "zich misdragen",
+    "type": "verb",
+    "perfectum": "zich misdragen",
+    "imperfectum": "misdroeg zich",
+    "def": "je slecht gedragen",
+    "tr": "kötü davranmak, yaramazlık etmek",
+    "en": "to misbehave",
+    "ar": "يسيء التصرّف",
+    "fr": "mal se comporter"
+  },
+  {
+    "nl": "achterhalen",
+    "type": "verb",
+    "perfectum": "achterhaald",
+    "imperfectum": "achterhaalde",
+    "def": "ontdekken; te weten komen",
+    "tr": "öğrenmek, ortaya çıkarmak",
+    "en": "to find out, to ascertain",
+    "ar": "يتوصّل إلى، يكتشف",
+    "fr": "découvrir, retrouver"
+  },
+  {
+    "nl": "ambitieus",
+    "type": "adj",
+    "def": "iemand is ambitieus als hij graag iets wil bereiken",
+    "tr": "hırslı, iddialı",
+    "en": "ambitious",
+    "ar": "طموح",
+    "fr": "ambitieux"
+  },
+  {
+    "nl": "collegiaal",
+    "type": "adj",
+    "def": "aardig voor je collega",
+    "tr": "meslektaşına karşı dostça",
+    "en": "collegial, supportive of colleagues",
+    "ar": "زمالي، ودود مع الزملاء",
+    "fr": "confraternel, collégial"
+  },
+  {
+    "nl": "drempel",
+    "article": "de",
+    "type": "noun",
+    "def": "de rand onder aan de opening van een deur (vaak figuurlijk: een obstakel, iets wat ervoor zorgt dat je het niet gaat doen)",
+    "tr": "eşik",
+    "en": "threshold",
+    "ar": "عتبة",
+    "fr": "seuil"
+  },
+  {
+    "nl": "offerte",
+    "article": "de",
+    "type": "noun",
+    "def": "een voorstel voor een bedrag dat betaald moet worden voor werk dat nog moet gebeuren",
+    "tr": "fiyat teklifi",
+    "en": "quotation, quote",
+    "ar": "عرض سعر",
+    "fr": "devis"
+  },
+  {
+    "nl": "reflectie",
+    "article": "de",
+    "type": "noun",
+    "def": "het nadenken over iets wat gebeurd is",
+    "syn": [
+      "de bezinning"
+    ],
+    "tr": "üzerine düşünme, öz değerlendirme",
+    "en": "reflection (thinking back)",
+    "ar": "تأمّل، مراجعة ذاتية",
+    "fr": "réflexion (retour sur soi)"
+  },
+  {
+    "nl": "tekortkoming",
+    "article": "de",
+    "type": "noun",
+    "def": "een gebrek",
+    "tr": "eksiklik, kusur",
+    "en": "shortcoming",
+    "ar": "قصور، نقص",
+    "fr": "lacune, défaut"
+  },
+  {
+    "nl": "doornemen",
+    "type": "verb",
+    "perfectum": "doorgenomen",
+    "imperfectum": "nam door",
+    "def": "snel lezen of bespreken",
+    "tr": "gözden geçirmek",
+    "en": "to go through, to run over",
+    "ar": "يستعرض، يمرّ على",
+    "fr": "parcourir, passer en revue"
+  },
+  {
+    "nl": "dwars",
+    "type": "adj",
+    "def": "een dwars persoon wil alles anders doen dan andere mensen",
+    "tr": "aksi, ters giden",
+    "en": "contrary, obstinate",
+    "ar": "معاند، مشاكس",
+    "fr": "récalcitrant, contrariant"
+  },
+  {
+    "nl": "feitelijk",
+    "type": "adj",
+    "def": "iets wat feitelijk zo is, is echt zo",
+    "syn": [
+      "werkelijk"
+    ],
+    "tr": "fiili, gerçekte",
+    "en": "actual, factual",
+    "ar": "فعلي، واقعي",
+    "fr": "effectif, de fait"
+  },
+  {
+    "nl": "geheel",
+    "article": "het",
+    "type": "noun",
+    "def": "het totaal",
+    "tr": "bütün, tümü",
+    "en": "the whole, the entirety",
+    "ar": "الكل، المجموع",
+    "fr": "l'ensemble, le tout"
+  },
+  {
+    "nl": "innerlijk",
+    "article": "het",
+    "type": "noun",
+    "def": "hoe iemand van binnen is; wat iemand denkt en voelt (tegenstelling: het uiterlijk)",
+    "tr": "iç dünya",
+    "en": "inner self",
+    "ar": "الباطن، الدخيلة",
+    "fr": "for intérieur"
+  },
+  {
+    "nl": "inschatten",
+    "type": "verb",
+    "perfectum": "ingeschat",
+    "imperfectum": "schatte in",
+    "def": "vooraf bedenken hoe iemand of iets zal zijn",
+    "tr": "tahmin etmek, kestirmek",
+    "en": "to assess, to estimate",
+    "ar": "يقدّر، يقيّم مسبقاً",
+    "fr": "évaluer, estimer"
+  },
+  {
+    "nl": "koppelen",
+    "type": "verb",
+    "perfectum": "gekoppeld",
+    "imperfectum": "koppelde",
+    "def": "met elkaar verbinden",
+    "tr": "bağlamak, eşleştirmek",
+    "en": "to link, to couple",
+    "ar": "يربط، يقرن",
+    "fr": "relier, coupler"
+  },
+  {
+    "nl": "koppig",
+    "type": "adj",
+    "def": "koppige mensen willen iets niet gemakkelijk toegeven, of willen hun mening niet veranderen",
+    "tr": "inatçı",
+    "en": "stubborn",
+    "ar": "عنيد",
+    "fr": "têtu, obstiné"
+  },
+  {
+    "nl": "markeren",
+    "type": "verb",
+    "perfectum": "gemarkeerd",
+    "imperfectum": "markeerde",
+    "def": "met een teken duidelijk maken waar iets is",
+    "tr": "işaretlemek",
+    "en": "to mark",
+    "ar": "يعلّم، يضع علامة",
+    "fr": "marquer"
+  },
+  {
+    "nl": "meetellen",
+    "type": "verb",
+    "perfectum": "meegeteld",
+    "imperfectum": "telde mee",
+    "def": "samen met andere mensen of dingen van belang zijn",
+    "tr": "hesaba katılmak, sayılmak",
+    "en": "to count, to be included",
+    "ar": "يُحتسب، يُؤخذ في الحسبان",
+    "fr": "compter, entrer en ligne de compte"
+  },
+  {
+    "nl": "nagaan",
+    "type": "verb",
+    "perfectum": "nagegaan",
+    "imperfectum": "ging na",
+    "def": "onderzoeken en een conclusie trekken",
+    "syn": [
+      "checken"
+    ],
+    "tr": "kontrol etmek, araştırıp saptamak",
+    "en": "to check, to verify",
+    "ar": "يتحقّق من",
+    "fr": "vérifier, s'informer de"
+  },
+  {
+    "nl": "opnoemen",
+    "type": "verb",
+    "perfectum": "opgenoemd",
+    "imperfectum": "noemde op",
+    "def": "na elkaar noemen",
+    "tr": "sayıp dökmek, adlarını saymak",
+    "en": "to name, to list off",
+    "ar": "يسمّي واحداً تلو الآخر",
+    "fr": "citer, nommer (à la suite)"
+  },
+  {
+    "nl": "oppakken",
+    "type": "verb",
+    "perfectum": "opgepakt",
+    "imperfectum": "pakte op",
+    "def": "het initiatief nemen om er iets mee te doen",
+    "tr": "ele almak, üstlenmek",
+    "en": "to take up, to pick up (a task)",
+    "ar": "يتولّى، يباشر",
+    "fr": "prendre en main, se saisir de"
+  },
+  {
+    "nl": "overheersen",
+    "type": "verb",
+    "perfectum": "overheerst",
+    "imperfectum": "overheerste",
+    "def": "het belangrijkst zijn; het vaakst voorkomen",
+    "syn": [
+      "domineren"
+    ],
+    "tr": "baskın olmak",
+    "en": "to predominate, to dominate",
+    "ar": "يهيمن، يسود",
+    "fr": "prédominer, dominer"
+  },
+  {
+    "nl": "reflecteren",
+    "type": "verb",
+    "perfectum": "gereflecteerd",
+    "imperfectum": "reflecteerde",
+    "def": "nadenken over iets wat gebeurd is",
+    "tr": "üzerine düşünmek, muhasebe yapmak",
+    "en": "to reflect (on)",
+    "ar": "يتأمّل فيما حدث",
+    "fr": "réfléchir (sur), faire un retour"
+  },
+  {
+    "nl": "spotten",
+    "type": "verb",
+    "perfectum": "gespot",
+    "imperfectum": "spotte",
+    "def": "een opmerking of een gebaar om iemand of iets belachelijk te maken",
+    "tr": "alay etmek",
+    "en": "to mock, to scoff",
+    "ar": "يسخر، يستهزئ",
+    "fr": "se moquer, railler"
+  },
+  {
+    "nl": "stapsgewijs",
+    "type": "adv",
+    "def": "in kleine stappen naar iets groters toewerken",
+    "tr": "adım adım",
+    "en": "step by step",
+    "ar": "خطوة بخطوة",
+    "fr": "par étapes"
+  },
+  {
+    "nl": "structureel",
+    "type": "adj",
+    "def": "iets wat structureel is, is niet toevallig, maar heeft een diepere oorzaak (tegenstelling: incidenteel)",
+    "tr": "yapısal, süreklilik arz eden",
+    "en": "structural",
+    "ar": "بنيوي، هيكلي",
+    "fr": "structurel"
+  },
+  {
+    "nl": "systematisch",
+    "type": "adj",
+    "def": "iets wat systematisch gebeurt, gebeurt volgens een bepaald systeem",
+    "tr": "sistemli",
+    "en": "systematic",
+    "ar": "منهجي",
+    "fr": "systématique"
+  },
+  {
+    "nl": "tillen",
+    "type": "verb",
+    "perfectum": "getild",
+    "imperfectum": "tilde",
+    "def": "met je handen een zware last omhoog brengen; iets naar een hoger niveau brengen",
+    "syn": [
+      "optillen"
+    ],
+    "tr": "kaldırmak",
+    "en": "to lift",
+    "ar": "يرفع",
+    "fr": "soulever"
+  },
+  {
+    "nl": "verwerven",
+    "type": "verb",
+    "perfectum": "verworven",
+    "imperfectum": "verwierf",
+    "def": "iets krijgen door er je best voor te doen",
+    "tr": "edinmek, elde etmek",
+    "en": "to acquire, to obtain",
+    "ar": "يكتسب، يحوز",
+    "fr": "acquérir, obtenir"
+  },
+  {
+    "nl": "vooringenomen",
+    "type": "adj",
+    "def": "al een oordeel klaar hebben; bevooroordeeld zijn",
+    "tr": "önyargılı",
+    "en": "biased, prejudiced",
+    "ar": "متحيّز، مسبق الحكم",
+    "fr": "partial, préconçu"
+  },
+  {
+    "nl": "weergeven",
+    "type": "verb",
+    "perfectum": "weergegeven",
+    "imperfectum": "gaf weer",
+    "def": "laten zien hoe iets is; vertellen",
+    "tr": "göstermek, aktarmak (olduğu gibi)",
+    "en": "to represent, to render",
+    "ar": "يعرض، ينقل كما هو",
+    "fr": "restituer, représenter"
+  },
+  {
+    "nl": "weliswaar",
+    "type": "adv",
+    "def": "een woordje waarmee je iets toegeeft, maar daarna komt er iets anders",
+    "tr": "her ne kadar, gerçi",
+    "en": "admittedly, it is true that",
+    "ar": "صحيح أنّ، وإن كان",
+    "fr": "certes, il est vrai que"
+  },
+  {
+    "nl": "zozeer",
+    "type": "adv",
+    "def": "zo erg, in grote mate",
+    "tr": "o kadar çok, bu denli",
+    "en": "so much, to such an extent",
+    "ar": "إلى هذا الحد",
+    "fr": "à ce point, tellement"
+  }
+]

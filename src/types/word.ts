@@ -15,12 +15,16 @@ export type Language = 'tr' | 'en' | 'ar' | 'fr';
 
 export interface BaseWord {
   nl: string;
+  // Progress/pin identity when two entries share the same nl with different meanings.
+  key?: string;
   type: WordType;
   tr: string;
   en: string;
   ar: string;
   fr: string;
   zinnen?: string[];
+  def?: string;
+  syn?: string[];
 }
 
 export interface NounWord extends BaseWord {

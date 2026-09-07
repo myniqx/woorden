@@ -1,0 +1,1047 @@
+[
+  {
+    "nl": "aangeboren",
+    "type": "adj",
+    "def": "een aangeboren eigenschap heb je sinds je geboren bent",
+    "tr": "doğuştan",
+    "en": "innate, congenital",
+    "ar": "فطري، خلقي",
+    "fr": "inné"
+  },
+  {
+    "nl": "aanprijzen",
+    "type": "verb",
+    "perfectum": "aangeprezen",
+    "imperfectum": "prees aan",
+    "def": "zeggen dat een product heel goed is",
+    "syn": [
+      "aanbevelen"
+    ],
+    "tr": "övmek, tavsiye etmek (ürün)",
+    "en": "to promote, to recommend (a product)",
+    "ar": "يمتدح، يوصي بمنتج",
+    "fr": "vanter, recommander"
+  },
+  {
+    "nl": "aanstekelijk",
+    "type": "adj",
+    "def": "iets is aanstekelijk als je zin krijgt het ook te doen",
+    "tr": "bulaşıcı (heves, kahkaha)",
+    "en": "contagious, infectious (laughter, enthusiasm)",
+    "ar": "مُعدٍ (الضحك، الحماس)",
+    "fr": "contagieux (rire, enthousiasme)"
+  },
+  {
+    "nl": "behalen",
+    "type": "verb",
+    "perfectum": "behaald",
+    "imperfectum": "behaalde",
+    "def": "krijgen door moeite te doen",
+    "tr": "elde etmek, kazanmak",
+    "en": "to achieve, to obtain",
+    "ar": "يحقق، ينال",
+    "fr": "obtenir, remporter"
+  },
+  {
+    "nl": "citeren",
+    "type": "verb",
+    "perfectum": "geciteerd",
+    "imperfectum": "citeerde",
+    "def": "precies herhalen wat iemand zei of schreef",
+    "syn": [
+      "aanhalen"
+    ],
+    "tr": "alıntı yapmak",
+    "en": "to quote, to cite",
+    "ar": "يقتبس",
+    "fr": "citer"
+  },
+  {
+    "nl": "associatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het verschijnsel dat je door iets aan iets anders moet denken",
+    "tr": "çağrışım",
+    "en": "association (mental)",
+    "ar": "تداعٍ ذهني",
+    "fr": "association (d'idées)"
+  },
+  {
+    "nl": "autoriteit",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die veel weet over een onderwerp en daarom invloed heeft",
+    "syn": [
+      "de deskundige"
+    ],
+    "tr": "otorite, uzman kişi",
+    "en": "authority, expert",
+    "ar": "مرجع، خبير",
+    "fr": "autorité, expert"
+  },
+  {
+    "nl": "doelstelling",
+    "article": "de",
+    "type": "noun",
+    "def": "een doel dat je van tevoren hebt vastgesteld",
+    "tr": "hedef, amaç",
+    "en": "objective, goal",
+    "ar": "هدف محدد",
+    "fr": "objectif"
+  },
+  {
+    "nl": "drang",
+    "article": "de",
+    "type": "noun",
+    "def": "het sterke gevoel dat je iets wilt",
+    "tr": "dürtü, güçlü istek",
+    "en": "urge, drive",
+    "ar": "دافع، رغبة ملحّة",
+    "fr": "pulsion, envie pressante"
+  },
+  {
+    "nl": "hype",
+    "article": "de",
+    "type": "noun",
+    "def": "een verschijnsel dat plotseling heel veel aandacht krijgt in de maatschappij",
+    "tr": "hype, ani popülerlik dalgası",
+    "en": "hype",
+    "ar": "ضجة إعلامية، موضة عابرة",
+    "fr": "engouement, battage"
+  },
+  {
+    "nl": "kreet",
+    "article": "de",
+    "type": "noun",
+    "def": "een uitspraak waarin iets kort en duidelijk gezegd wordt",
+    "tr": "slogan, çarpıcı söz",
+    "en": "catchphrase, slogan",
+    "ar": "عبارة مقتضبة، شعار",
+    "fr": "formule, cri (slogan)"
+  },
+  {
+    "nl": "methode",
+    "article": "de",
+    "type": "noun",
+    "def": "een bepaalde manier waarop je iets doet",
+    "syn": [
+      "het systeem"
+    ],
+    "tr": "yöntem, metot",
+    "en": "method",
+    "ar": "طريقة، منهج",
+    "fr": "méthode"
+  },
+  {
+    "nl": "schaarste",
+    "article": "de",
+    "type": "noun",
+    "def": "het tekort, er is niet veel van",
+    "tr": "kıtlık, azlık",
+    "en": "scarcity, shortage",
+    "ar": "ندرة، شح",
+    "fr": "pénurie, rareté"
+  },
+  {
+    "nl": "slogan",
+    "article": "de",
+    "type": "noun",
+    "def": "een korte, duidelijke zin waarmee je reclame maakt voor iets",
+    "syn": [
+      "de slagzin"
+    ],
+    "tr": "reklam sloganı",
+    "en": "slogan (advertising)",
+    "ar": "شعار إعلاني",
+    "fr": "slogan (publicitaire)"
+  },
+  {
+    "nl": "wil",
+    "article": "de",
+    "type": "noun",
+    "def": "de macht van de mens om bewust te proberen iets te bereiken of om iets te verlangen",
+    "tr": "irade",
+    "en": "will (volition)",
+    "ar": "إرادة",
+    "fr": "volonté"
+  },
+  {
+    "nl": "doortrapt",
+    "type": "adj",
+    "def": "listig, gemeen",
+    "tr": "kurnaz, sinsi",
+    "en": "cunning, devious",
+    "ar": "ماكر، خبيث",
+    "fr": "rusé, retors"
+  },
+  {
+    "nl": "elementair",
+    "type": "adj",
+    "def": "iets wat elementair is, is noodzakelijk of heel belangrijk",
+    "syn": [
+      "wezenlijk",
+      "fundamenteel"
+    ],
+    "tr": "temel, elzem",
+    "en": "elementary, essential",
+    "ar": "أساسي، جوهري",
+    "fr": "élémentaire, essentiel"
+  },
+  {
+    "nl": "floreren",
+    "type": "verb",
+    "perfectum": "gefloreerd",
+    "imperfectum": "floreerde",
+    "def": "in een goede toestand zijn",
+    "syn": [
+      "bloeien"
+    ],
+    "tr": "gelişmek, iyi durumda olmak",
+    "en": "to flourish, to thrive",
+    "ar": "يزدهر",
+    "fr": "prospérer, être florissant"
+  },
+  {
+    "nl": "gemeen",
+    "type": "adj",
+    "def": "iets met iemand gemeen hebben: dezelfde eigenschap hebben als iemand anders",
+    "tr": "ortak (bir özellik)",
+    "en": "in common (shared)",
+    "ar": "مشترك",
+    "fr": "en commun"
+  },
+  {
+    "nl": "logo",
+    "article": "het",
+    "type": "noun",
+    "def": "een plaatje met een of meer letters, als herkenningsteken van een bedrijf of een merk",
+    "tr": "logo",
+    "en": "logo",
+    "ar": "شعار (لوغو)",
+    "fr": "logo"
+  },
+  {
+    "nl": "paard",
+    "article": "het",
+    "type": "noun",
+    "def": "een dier waarop je kunt rijden",
+    "tr": "at",
+    "en": "horse",
+    "ar": "حصان",
+    "fr": "cheval"
+  },
+  {
+    "nl": "schap",
+    "article": "het",
+    "type": "noun",
+    "def": "een plank waarop in een winkel artikelen liggen",
+    "tr": "raf (mağaza)",
+    "en": "shelf (in a shop)",
+    "ar": "رفّ (في متجر)",
+    "fr": "rayon, étagère (magasin)"
+  },
+  {
+    "nl": "zintuig",
+    "article": "het",
+    "type": "noun",
+    "def": "elk van de delen van je lichaam die signalen van buiten kunnen doorgeven aan je hersenen, zodat je kunt voelen, horen, zien, proeven en ruiken",
+    "tr": "duyu organı",
+    "en": "sense organ",
+    "ar": "حاسة، عضو حسّي",
+    "fr": "organe des sens"
+  },
+  {
+    "nl": "immuun",
+    "type": "adj",
+    "def": "iemand die immuun is voor iets, wordt daardoor niet meer geraakt",
+    "tr": "bağışık, etkilenmez",
+    "en": "immune",
+    "ar": "محصَّن، منيع",
+    "fr": "immunisé"
+  },
+  {
+    "nl": "inspelen op",
+    "type": "verb",
+    "perfectum": "ingespeeld op",
+    "imperfectum": "speelde in op",
+    "def": "reageren op een situatie",
+    "tr": "duruma göre hareket etmek, uyum sağlamak",
+    "en": "to respond to, to anticipate (a situation)",
+    "ar": "يتجاوب مع، يستجيب لوضع",
+    "fr": "s'adapter à, répondre à"
+  },
+  {
+    "nl": "knappen",
+    "type": "verb",
+    "perfectum": "geknapt",
+    "imperfectum": "knapte",
+    "def": "kapotgaan door te veel spanning; breken",
+    "tr": "kopmak, patlamak",
+    "en": "to snap, to burst",
+    "ar": "ينقطع، ينفجر",
+    "fr": "craquer, éclater"
+  },
+  {
+    "nl": "krachtig",
+    "type": "adj",
+    "def": "krachtige dingen hebben veel kracht",
+    "syn": [
+      "stevig",
+      "sterk"
+    ],
+    "tr": "güçlü, kuvvetli",
+    "en": "powerful, strong",
+    "ar": "قوي",
+    "fr": "puissant, fort"
+  },
+  {
+    "nl": "normaliter",
+    "type": "adv",
+    "def": "meestal",
+    "syn": [
+      "gewoonlijk"
+    ],
+    "tr": "normalde, genellikle",
+    "en": "normally, usually",
+    "ar": "عادةً، في الأحوال العادية",
+    "fr": "normalement, d'ordinaire"
+  },
+  {
+    "nl": "onweerstaanbaar",
+    "type": "adj",
+    "def": "zo mooi, lekker enz. dat je jezelf niet kunt tegenhouden",
+    "syn": [
+      "verleidelijk"
+    ],
+    "tr": "karşı konulmaz",
+    "en": "irresistible",
+    "ar": "لا يُقاوَم",
+    "fr": "irrésistible"
+  },
+  {
+    "nl": "risicovol",
+    "type": "adj",
+    "def": "met gevaar voor nadeel of verlies",
+    "tr": "riskli",
+    "en": "risky",
+    "ar": "محفوف بالمخاطر",
+    "fr": "risqué"
+  },
+  {
+    "nl": "vatbaar",
+    "type": "adj",
+    "def": "vatbaar zijn voor iets: gemakkelijk beïnvloed kunnen worden door iets",
+    "tr": "duyarlı, kolay etkilenen",
+    "en": "susceptible",
+    "ar": "قابل للتأثر، معرّض",
+    "fr": "sensible, sujet à"
+  },
+  {
+    "nl": "verdorie",
+    "type": "phrase",
+    "def": "een vloekende uitroep die ergernis uitdrukt; verdomme",
+    "tr": "hay aksi!, kahretsin!",
+    "en": "damn it!, darn it!",
+    "ar": "تبًّا!، اللعنة!",
+    "fr": "zut !, mince !"
+  },
+  {
+    "nl": "vervullen",
+    "type": "verb",
+    "perfectum": "vervuld",
+    "imperfectum": "vervulde",
+    "def": "zorgen dat er gebeurt wat iemand wenst of hoopt",
+    "tr": "yerine getirmek, gerçekleştirmek (dilek)",
+    "en": "to fulfil (a wish)",
+    "ar": "يحقق (أمنية)، يفي",
+    "fr": "exaucer, réaliser (un souhait)"
+  },
+  {
+    "nl": "weerloos",
+    "type": "adj",
+    "def": "weerloze mensen of dieren kunnen zichzelf niet beschermen (tegenstelling: weerbaar)",
+    "tr": "savunmasız",
+    "en": "defenceless",
+    "ar": "أعزل، لا حول له",
+    "fr": "sans défense"
+  },
+  {
+    "nl": "weerstaan",
+    "type": "verb",
+    "perfectum": "weerstaan",
+    "imperfectum": "weerstond",
+    "def": "je verzetten tegen iets en niet toegeven",
+    "tr": "karşı koymak, direnmek",
+    "en": "to resist, to withstand",
+    "ar": "يقاوم، يصمد أمام",
+    "fr": "résister à"
+  },
+  {
+    "nl": "aankondigen",
+    "type": "verb",
+    "perfectum": "aangekondigd",
+    "imperfectum": "kondigde aan",
+    "def": "bekendmaken; meedelen",
+    "tr": "duyurmak, ilan etmek",
+    "en": "to announce",
+    "ar": "يُعلن",
+    "fr": "annoncer"
+  },
+  {
+    "nl": "aanmaken",
+    "type": "verb",
+    "perfectum": "aangemaakt",
+    "imperfectum": "maakte aan",
+    "def": "creëren",
+    "tr": "oluşturmak (hesap, dosya)",
+    "en": "to create (an account, a file)",
+    "ar": "يُنشئ (حسابًا، ملفًا)",
+    "fr": "créer (un compte, un fichier)"
+  },
+  {
+    "nl": "aflossen",
+    "type": "verb",
+    "perfectum": "afgelost",
+    "imperfectum": "loste af",
+    "def": "geleend geld terugbetalen",
+    "tr": "borç ödemek, taksit ödemek",
+    "en": "to pay off, to repay (a loan)",
+    "ar": "يسدد (قرضًا)",
+    "fr": "rembourser (un prêt)"
+  },
+  {
+    "nl": "beleggen",
+    "type": "verb",
+    "perfectum": "belegd",
+    "imperfectum": "belegde",
+    "def": "van je geld iets kopen waarvan je hoopt dat het meer waard wordt, bijv. een huis of aandelen",
+    "tr": "yatırım yapmak",
+    "en": "to invest",
+    "ar": "يستثمر",
+    "fr": "investir, placer (de l'argent)"
+  },
+  {
+    "nl": "binnenhalen",
+    "type": "verb",
+    "perfectum": "binnengehaald",
+    "imperfectum": "haalde binnen",
+    "def": "zorgen dat je iemand of iets krijgt",
+    "syn": [
+      "verwerven"
+    ],
+    "tr": "kazanmak, elde etmek (müşteri, sözleşme)",
+    "en": "to bring in, to secure (a client, a deal)",
+    "ar": "يظفر بـ، يستقطب",
+    "fr": "décrocher, obtenir (un client, un contrat)"
+  },
+  {
+    "nl": "ambassadeur",
+    "article": "de",
+    "type": "noun",
+    "def": "de belangrijkste vertegenwoordiger van een regering in een ander land of van een bepaalde groep mensen",
+    "tr": "büyükelçi",
+    "en": "ambassador",
+    "ar": "سفير",
+    "fr": "ambassadeur"
+  },
+  {
+    "nl": "branche",
+    "article": "de",
+    "type": "noun",
+    "def": "een afdeling van industrie of handel",
+    "syn": [
+      "de bedrijfstak"
+    ],
+    "tr": "sektör, iş kolu",
+    "en": "sector, industry branch",
+    "ar": "قطاع، فرع صناعي",
+    "fr": "branche, secteur"
+  },
+  {
+    "nl": "donateur",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die geld schenkt aan een instelling, meestal ieder jaar",
+    "tr": "bağışçı",
+    "en": "donor",
+    "ar": "متبرّع",
+    "fr": "donateur"
+  },
+  {
+    "nl": "financiering",
+    "article": "de",
+    "type": "noun",
+    "def": "zorgen dat er genoeg geld voor iets is",
+    "tr": "finansman",
+    "en": "financing, funding",
+    "ar": "تمويل",
+    "fr": "financement"
+  },
+  {
+    "nl": "inschatting",
+    "article": "de",
+    "type": "noun",
+    "def": "vooraf bedenken hoe iemand of iets zal zijn",
+    "tr": "tahmin, öngörü",
+    "en": "estimate, assessment",
+    "ar": "تقدير، تقييم مسبق",
+    "fr": "estimation, appréciation"
+  },
+  {
+    "nl": "investeerder",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die geld geeft aan een bedrijf om later een deel van de winst te krijgen",
+    "tr": "yatırımcı",
+    "en": "investor",
+    "ar": "مستثمر",
+    "fr": "investisseur"
+  },
+  {
+    "nl": "investering",
+    "article": "de",
+    "type": "noun",
+    "def": "bedragen, tijd of energie die je ergens aan besteedt",
+    "tr": "yatırım",
+    "en": "investment",
+    "ar": "استثمار",
+    "fr": "investissement"
+  },
+  {
+    "nl": "inzameling",
+    "article": "de",
+    "type": "noun",
+    "def": "het ophalen van geld voor een bepaald doel",
+    "tr": "bağış toplama, kampanya",
+    "en": "collection, fundraising",
+    "ar": "جمع تبرعات",
+    "fr": "collecte (de fonds)"
+  },
+  {
+    "nl": "lancering",
+    "article": "de",
+    "type": "noun",
+    "def": "de bekendmaking, het voor het eerst leten horen en zien",
+    "tr": "lansman, tanıtım",
+    "en": "launch (of a product)",
+    "ar": "إطلاق (منتج)",
+    "fr": "lancement"
+  },
+  {
+    "nl": "lening",
+    "article": "de",
+    "type": "noun",
+    "def": "een bedrag dat je leent",
+    "tr": "kredi, borç",
+    "en": "loan",
+    "ar": "قرض",
+    "fr": "prêt, emprunt"
+  },
+  {
+    "nl": "liefdadigheid",
+    "article": "de",
+    "type": "noun",
+    "def": "hulp die je geeft om goed te zijn voor andere mensen, niet omdat je er zelf belang bij hebt",
+    "tr": "hayırseverlik",
+    "en": "charity",
+    "ar": "عمل خيري، إحسان",
+    "fr": "charité, bienfaisance"
+  },
+  {
+    "nl": "realisatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het werkelijkheid worden; het uitvoeren",
+    "tr": "gerçekleştirme, hayata geçirme",
+    "en": "realization, implementation",
+    "ar": "تحقيق، تنفيذ",
+    "fr": "réalisation, mise en œuvre"
+  },
+  {
+    "nl": "rente",
+    "article": "de",
+    "type": "noun",
+    "def": "extra geld dat je van de bank krijgt als je geld op een rekening hebt of extra geld dat je moet betalen als je geld leent",
+    "tr": "faiz",
+    "en": "interest (on money)",
+    "ar": "فائدة (مصرفية)",
+    "fr": "intérêt (bancaire)"
+  },
+  {
+    "nl": "tegenprestatie",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat je doet voor een ander als die iets voor jou heeft gedaan",
+    "tr": "karşılık, karşı hizmet",
+    "en": "quid pro quo, return favour",
+    "ar": "مقابل، خدمة بالمثل",
+    "fr": "contrepartie"
+  },
+  {
+    "nl": "toezegging",
+    "article": "de",
+    "type": "noun",
+    "def": "de belofte dat je iets zult doen",
+    "tr": "taahhüt, söz verme",
+    "en": "commitment, pledge",
+    "ar": "تعهّد، وعد",
+    "fr": "engagement, promesse"
+  },
+  {
+    "nl": "voortgang",
+    "article": "de",
+    "type": "noun",
+    "def": "de omstandigheid dat iets verder gaat",
+    "syn": [
+      "de progressie"
+    ],
+    "tr": "ilerleme",
+    "en": "progress",
+    "ar": "تقدّم، سير العمل",
+    "fr": "progression, avancement"
+  },
+  {
+    "nl": "doneren",
+    "type": "verb",
+    "perfectum": "gedoneerd",
+    "imperfectum": "doneerde",
+    "def": "geven; schenken",
+    "tr": "bağışlamak",
+    "en": "to donate",
+    "ar": "يتبرّع",
+    "fr": "faire un don, donner"
+  },
+  {
+    "nl": "gul",
+    "type": "adj",
+    "def": "gulle mensen geven gemakkelijk iets weg (tegenstelling: gierig)",
+    "syn": [
+      "vrijgevig"
+    ],
+    "tr": "cömert",
+    "en": "generous",
+    "ar": "كريم، سخي",
+    "fr": "généreux"
+  },
+  {
+    "nl": "aandachtspunt",
+    "article": "het",
+    "type": "noun",
+    "def": "een onderwerp dat speciale aandacht verdient of krijgt",
+    "tr": "dikkat edilecek nokta",
+    "en": "point of attention, focus point",
+    "ar": "نقطة تستدعي الانتباه",
+    "fr": "point d'attention"
+  },
+  {
+    "nl": "aandeel",
+    "key": "aandeel-effect",
+    "article": "het",
+    "type": "noun",
+    "def": "een bewijs dat je een deel van een bedrijf hebt gekocht",
+    "tr": "hisse senedi",
+    "en": "share, stock",
+    "ar": "سهم (في شركة)",
+    "fr": "action (en bourse)"
+  },
+  {
+    "nl": "rendement",
+    "article": "het",
+    "type": "noun",
+    "def": "het resultaat dat iets oplevert, vergeleken met wat het heeft gekost",
+    "syn": [
+      "de winst"
+    ],
+    "tr": "getiri, verim",
+    "en": "return, yield",
+    "ar": "عائد، مردود",
+    "fr": "rendement"
+  },
+  {
+    "nl": "stappenplan",
+    "article": "het",
+    "type": "noun",
+    "def": "een uitgewerkt plan waarin de dingen die moeten gebeuren na elkaar zijn beschreven",
+    "tr": "adım adım plan, yol haritası",
+    "en": "step-by-step plan, roadmap",
+    "ar": "خطة تنفيذ خطوة بخطوة",
+    "fr": "plan étape par étape"
+  },
+  {
+    "nl": "inhoudelijk",
+    "type": "adj",
+    "def": "iets wat inhoudelijk is, heeft te maken met de inhoud, datgene waar het over gaat",
+    "tr": "içerikle ilgili, esasa dair",
+    "en": "substantive, content-related",
+    "ar": "متعلق بالمضمون، موضوعي",
+    "fr": "sur le fond, relatif au contenu"
+  },
+  {
+    "nl": "laagdrempelig",
+    "type": "adj",
+    "def": "makkelijk toegankelijk",
+    "tr": "kolay erişilebilir",
+    "en": "easily accessible, low-threshold",
+    "ar": "سهل الوصول، منخفض العوائق",
+    "fr": "accessible, sans barrière"
+  },
+  {
+    "nl": "nakomen",
+    "type": "verb",
+    "perfectum": "nagekomen",
+    "imperfectum": "kwam na",
+    "def": "doen wat je hebt beloofd",
+    "tr": "sözünü tutmak, yerine getirmek",
+    "en": "to keep (a promise), to honour",
+    "ar": "يفي بـ (وعد، التزام)",
+    "fr": "tenir (une promesse), honorer"
+  },
+  {
+    "nl": "onmisbaar",
+    "type": "adj",
+    "def": "iets wat onmisbaar is, heb je echt nodig",
+    "syn": [
+      "onontbeerlijk"
+    ],
+    "tr": "vazgeçilmez",
+    "en": "indispensable",
+    "ar": "لا غنى عنه",
+    "fr": "indispensable"
+  },
+  {
+    "nl": "reëel",
+    "type": "adj",
+    "def": "reële zaken en mensen hebben een sterke band met de werkelijkheid",
+    "syn": [
+      "realistisch",
+      "werkelijk"
+    ],
+    "tr": "gerçekçi, gerçek",
+    "en": "realistic, real",
+    "ar": "واقعي، حقيقي",
+    "fr": "réel, réaliste"
+  },
+  {
+    "nl": "variabel",
+    "type": "adj",
+    "def": "niet steeds hetzelfde; wisselend",
+    "tr": "değişken",
+    "en": "variable, changeable",
+    "ar": "متغيّر",
+    "fr": "variable"
+  },
+  {
+    "nl": "vergen",
+    "type": "verb",
+    "perfectum": "gevergd",
+    "imperfectum": "vergde",
+    "def": "beslist nodig hebben; eisen",
+    "tr": "gerektirmek, istemek (emek, zaman)",
+    "en": "to require, to demand (effort, time)",
+    "ar": "يتطلب، يستلزم",
+    "fr": "exiger, nécessiter"
+  },
+  {
+    "nl": "verstrekken",
+    "type": "verb",
+    "perfectum": "verstrekt",
+    "imperfectum": "verstrekte",
+    "def": "geven",
+    "syn": [
+      "leveren"
+    ],
+    "tr": "sağlamak, vermek (bilgi, kredi)",
+    "en": "to provide, to supply (information, a loan)",
+    "ar": "يوفّر، يمنح",
+    "fr": "fournir, octroyer"
+  },
+  {
+    "nl": "afdingen",
+    "type": "verb",
+    "perfectum": "afgedongen",
+    "imperfectum": "dong af",
+    "def": "proberen minder te hoeven betalen door te onderhandelen",
+    "tr": "pazarlık etmek",
+    "en": "to haggle, to bargain down",
+    "ar": "يفاصل في السعر",
+    "fr": "marchander"
+  },
+  {
+    "nl": "afkijken",
+    "type": "verb",
+    "perfectum": "afgekeken",
+    "imperfectum": "keek af",
+    "def": "leren door naar anderen te kijken",
+    "tr": "başkasına bakarak öğrenmek, kopya çekmek",
+    "en": "to learn by watching others, to copy",
+    "ar": "يتعلّم بالمشاهدة، ينقل عن غيره",
+    "fr": "apprendre en observant, copier"
+  },
+  {
+    "nl": "bedelen",
+    "type": "verb",
+    "perfectum": "gebedeld",
+    "imperfectum": "bedelde",
+    "def": "je hand ophouden om geld te vragen",
+    "tr": "dilenmek",
+    "en": "to beg (for money)",
+    "ar": "يتسوّل",
+    "fr": "mendier"
+  },
+  {
+    "nl": "belemmeren",
+    "type": "verb",
+    "perfectum": "belemmerd",
+    "imperfectum": "belemmerde",
+    "def": "zorgen dat iemand of iets niet verder kan",
+    "syn": [
+      "tegenhouden"
+    ],
+    "tr": "engellemek",
+    "en": "to hinder, to impede",
+    "ar": "يعيق، يعرقل",
+    "fr": "entraver, gêner"
+  },
+  {
+    "nl": "beginner",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die net voor het eerst ergens aan begint",
+    "tr": "yeni başlayan",
+    "en": "beginner",
+    "ar": "مبتدئ",
+    "fr": "débutant"
+  },
+  {
+    "nl": "belemmering",
+    "article": "de",
+    "type": "noun",
+    "def": "iets wat iemand belemmert",
+    "syn": [
+      "de hindernis"
+    ],
+    "tr": "engel",
+    "en": "obstacle, impediment",
+    "ar": "عائق، عقبة",
+    "fr": "obstacle, entrave"
+  },
+  {
+    "nl": "freelancer",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die als zelfstandige voor verschillende bedrijven werkt",
+    "tr": "serbest çalışan",
+    "en": "freelancer",
+    "ar": "عامل مستقل",
+    "fr": "travailleur indépendant, freelance"
+  },
+  {
+    "nl": "misvatting",
+    "article": "de",
+    "type": "noun",
+    "def": "een idee dat niet klopt",
+    "tr": "yanlış kanı, yanılgı",
+    "en": "misconception",
+    "ar": "مفهوم خاطئ",
+    "fr": "idée fausse, méprise"
+  },
+  {
+    "nl": "onderhandelaar",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die onderhandelt, die probeert een afspraak te maken of een betere prijs te regelen",
+    "tr": "müzakereci, pazarlıkçı",
+    "en": "negotiator",
+    "ar": "مفاوض",
+    "fr": "négociateur"
+  },
+  {
+    "nl": "onderhandeling",
+    "article": "de",
+    "type": "noun",
+    "def": "een gesprek waarbij je onderhandelt: over iets praten om te proberen er een afspraak over te maken",
+    "tr": "müzakere, görüşme",
+    "en": "negotiation",
+    "ar": "مفاوضة",
+    "fr": "négociation"
+  },
+  {
+    "nl": "onderhoudsbeurt",
+    "article": "de",
+    "type": "noun",
+    "def": "je auto naar de garage brengen om te kijken of alles nog goed werkt",
+    "tr": "bakım, servis (araç)",
+    "en": "service, maintenance check (car)",
+    "ar": "صيانة دورية (للسيارة)",
+    "fr": "révision, entretien (voiture)"
+  },
+  {
+    "nl": "vraagprijs",
+    "article": "de",
+    "type": "noun",
+    "def": "de prijs die de verkoper vraagt",
+    "tr": "istenen fiyat, satış fiyatı",
+    "en": "asking price",
+    "ar": "السعر المطلوب",
+    "fr": "prix demandé"
+  },
+  {
+    "nl": "duwen",
+    "type": "verb",
+    "perfectum": "geduwd",
+    "imperfectum": "duwde",
+    "def": "kracht of gewicht achter iets of iemand zetten waardoor dat voorwerp of die persoon gaat bewegen",
+    "tr": "itmek",
+    "en": "to push",
+    "ar": "يدفع",
+    "fr": "pousser"
+  },
+  {
+    "nl": "forceren",
+    "type": "verb",
+    "perfectum": "geforceerd",
+    "imperfectum": "forceerde",
+    "def": "sneller willen laten gebeuren dan goed is",
+    "tr": "zorlamak, aceleye getirmek",
+    "en": "to force, to rush",
+    "ar": "يجبر، يستعجل بالقوة",
+    "fr": "forcer, brusquer"
+  },
+  {
+    "nl": "grondig",
+    "type": "adj",
+    "def": "iets wat grondig gebeurt, gebeurt degelijk en zorgvuldig",
+    "syn": [
+      "diepgaand"
+    ],
+    "tr": "titiz, iyice, esaslı",
+    "en": "thorough",
+    "ar": "دقيق، شامل ومتعمّق",
+    "fr": "approfondi, minutieux"
+  },
+  {
+    "nl": "hanteren",
+    "type": "verb",
+    "perfectum": "gehanteerd",
+    "imperfectum": "hanteerde",
+    "def": "gebruiken",
+    "tr": "kullanmak, uygulamak (yöntem, kural)",
+    "en": "to use, to apply (a method, a rule)",
+    "ar": "يستخدم، يطبّق",
+    "fr": "utiliser, appliquer"
+  },
+  {
+    "nl": "bedrijfsleven",
+    "article": "het",
+    "type": "noun",
+    "def": "het economische leven; de wereld van de handel en de bedrijven",
+    "syn": [
+      "het zakenleven"
+    ],
+    "tr": "iş dünyası",
+    "en": "business world, private sector",
+    "ar": "عالم الأعمال، القطاع الخاص",
+    "fr": "monde des affaires, secteur privé"
+  },
+  {
+    "nl": "hooguit",
+    "type": "adv",
+    "def": "ten hoogste; niet meer dan …",
+    "tr": "en fazla, olsa olsa",
+    "en": "at most",
+    "ar": "على الأكثر",
+    "fr": "tout au plus"
+  },
+  {
+    "nl": "intern",
+    "type": "adj",
+    "def": "iets wat intern is, is van binnen (tegenstelling: extern)",
+    "tr": "iç, dahili",
+    "en": "internal",
+    "ar": "داخلي",
+    "fr": "interne"
+  },
+  {
+    "nl": "kosteloos",
+    "type": "adj",
+    "def": "zonder kosten; zonder er geld voor te vragen",
+    "tr": "ücretsiz",
+    "en": "free of charge",
+    "ar": "مجاني، بلا مقابل",
+    "fr": "gratuit, sans frais"
+  },
+  {
+    "nl": "opgewekt",
+    "type": "adj",
+    "def": "blij",
+    "tr": "neşeli, keyifli",
+    "en": "cheerful",
+    "ar": "مرح، بشوش",
+    "fr": "enjoué, gai"
+  },
+  {
+    "nl": "promoveren",
+    "type": "verb",
+    "perfectum": "gepromoveerd",
+    "imperfectum": "promoveerde",
+    "def": "de titel 'doctor' krijgen, omdat je een proefschrift hebt geschreven",
+    "tr": "doktora yapmak, doktora unvanı almak",
+    "en": "to obtain a doctorate (PhD)",
+    "ar": "ينال درجة الدكتوراه",
+    "fr": "soutenir sa thèse, obtenir son doctorat"
+  },
+  {
+    "nl": "schelen",
+    "type": "verb",
+    "perfectum": "gescheeld",
+    "imperfectum": "scheelde",
+    "def": "verschillen; een verschil uitmaken",
+    "tr": "fark etmek, fark olmak",
+    "en": "to differ, to make a difference",
+    "ar": "يختلف، يُحدث فرقًا",
+    "fr": "différer, faire une différence"
+  },
+  {
+    "nl": "sjouwen",
+    "type": "verb",
+    "perfectum": "gesjouwd",
+    "imperfectum": "sjouwde",
+    "def": "met veel moeite dragen",
+    "syn": [
+      "zeulen"
+    ],
+    "tr": "zorlukla taşımak, sürüklemek",
+    "en": "to lug, to haul",
+    "ar": "يحمل بمشقة، يجرّ",
+    "fr": "trimballer, porter péniblement"
+  },
+  {
+    "nl": "terugkijken",
+    "type": "verb",
+    "perfectum": "teruggekeken",
+    "imperfectum": "keek terug",
+    "def": "kijken naar iets dat al is gebeurd; terugblikken",
+    "tr": "geriye bakmak, geçmişi değerlendirmek",
+    "en": "to look back (on the past)",
+    "ar": "يستعيد، ينظر إلى الماضي",
+    "fr": "revenir sur, faire un retour en arrière"
+  },
+  {
+    "nl": "volhardend",
+    "type": "adj",
+    "def": "standvastig; volhoudend",
+    "tr": "azimli, sebatkâr",
+    "en": "persistent, persevering",
+    "ar": "مثابر، دؤوب",
+    "fr": "persévérant"
+  },
+  {
+    "nl": "wederzijds",
+    "type": "adj",
+    "def": "als iets wederzijds is, komt het van beide partijen",
+    "tr": "karşılıklı",
+    "en": "mutual, reciprocal",
+    "ar": "متبادل",
+    "fr": "mutuel, réciproque"
+  }
+]

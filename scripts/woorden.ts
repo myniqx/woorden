@@ -110,7 +110,7 @@ function dupKey(w: WordEntry): string {
   return `${w.nl}::${w.type}`;
 }
 
-const PACK_ORDER = ['A1', 'A2', 'A2+', 'B1'];
+const PACK_ORDER = ['A1', 'A2', 'A2+', 'B1', 'B2'];
 
 function higherPacks(targetPack: string): string[] {
   const idx = PACK_ORDER.indexOf(targetPack);

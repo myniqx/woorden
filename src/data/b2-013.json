@@ -1,0 +1,1054 @@
+[
+  {
+    "nl": "aanstellen",
+    "type": "verb",
+    "perfectum": "aangesteld",
+    "imperfectum": "stelde aan",
+    "def": "een bepaalde functie geven; benoemen",
+    "tr": "atamak, göreve getirmek",
+    "en": "to appoint",
+    "ar": "يعيّن (في منصب)",
+    "fr": "nommer (à un poste)"
+  },
+  {
+    "nl": "achterban",
+    "article": "de",
+    "type": "noun",
+    "def": "de mensen die een persoon of partij steunen",
+    "tr": "taban, destekçi kitle",
+    "en": "support base, grassroots",
+    "ar": "القاعدة الشعبية، الأنصار",
+    "fr": "base (militants, partisans)"
+  },
+  {
+    "nl": "bevoegdheid",
+    "article": "de",
+    "type": "noun",
+    "def": "de toestemming om iets te doen vanwege je functie",
+    "tr": "yetki",
+    "en": "authority, competence (official power)",
+    "ar": "صلاحية، اختصاص",
+    "fr": "compétence, pouvoir (officiel)"
+  },
+  {
+    "nl": "coalitie",
+    "article": "de",
+    "type": "noun",
+    "def": "een samenwerking tussen verschillende partijen, groepen enz.",
+    "tr": "koalisyon",
+    "en": "coalition",
+    "ar": "ائتلاف",
+    "fr": "coalition"
+  },
+  {
+    "nl": "coördinatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het afstemmen en samenwerken",
+    "tr": "koordinasyon, eşgüdüm",
+    "en": "coordination",
+    "ar": "تنسيق",
+    "fr": "coordination"
+  },
+  {
+    "nl": "kiezer",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die stemt bij verkiezingen",
+    "tr": "seçmen",
+    "en": "voter",
+    "ar": "ناخب",
+    "fr": "électeur"
+  },
+  {
+    "nl": "lijsttrekker",
+    "article": "de",
+    "type": "noun",
+    "def": "de persoon die bij de verkiezingen boven aan de lijst van een partij staat",
+    "tr": "parti liste başı, seçim lideri",
+    "en": "party leader heading the electoral list",
+    "ar": "رئيس القائمة الانتخابية",
+    "fr": "tête de liste (élections)"
+  },
+  {
+    "nl": "onvrede",
+    "article": "de",
+    "type": "noun",
+    "def": "het gevoel dat je hebt als je niet tevreden bent",
+    "syn": [
+      "de ontevredenheid"
+    ],
+    "tr": "hoşnutsuzluk",
+    "en": "discontent, dissatisfaction",
+    "ar": "استياء، عدم رضا",
+    "fr": "mécontentement"
+  },
+  {
+    "nl": "opkomst",
+    "article": "de",
+    "type": "noun",
+    "def": "het aantal mensen dat verschijnt, bijv. bij verkiezingen",
+    "tr": "katılım oranı (seçim)",
+    "en": "turnout (at elections)",
+    "ar": "نسبة المشاركة (في الانتخابات)",
+    "fr": "taux de participation"
+  },
+  {
+    "nl": "persconferentie",
+    "article": "de",
+    "type": "noun",
+    "def": "een bijeenkomst waarbij iemand dingen vertelt aan de pers",
+    "tr": "basın toplantısı",
+    "en": "press conference",
+    "ar": "مؤتمر صحفي",
+    "fr": "conférence de presse"
+  },
+  {
+    "nl": "portefeuille",
+    "article": "de",
+    "type": "noun",
+    "def": "de taak die een minister of een wethouder heeft",
+    "tr": "bakanlık görev alanı, portföy",
+    "en": "portfolio (a minister's remit)",
+    "ar": "حقيبة وزارية",
+    "fr": "portefeuille (ministériel)"
+  },
+  {
+    "nl": "premier",
+    "article": "de",
+    "type": "noun",
+    "def": "de leider van een kabinet",
+    "syn": [
+      "de minister-president"
+    ],
+    "tr": "başbakan",
+    "en": "prime minister",
+    "ar": "رئيس الوزراء",
+    "fr": "Premier ministre"
+  },
+  {
+    "nl": "puzzel",
+    "article": "de",
+    "type": "noun",
+    "def": "een spel waarbij je een probleem moet oplossen",
+    "tr": "bulmaca, yapboz",
+    "en": "puzzle",
+    "ar": "لغز، أحجية",
+    "fr": "puzzle, casse-tête"
+  },
+  {
+    "nl": "raad",
+    "key": "raad-bestuur",
+    "article": "de",
+    "type": "noun",
+    "def": "een groep mensen die advies geeft of die een bestuur vormt",
+    "tr": "konsey, kurul",
+    "en": "council, board",
+    "ar": "مجلس",
+    "fr": "conseil (organe)"
+  },
+  {
+    "nl": "staatssecretaris",
+    "article": "de",
+    "type": "noun",
+    "def": "een lid van het kabinet dat de taak heeft om een minister te helpen",
+    "tr": "devlet bakanı, bakan yardımcısı",
+    "en": "state secretary, junior minister",
+    "ar": "وزير دولة، وكيل وزارة",
+    "fr": "secrétaire d'État"
+  },
+  {
+    "nl": "verantwoording",
+    "article": "de",
+    "type": "noun",
+    "def": "het feit dat iemand zich verantwoordt voor iets",
+    "tr": "hesap verme",
+    "en": "accountability, justification",
+    "ar": "مساءلة، تبرير",
+    "fr": "reddition de comptes, justification"
+  },
+  {
+    "nl": "eenzijdig",
+    "type": "adj",
+    "def": "eenzijdige informatie laat maar één kant zien (tegenstelling: objectief)",
+    "tr": "tek taraflı, tek yanlı",
+    "en": "one-sided, biased",
+    "ar": "أحادي الجانب، منحاز",
+    "fr": "unilatéral, partial"
+  },
+  {
+    "nl": "goedkeuren",
+    "type": "verb",
+    "perfectum": "goedgekeurd",
+    "imperfectum": "keurde goed",
+    "def": "vinden dat iets goed is (tegenstelling: afkeuren)",
+    "syn": [
+      "goedvinden"
+    ],
+    "tr": "onaylamak",
+    "en": "to approve",
+    "ar": "يوافق على، يصادق",
+    "fr": "approuver"
+  },
+  {
+    "nl": "hokje",
+    "article": "het",
+    "type": "noun",
+    "def": "vakje, een hokje aankruisen",
+    "tr": "kutucuk (işaretlenen)",
+    "en": "box (to tick)",
+    "ar": "مربّع (للتأشير)",
+    "fr": "case (à cocher)"
+  },
+  {
+    "nl": "kabinet",
+    "article": "het",
+    "type": "noun",
+    "def": "de ministers van een land",
+    "tr": "kabine, hükümet",
+    "en": "cabinet (government)",
+    "ar": "مجلس الوزراء",
+    "fr": "cabinet, gouvernement"
+  },
+  {
+    "nl": "scenario",
+    "article": "het",
+    "type": "noun",
+    "def": "een manier waarop dingen in de toekomst zouden kunnen gaan",
+    "tr": "senaryo (olası gelişme)",
+    "en": "scenario",
+    "ar": "سيناريو، احتمال",
+    "fr": "scénario"
+  },
+  {
+    "nl": "verdrag",
+    "article": "het",
+    "type": "noun",
+    "def": "een officiële afspraak tussen twee of meer landen",
+    "syn": [
+      "het akkoord",
+      "de overeenkomst"
+    ],
+    "tr": "antlaşma (devletler arası)",
+    "en": "treaty",
+    "ar": "معاهدة",
+    "fr": "traité"
+  },
+  {
+    "nl": "ideologisch",
+    "type": "adj",
+    "def": "een geheel van ideeën over iets, vooral in de politiek",
+    "tr": "ideolojik",
+    "en": "ideological",
+    "ar": "أيديولوجي، عقائدي",
+    "fr": "idéologique"
+  },
+  {
+    "nl": "progressief",
+    "type": "adj",
+    "def": "progressieve politiek streeft naar verandering in de maatschappij (tegenstelling: conservatief)",
+    "tr": "ilerici",
+    "en": "progressive",
+    "ar": "تقدّمي",
+    "fr": "progressiste"
+  },
+  {
+    "nl": "regeren",
+    "type": "verb",
+    "perfectum": "geregeerd",
+    "imperfectum": "regeerde",
+    "def": "een land leiden",
+    "syn": [
+      "besturen"
+    ],
+    "tr": "yönetmek (ülkeyi)",
+    "en": "to govern, to rule",
+    "ar": "يحكم (بلدًا)",
+    "fr": "gouverner"
+  },
+  {
+    "nl": "soepel",
+    "type": "adj",
+    "def": "soepele mensen en dingen geven weinig problemen (tegenstelling: stroef)",
+    "syn": [
+      "flexibel"
+    ],
+    "tr": "esnek, sorunsuz işleyen",
+    "en": "flexible, smooth-running",
+    "ar": "مرن، سلس",
+    "fr": "souple, fluide"
+  },
+  {
+    "nl": "stappen",
+    "type": "verb",
+    "perfectum": "gestapt",
+    "imperfectum": "stapte",
+    "def": "uitgaan, cafés bezoeken",
+    "tr": "eğlenmeye çıkmak, bar gezmek",
+    "en": "to go out (bar-hopping)",
+    "ar": "يخرج للسهر، يتنقل بين الحانات",
+    "fr": "sortir (faire la tournée des bars)"
+  },
+  {
+    "nl": "stroef",
+    "type": "adj",
+    "def": "iets wat stroef gaat, gaat niet gemakkelijk (tegenstelling: soepel)",
+    "syn": [
+      "moeizaam"
+    ],
+    "tr": "aksak, zor işleyen",
+    "en": "stiff, awkward, laboured",
+    "ar": "متعثّر، غير سلس",
+    "fr": "difficile, laborieux"
+  },
+  {
+    "nl": "symbolisch",
+    "type": "adj",
+    "def": "iets dat symbolisch is, heeft een andere betekenis dan de gewone betekenis",
+    "tr": "sembolik",
+    "en": "symbolic",
+    "ar": "رمزي",
+    "fr": "symbolique"
+  },
+  {
+    "nl": "toetsen",
+    "type": "verb",
+    "perfectum": "getoetst",
+    "imperfectum": "toetste",
+    "def": "onderzoeken of iets binnen bepaalde regels valt",
+    "tr": "sınamak, kurallara uygunluğunu denetlemek",
+    "en": "to test, to assess against criteria",
+    "ar": "يختبر، يتحقق من المطابقة",
+    "fr": "vérifier, évaluer (par rapport à des règles)"
+  },
+  {
+    "nl": "vormgeven",
+    "type": "verb",
+    "perfectum": "vormgegeven",
+    "imperfectum": "gaf vorm",
+    "def": "iets een bepaalde vorm of een bepaalde inrichting geven",
+    "tr": "biçimlendirmek, şekil vermek",
+    "en": "to shape, to design",
+    "ar": "يصوغ، يشكّل",
+    "fr": "concevoir, façonner"
+  },
+  {
+    "nl": "zich terugtrekken",
+    "type": "verb",
+    "perfectum": "zich teruggetrokken",
+    "imperfectum": "trok zich terug",
+    "def": "niet meer meedoen",
+    "tr": "çekilmek, geri çekilmek",
+    "en": "to withdraw, to pull out",
+    "ar": "ينسحب",
+    "fr": "se retirer"
+  },
+  {
+    "nl": "bestendig",
+    "type": "adj",
+    "def": "bestand zijn tegen; ertegen kunnen",
+    "tr": "dayanıklı",
+    "en": "resistant, durable",
+    "ar": "مقاوم، صامد",
+    "fr": "résistant, durable"
+  },
+  {
+    "nl": "bescherming",
+    "article": "de",
+    "type": "noun",
+    "def": "dat je wordt beschermd als er gevaar dreigt",
+    "tr": "koruma",
+    "en": "protection",
+    "ar": "حماية",
+    "fr": "protection"
+  },
+  {
+    "nl": "emancipatie",
+    "article": "de",
+    "type": "noun",
+    "def": "het proces waarin een groep mensen zich ontwikkelt tot zij niet meer van anderen afhankelijk zijn",
+    "tr": "eşitlenme, özgürleşme (toplumsal)",
+    "en": "emancipation",
+    "ar": "تحرّر، انعتاق (اجتماعي)",
+    "fr": "émancipation"
+  },
+  {
+    "nl": "kolen",
+    "article": "de",
+    "type": "noun",
+    "def": "stukken steenkool die verbrand worden en energie leveren",
+    "tr": "kömür",
+    "en": "coal",
+    "ar": "فحم حجري",
+    "fr": "charbon"
+  },
+  {
+    "nl": "overdracht",
+    "article": "de",
+    "type": "noun",
+    "def": "het moment dat iets wordt overgedragen: het op een officiële manier aan iemand geven",
+    "tr": "devir, teslim",
+    "en": "transfer, handover",
+    "ar": "نقل، تسليم",
+    "fr": "transfert, passation"
+  },
+  {
+    "nl": "redactie",
+    "article": "de",
+    "type": "noun",
+    "def": "een groep mensen die de inhoud van een krant, tijdschrift of televisieprogramma bedenkt en bewerkt",
+    "tr": "yayın kurulu, redaksiyon",
+    "en": "editorial staff",
+    "ar": "هيئة التحرير",
+    "fr": "rédaction (équipe)"
+  },
+  {
+    "nl": "reus",
+    "article": "de",
+    "type": "noun",
+    "def": "een gigant",
+    "tr": "dev",
+    "en": "giant",
+    "ar": "عملاق",
+    "fr": "géant"
+  },
+  {
+    "nl": "soevereiniteit",
+    "article": "de",
+    "type": "noun",
+    "def": "het recht van een bestuursorgaan om het hoogste gezag uit te oefenen zonder dat verantwoording is verschuldigd aan een ander orgaan",
+    "tr": "egemenlik",
+    "en": "sovereignty",
+    "ar": "سيادة",
+    "fr": "souveraineté"
+  },
+  {
+    "nl": "staat",
+    "article": "de",
+    "type": "noun",
+    "def": "het land",
+    "tr": "devlet",
+    "en": "state (country)",
+    "ar": "دولة",
+    "fr": "État"
+  },
+  {
+    "nl": "toevoeging",
+    "article": "de",
+    "type": "noun",
+    "def": "de aanvulling",
+    "tr": "ekleme, ilave",
+    "en": "addition",
+    "ar": "إضافة",
+    "fr": "ajout"
+  },
+  {
+    "nl": "visser",
+    "article": "de",
+    "type": "noun",
+    "def": "iemand die vist, die vissen vangt",
+    "tr": "balıkçı",
+    "en": "fisherman",
+    "ar": "صيّاد سمك",
+    "fr": "pêcheur"
+  },
+  {
+    "nl": "zijde",
+    "article": "de",
+    "type": "noun",
+    "def": "de kant, bijv. de linkerzijde of de rechterzijde",
+    "tr": "yan, taraf",
+    "en": "side",
+    "ar": "جانب، ناحية",
+    "fr": "côté"
+  },
+  {
+    "nl": "debatteren",
+    "type": "verb",
+    "perfectum": "gedebatteerd",
+    "imperfectum": "debatteerde",
+    "def": "een discussie voeren terwijl er publiek bij is",
+    "tr": "münazara etmek, tartışmak (kamuoyu önünde)",
+    "en": "to debate",
+    "ar": "يناظر، يجادل علنًا",
+    "fr": "débattre"
+  },
+  {
+    "nl": "failliet",
+    "type": "adj",
+    "def": "iemand die failliet is, heeft zoveel schulden dat hij ze nooit meer kan betalen",
+    "tr": "iflas etmiş",
+    "en": "bankrupt",
+    "ar": "مُفلس",
+    "fr": "en faillite"
+  },
+  {
+    "nl": "formaat",
+    "article": "het",
+    "type": "noun",
+    "def": "de maat; de grootte",
+    "tr": "boyut, ebat",
+    "en": "size, format",
+    "ar": "حجم، قياس",
+    "fr": "format, taille"
+  },
+  {
+    "nl": "obstakel",
+    "article": "het",
+    "type": "noun",
+    "def": "iets wat het moeilijk maakt om je doel te bereiken",
+    "syn": [
+      "de belemmering"
+    ],
+    "tr": "engel",
+    "en": "obstacle",
+    "ar": "عقبة",
+    "fr": "obstacle"
+  },
+  {
+    "nl": "referendum",
+    "article": "het",
+    "type": "noun",
+    "def": "een stemming van het volk over een bepaald voorstel van de regering",
+    "tr": "referandum",
+    "en": "referendum",
+    "ar": "استفتاء",
+    "fr": "référendum"
+  },
+  {
+    "nl": "tegenwicht",
+    "article": "het",
+    "type": "noun",
+    "def": "iets dat zorgt dat je minder last hebt van iets anders",
+    "tr": "denge unsuru, karşı ağırlık",
+    "en": "counterbalance, counterweight",
+    "ar": "ثقل موازن، عامل موازنة",
+    "fr": "contrepoids"
+  },
+  {
+    "nl": "innovatief",
+    "type": "adj",
+    "def": "vernieuwend",
+    "tr": "yenilikçi",
+    "en": "innovative",
+    "ar": "ابتكاري، مبتكِر",
+    "fr": "innovant"
+  },
+  {
+    "nl": "instorten",
+    "type": "verb",
+    "perfectum": "ingestort",
+    "imperfectum": "stortte in",
+    "def": "een plotselinge crisis hebben",
+    "tr": "çökmek (ani kriz)",
+    "en": "to collapse (suddenly)",
+    "ar": "ينهار فجأة",
+    "fr": "s'effondrer"
+  },
+  {
+    "nl": "intensief",
+    "type": "adj",
+    "def": "iets wat intensief gebeurt, krijgt heel veel aandacht",
+    "tr": "yoğun",
+    "en": "intensive",
+    "ar": "مكثّف",
+    "fr": "intensif"
+  },
+  {
+    "nl": "liberaal",
+    "type": "adj",
+    "def": "een liberale politieke partij vindt dat de overheid niet te veel invloed moet hebben op de maatschappij en op bedrijven",
+    "tr": "liberal",
+    "en": "liberal",
+    "ar": "ليبرالي",
+    "fr": "libéral"
+  },
+  {
+    "nl": "nationalistisch",
+    "type": "adj",
+    "def": "het gevoel dat je eigen land beter is dan andere landen",
+    "tr": "milliyetçi",
+    "en": "nationalistic",
+    "ar": "قومي، وطني متعصّب",
+    "fr": "nationaliste"
+  },
+  {
+    "nl": "ombouwen",
+    "type": "verb",
+    "perfectum": "omgebouwd",
+    "imperfectum": "bouwde om",
+    "def": "verbouwen, veranderen",
+    "tr": "dönüştürmek, tadil etmek",
+    "en": "to convert, to remodel",
+    "ar": "يحوّل، يعيد بناء",
+    "fr": "transformer, réaménager"
+  },
+  {
+    "nl": "opblazen",
+    "type": "verb",
+    "perfectum": "opgeblazen",
+    "imperfectum": "blies op",
+    "def": "door een explosie kapotmaken",
+    "tr": "havaya uçurmak",
+    "en": "to blow up",
+    "ar": "يفجّر",
+    "fr": "faire sauter, faire exploser"
+  },
+  {
+    "nl": "oproepen",
+    "type": "verb",
+    "perfectum": "opgeroepen",
+    "imperfectum": "riep op",
+    "def": "met nadruk vragen iets te doen",
+    "tr": "çağrıda bulunmak",
+    "en": "to call on, to urge",
+    "ar": "يدعو إلى، يحثّ",
+    "fr": "appeler à, exhorter"
+  },
+  {
+    "nl": "populistisch",
+    "type": "adj",
+    "def": "claimen namens het volk te spreken en zetten zich af tegen 'de elite'",
+    "tr": "popülist",
+    "en": "populist",
+    "ar": "شعبوي",
+    "fr": "populiste"
+  },
+  {
+    "nl": "rigoureus",
+    "type": "adj",
+    "def": "een rigoureuze maatregel is een maatregel met grote gevolgen",
+    "syn": [
+      "radicaal"
+    ],
+    "tr": "sert, köklü (önlem)",
+    "en": "drastic, rigorous",
+    "ar": "صارم، جذري",
+    "fr": "rigoureux, drastique"
+  },
+  {
+    "nl": "uitsluiten",
+    "type": "verb",
+    "perfectum": "uitgesloten",
+    "imperfectum": "sloot uit",
+    "def": "vinden dat iets niet mogelijk is; zorgen dat iets niet gebeurt",
+    "tr": "olasılık dışı görmek, dışlamak",
+    "en": "to rule out, to exclude",
+    "ar": "يستبعد",
+    "fr": "exclure, écarter"
+  },
+  {
+    "nl": "urgent",
+    "type": "adj",
+    "def": "aan urgente zaken moet meteen aandacht worden gegeven omdat ze heel belangrijk zijn",
+    "syn": [
+      "dringend"
+    ],
+    "tr": "acil",
+    "en": "urgent",
+    "ar": "عاجل، ملحّ",
+    "fr": "urgent"
+  },
+  {
+    "nl": "weerleggen",
+    "type": "verb",
+    "perfectum": "weerlegd",
+    "imperfectum": "weerlegde",
+    "def": "bewijzen dat iets niet klopt",
+    "tr": "çürütmek",
+    "en": "to refute, to disprove",
+    "ar": "يفنّد، يدحض",
+    "fr": "réfuter"
+  },
+  {
+    "nl": "zich inspannen",
+    "type": "verb",
+    "perfectum": "zich ingespannen",
+    "imperfectum": "spande zich in",
+    "def": "je kracht gebruiken",
+    "tr": "çaba göstermek",
+    "en": "to exert oneself, to make an effort",
+    "ar": "يبذل جهدًا",
+    "fr": "s'efforcer, faire des efforts"
+  },
+  {
+    "nl": "zich toeleggen op",
+    "type": "verb",
+    "perfectum": "zich toegelegd op",
+    "imperfectum": "legde zich toe op",
+    "def": "zich met volle aandacht ergens mee bezig houden; heel erg je best doen",
+    "tr": "kendini bir işe adamak, yoğunlaşmak",
+    "en": "to devote oneself to, to focus on",
+    "ar": "يكرّس نفسه لـ",
+    "fr": "se consacrer à, s'appliquer à"
+  },
+  {
+    "nl": "afwerpen",
+    "type": "verb",
+    "perfectum": "afgeworpen",
+    "imperfectum": "wierp af",
+    "def": "van zich afgooien",
+    "tr": "üzerinden atmak, silkelemek",
+    "en": "to throw off, to cast off",
+    "ar": "يلقي عنه، ينفض",
+    "fr": "rejeter, se débarrasser de"
+  },
+  {
+    "nl": "benutten",
+    "type": "verb",
+    "perfectum": "benut",
+    "imperfectum": "benutte",
+    "def": "nuttig gebruiken",
+    "tr": "değerlendirmek, iyi kullanmak",
+    "en": "to utilize, to make use of",
+    "ar": "يستغلّ، يستفيد من",
+    "fr": "exploiter, mettre à profit"
+  },
+  {
+    "nl": "controversieel",
+    "type": "adj",
+    "def": "over een controversiële mening is veel discussie",
+    "tr": "tartışmalı",
+    "en": "controversial",
+    "ar": "مثير للجدل",
+    "fr": "controversé"
+  },
+  {
+    "nl": "aanstoot",
+    "article": "de",
+    "type": "noun",
+    "def": "aanstoot nemen aan iets: iets heel vervelend vinden",
+    "tr": "rahatsızlık, gücenme",
+    "en": "offence (taking offence at something)",
+    "ar": "استياء، تأذٍّ من شيء",
+    "fr": "offense, indignation"
+  },
+  {
+    "nl": "abortus",
+    "article": "de",
+    "type": "noun",
+    "def": "de handeling waarmee iemand een zwangerschap laat stoppen",
+    "tr": "kürtaj",
+    "en": "abortion",
+    "ar": "إجهاض",
+    "fr": "avortement"
+  },
+  {
+    "nl": "argwaan",
+    "article": "de",
+    "type": "noun",
+    "def": "het gevoel dat iets of iemand niet te vertrouwen is",
+    "syn": [
+      "de achterdocht",
+      "het wantrouwen"
+    ],
+    "tr": "kuşku, şüphe",
+    "en": "suspicion, distrust",
+    "ar": "ريبة، شك",
+    "fr": "méfiance, soupçon"
+  },
+  {
+    "nl": "dialoog",
+    "article": "de",
+    "type": "noun",
+    "def": "een gesprek tussen twee mensen of twee groepen mensen",
+    "tr": "diyalog",
+    "en": "dialogue",
+    "ar": "حوار",
+    "fr": "dialogue"
+  },
+  {
+    "nl": "geaardheid",
+    "article": "de",
+    "type": "noun",
+    "def": "de aard van de romantische of seksuele aantrekking ervaren door een persoon (bijv. heteroseksualiteit, homoseksualiteit, biseksualiteit)",
+    "tr": "cinsel yönelim",
+    "en": "sexual orientation",
+    "ar": "الميل الجنسي",
+    "fr": "orientation sexuelle"
+  },
+  {
+    "nl": "godsdienst",
+    "article": "de",
+    "type": "noun",
+    "def": "het geloof in God of in goden en de gewoontes en regels die daarbij horen",
+    "syn": [
+      "de religie"
+    ],
+    "tr": "din",
+    "en": "religion",
+    "ar": "دين",
+    "fr": "religion"
+  },
+  {
+    "nl": "kloof",
+    "article": "de",
+    "type": "noun",
+    "def": "een groot gat / een grote afstand tussen twee dingen",
+    "tr": "uçurum, ayrım (toplumsal)",
+    "en": "gap, divide",
+    "ar": "فجوة، هوّة",
+    "fr": "fossé, gouffre"
+  },
+  {
+    "nl": "lip",
+    "article": "de",
+    "type": "noun",
+    "def": "de zachte rand om je mond",
+    "tr": "dudak",
+    "en": "lip",
+    "ar": "شفة",
+    "fr": "lèvre"
+  },
+  {
+    "nl": "minderheid",
+    "article": "de",
+    "type": "noun",
+    "def": "een groep die kleiner is dan de helft van de gehele groep",
+    "tr": "azınlık",
+    "en": "minority",
+    "ar": "أقلية",
+    "fr": "minorité"
+  },
+  {
+    "nl": "polarisatie",
+    "article": "de",
+    "type": "noun",
+    "def": "de keer dat tegenstellingen nog groter worden",
+    "tr": "kutuplaşma",
+    "en": "polarization",
+    "ar": "استقطاب",
+    "fr": "polarisation"
+  },
+  {
+    "nl": "schroom",
+    "article": "de",
+    "type": "noun",
+    "def": "een aarzeling om iets te doen",
+    "syn": [
+      "de terughoudendheid"
+    ],
+    "tr": "çekingenlik, tereddüt",
+    "en": "reluctance, diffidence",
+    "ar": "تردّد، تحفّظ",
+    "fr": "hésitation, retenue"
+  },
+  {
+    "nl": "terreur",
+    "article": "de",
+    "type": "noun",
+    "def": "het voortdurende gebruik van geweld, vooral om een politiek doel te bereiken",
+    "tr": "terör",
+    "en": "terror, terrorism",
+    "ar": "إرهاب",
+    "fr": "terreur, terrorisme"
+  },
+  {
+    "nl": "toenadering",
+    "article": "de",
+    "type": "noun",
+    "def": "toenadering zoeken tot iemand: proberen meer contact te krijgen met iemand",
+    "tr": "yakınlaşma girişimi",
+    "en": "rapprochement, overture",
+    "ar": "تقارب، محاولة تقرّب",
+    "fr": "rapprochement"
+  },
+  {
+    "nl": "vaccinatie",
+    "article": "de",
+    "type": "noun",
+    "def": "een prik tegen een bepaalde ziekte",
+    "syn": [
+      "een inenting"
+    ],
+    "tr": "aşı (uygulaması)",
+    "en": "vaccination",
+    "ar": "تطعيم، لقاح",
+    "fr": "vaccination"
+  },
+  {
+    "nl": "vooruitgang",
+    "article": "de",
+    "type": "noun",
+    "def": "de ontwikkeling dat iets beter wordt",
+    "syn": [
+      "de verbetering"
+    ],
+    "tr": "ilerleme, iyileşme",
+    "en": "progress, improvement",
+    "ar": "تقدّم، تحسّن",
+    "fr": "progrès, amélioration"
+  },
+  {
+    "nl": "garanderen",
+    "type": "verb",
+    "perfectum": "gegarandeerd",
+    "imperfectum": "garandeerde",
+    "def": "de zekerheid geven",
+    "syn": [
+      "verzekeren"
+    ],
+    "tr": "garanti etmek",
+    "en": "to guarantee",
+    "ar": "يضمن",
+    "fr": "garantir"
+  },
+  {
+    "nl": "contrast",
+    "article": "het",
+    "type": "noun",
+    "def": "een groot verschil",
+    "syn": [
+      "de tegenstelling"
+    ],
+    "tr": "zıtlık, karşıtlık",
+    "en": "contrast",
+    "ar": "تباين، تناقض",
+    "fr": "contraste"
+  },
+  {
+    "nl": "gebed",
+    "article": "het",
+    "type": "noun",
+    "def": "de actie en inhoud van het bidden: spreken tegen een god",
+    "tr": "dua",
+    "en": "prayer",
+    "ar": "صلاة، دعاء",
+    "fr": "prière"
+  },
+  {
+    "nl": "kamp",
+    "article": "het",
+    "type": "noun",
+    "def": "de groep",
+    "tr": "kamp, taraf (görüş grubu)",
+    "en": "camp (faction, side)",
+    "ar": "معسكر، فريق (في نزاع)",
+    "fr": "camp (parti, faction)"
+  },
+  {
+    "nl": "mensenrecht",
+    "article": "het",
+    "type": "noun",
+    "def": "het recht dat alle mensen zouden moeten hebben, zoals het recht om je mening te geven",
+    "tr": "insan hakkı",
+    "en": "human right",
+    "ar": "حق من حقوق الإنسان",
+    "fr": "droit de l'homme"
+  },
+  {
+    "nl": "spanningsveld",
+    "article": "het",
+    "type": "noun",
+    "def": "terrein waarop tegengestelde krachten werken",
+    "tr": "gerilim alanı, çatışan çıkarlar alanı",
+    "en": "field of tension, area of conflicting forces",
+    "ar": "مجال توتر، ساحة قوى متعارضة",
+    "fr": "champ de tensions"
+  },
+  {
+    "nl": "vuurwerk",
+    "article": "het",
+    "type": "noun",
+    "def": "een of meer voorwerpen met een soort poeder erin, dat knalt en licht geeft als je het aansteekt",
+    "tr": "havai fişek",
+    "en": "fireworks",
+    "ar": "ألعاب نارية",
+    "fr": "feu d'artifice"
+  },
+  {
+    "nl": "hevig",
+    "type": "adj",
+    "def": "erg; sterk; zeer",
+    "tr": "şiddetli",
+    "en": "intense, severe",
+    "ar": "شديد، عنيف",
+    "fr": "violent, intense"
+  },
+  {
+    "nl": "koesteren",
+    "type": "verb",
+    "perfectum": "gekoesterd",
+    "imperfectum": "koesterde",
+    "def": "met liefde beschermen",
+    "tr": "el üstünde tutmak, sevgiyle korumak",
+    "en": "to cherish",
+    "ar": "يعتزّ بـ، يرعى بحبّ",
+    "fr": "chérir, choyer"
+  },
+  {
+    "nl": "ondenkbaar",
+    "type": "adj",
+    "def": "iets wat ondenkbaar, kan niet gebeuren (tegenstelling: denkbaar)",
+    "syn": [
+      "uitgesloten"
+    ],
+    "tr": "düşünülemez, imkânsız",
+    "en": "unthinkable, inconceivable",
+    "ar": "غير وارد، لا يُتصوَّر",
+    "fr": "impensable, inconcevable"
+  },
+  {
+    "nl": "ongekend",
+    "type": "adj",
+    "def": "iets wat ongekend is, is nog nooit eerder voorgekomen",
+    "tr": "eşi görülmemiş",
+    "en": "unprecedented",
+    "ar": "غير مسبوق",
+    "fr": "inédit, sans précédent"
+  },
+  {
+    "nl": "racistisch",
+    "type": "adj",
+    "def": "het beoordelen van mensen op de kleur van hun huid of op het volk waar ze bij horen",
+    "tr": "ırkçı",
+    "en": "racist",
+    "ar": "عنصري",
+    "fr": "raciste"
+  },
+  {
+    "nl": "slenteren",
+    "type": "verb",
+    "perfectum": "geslenterd",
+    "imperfectum": "slenterde",
+    "def": "langzaam lopen zonder doel",
+    "tr": "aylak aylak dolaşmak",
+    "en": "to stroll, to saunter",
+    "ar": "يتسكّع، يتمشّى على مهل",
+    "fr": "flâner, déambuler"
+  },
+  {
+    "nl": "stereotiep",
+    "type": "adj",
+    "def": "iets wat stereotiep is, geeft precies dát beeld dat je verwacht",
+    "tr": "basmakalıp",
+    "en": "stereotypical",
+    "ar": "نمطي",
+    "fr": "stéréotypé"
+  },
+  {
+    "nl": "tegengesteld",
+    "type": "adj",
+    "def": "iets wat tegengesteld is, is precies andersom",
+    "syn": [
+      "tegenovergesteld"
+    ],
+    "tr": "zıt, ters",
+    "en": "opposite, contrary",
+    "ar": "معاكس، مضاد",
+    "fr": "opposé, contraire"
+  },
+  {
+    "nl": "woest",
+    "type": "adj",
+    "def": "een woeste persoon is heel erg boos",
+    "syn": [
+      "woedend",
+      "razend"
+    ],
+    "tr": "öfkeli, küplere binmiş",
+    "en": "furious, enraged",
+    "ar": "غاضب جدًا، ثائر",
+    "fr": "furieux, enragé"
+  }
+]
