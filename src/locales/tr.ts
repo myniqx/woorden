@@ -84,6 +84,8 @@ export const tr: Locale = {
     pinnedWords: 'Pinli Kelimeler',
     pinnedWordsDesc: '{count} kelime pinli',
     pinnedWordsDisabled: 'Kilidini açmak için {count} kelime pinleyin',
+    pinnedWordsDescFiltered: 'Filtreye uyan {count} pinli kelime var ({types})',
+    pinnedWordsDisabledFiltered: 'Kilidini açmak için filtreye uyan {count} kelime daha pinleyin ({types})',
   },
 
   typeFilter: {

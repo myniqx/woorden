@@ -84,6 +84,8 @@ export const fr: Locale = {
     pinnedWords: 'Mots épinglés',
     pinnedWordsDesc: '{count} mots épinglés',
     pinnedWordsDisabled: 'Épinglez {count} mots pour déverrouiller',
+    pinnedWordsDescFiltered: '{count} mots épinglés correspondent au filtre ({types})',
+    pinnedWordsDisabledFiltered: 'Épinglez {count} mots de plus correspondant au filtre ({types}) pour déverrouiller',
   },
 
   typeFilter: {

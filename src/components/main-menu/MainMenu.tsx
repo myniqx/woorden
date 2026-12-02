@@ -112,8 +112,10 @@ export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA,
           const pinsNeeded = MIN_PINS_FOR_QUIZ - pinCount;
 
           const canFilter = canFilterQuizType(type);
-          const filterCount = canFilter ? getTypeFilter(type).length : 0;
+          const filterGroups = canFilter ? getTypeFilter(type) : [];
+          const filterCount = filterGroups.length;
           const isFiltered = filterCount > 0;
+          const filterTypesLabel = filterGroups.map(g => t.typeFilter.groups[g]).join(', ');
 
           // Corner radii so main card, filter segment and pinned row read as one block
           const mainRadius = [
@@ -167,8 +169,12 @@ export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA,
                     <span class="text-sm font-semibold text-text-primary">{t.wordList.pinnedWords}</span>
                     <span class="text-xs text-text-secondary">
                       {canStartPinnedQuiz
-                        ? merge(t.wordList.pinnedWordsDesc, { count: pinCount })
-                        : merge(t.wordList.pinnedWordsDisabled, { count: pinsNeeded })}
+                        ? isFiltered
+                          ? merge(t.wordList.pinnedWordsDescFiltered, { count: pinCount, types: filterTypesLabel })
+                          : merge(t.wordList.pinnedWordsDesc, { count: pinCount })
+                        : isFiltered
+                          ? merge(t.wordList.pinnedWordsDisabledFiltered, { count: pinsNeeded, types: filterTypesLabel })
+                          : merge(t.wordList.pinnedWordsDisabled, { count: pinsNeeded })}
                     </span>
                   </div>
                 </button>

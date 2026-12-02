@@ -82,6 +82,8 @@ export const en = {
     pinnedWords: 'Pinned Words',
     pinnedWordsDesc: '{count} words pinned',
     pinnedWordsDisabled: 'Pin {count} words to unlock',
+    pinnedWordsDescFiltered: '{count} pinned words match the filter ({types})',
+    pinnedWordsDisabledFiltered: 'Pin {count} more words matching the filter ({types}) to unlock',
   },
 
   typeFilter: {

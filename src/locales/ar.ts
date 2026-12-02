@@ -84,6 +84,8 @@ export const ar: Locale = {
     pinnedWords: 'كلمات مثبتة',
     pinnedWordsDesc: '{count} كلمة مثبتة',
     pinnedWordsDisabled: 'ثبّت {count} كلمة لفتح هذا الاختبار',
+    pinnedWordsDescFiltered: '{count} كلمة مثبتة تطابق التصفية ({types})',
+    pinnedWordsDisabledFiltered: 'ثبّت {count} كلمة أخرى تطابق التصفية ({types}) لفتح هذا الاختبار',
   },
 
   typeFilter: {
