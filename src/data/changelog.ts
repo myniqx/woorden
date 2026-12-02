@@ -11,6 +11,13 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: '2026-12-02',
+    items: [
+      'Word type filter added to both translation quizzes: tap the filter button next to the quiz card to practice only nouns, verbs, adjectives, adverbs, or other word types',
+      'Each quiz keeps its own filter, and the Pinned Words quiz also follows it',
+    ],
+  },
+  {
     date: '2026-09-07',
     items: [
       'B2 word pack added (~1500 words) with full translations (TR, EN, AR, FR), word types, and verb forms',
