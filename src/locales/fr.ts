@@ -86,6 +86,15 @@ export const fr: Locale = {
     pinnedWordsDisabled: 'Épinglez {count} mots pour déverrouiller',
   },
 
+  typeFilter: {
+    title: 'Filtre par type de mot',
+    desc: 'Seuls les mots des types sélectionnés seront demandés. Ne rien sélectionner pour inclure tous les types.',
+    button: 'Filtrer par type de mot',
+    clear: 'Effacer',
+    tooFew: 'Au moins {count} mots sont nécessaires pour ce filtre',
+    groups: { noun: 'Noms', verb: 'Verbes', adj: 'Adjectifs', adv: 'Adverbes', other: 'Autres' },
+  },
+
   wordPool: {
     title: 'Groupe de mots',
     desc: '{count} mots sélectionnés',

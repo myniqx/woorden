@@ -2,6 +2,9 @@ import type { Word, Language } from './word';
 
 export type QuizType = 'nativeToDutch' | 'dutchToNative' | 'article' | 'nativeToDutch_write' | 'verbForms';
 
+// Word type groups used by the per-quiz type filter
+export type WordTypeGroup = 'noun' | 'verb' | 'adj' | 'adv' | 'other';
+
 // Quiz mode: normal uses all enabled words, pinned uses only pinned words
 export type QuizMode = 'normal' | 'pinned';
 

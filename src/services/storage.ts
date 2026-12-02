@@ -1,5 +1,6 @@
-import type { Language, WordStats, AllWordStats, WordProgress, AllWordProgress, SkillProgress, SkillType, HistoryEntry } from '../types';
+import type { Language, WordTypeGroup, WordStats, AllWordStats, WordProgress, AllWordProgress, SkillProgress, SkillType, HistoryEntry } from '../types';
 import { words, wordKey } from './words';
+import { canFilterQuizType, filterByTypeGroups } from './typeFilter';
 
 const STORAGE_KEY = 'woorden_app_data';
 const MAX_HISTORY_LENGTH = 20;
@@ -32,6 +33,9 @@ export type EnabledPacks = Record<string, Record<string, boolean> | boolean>;
 // Keys: 'dutchToNative', 'article'
 export type PinnedWords = Record<string, string[]>;
 
+// Word type filter per quiz type (empty array = no filter)
+export type TypeFilters = Record<string, WordTypeGroup[]>;
+
 interface AppData {
   language: Language;
   wordStats?: AllWordStats; // Old format (kept for backup after migration)
@@ -42,6 +46,7 @@ interface AppData {
   bestDaily: number;
   enabledPacks: EnabledPacks; // Hierarchical word pack config
   pinnedWords: PinnedWords; // Pinned words per quiz type
+  typeFilters: TypeFilters; // Word type filter per quiz type
   username: string;
   avatarIndex: number;
 }
@@ -55,6 +60,7 @@ const defaultData: AppData = {
   bestDaily: 0,
   enabledPacks: {},
   pinnedWords: {},
+  typeFilters: {},
   username: '',
   avatarIndex: 0,
 };
@@ -602,6 +608,7 @@ function mergeWordProgress(local: WordProgress, remote: WordProgress): WordProgr
 interface RemoteSyncData {
   wordProgress: AllWordProgress;
   pinnedWords: PinnedWords;
+  typeFilters?: TypeFilters;
   enabledPacks: EnabledPacks;
   streak: number;
   lastPracticeDate: string | null;
@@ -630,6 +637,7 @@ function mergeAppData(local: AppData, remote: RemoteSyncData): AppData {
     ...local,
     wordProgress: mergedWordProgress,
     pinnedWords: { ...remote.pinnedWords, ...local.pinnedWords },
+    typeFilters: { ...remote.typeFilters, ...local.typeFilters },
     enabledPacks: { ...remote.enabledPacks, ...local.enabledPacks },
     streak: Math.max(local.streak, remote.streak),
     bestDaily: Math.max(local.bestDaily, remote.bestDaily),
@@ -649,6 +657,7 @@ export function loadRemoteData(remoteData: object): void {
     ...appData,
     wordProgress: remote.wordProgress ?? {},
     pinnedWords: remote.pinnedWords ?? {},
+    typeFilters: remote.typeFilters ?? {},
     enabledPacks: remote.enabledPacks ?? {},
     streak: remote.streak ?? 0,
     lastPracticeDate: remote.lastPracticeDate ?? null,
@@ -662,6 +671,7 @@ export function getExportData(): object {
   return {
     wordProgress: appData.wordProgress,
     pinnedWords: appData.pinnedWords,
+    typeFilters: appData.typeFilters,
     enabledPacks: appData.enabledPacks,
     streak: appData.streak,
     lastPracticeDate: appData.lastPracticeDate,
@@ -790,10 +800,25 @@ export function getPinnedWords(quizType: string): string[] {
   return appData.pinnedWords[quizType] || [];
 }
 
+// Counts pinned words in the active pool, narrowed by the quiz's type filter
 export function getPinnedWordCount(quizType: string): number {
   const pinnedKeys = getPinnedWords(quizType);
   if (pinnedKeys.length === 0) return 0;
-  return words.filter(w => pinnedKeys.includes(wordKey(w))).length;
+  const pinned = words.filter(w => pinnedKeys.includes(wordKey(w)));
+  return filterByTypeGroups(pinned, getTypeFilter(quizType)).length;
+}
+
+// Type filter management
+export function getTypeFilter(quizType: string): WordTypeGroup[] {
+  if (!canFilterQuizType(quizType)) return [];
+  return appData.typeFilters?.[quizType] ?? [];
+}
+
+export function setTypeFilter(quizType: string, groups: WordTypeGroup[]): void {
+  if (!canFilterQuizType(quizType)) return;
+  // Keep an empty array (instead of deleting) so a cleared filter wins over remote on merge
+  appData.typeFilters = { ...appData.typeFilters, [quizType]: groups };
+  saveData(appData);
 }
 
 export function isPinned(quizType: string, wordNl: string): boolean {

@@ -1,10 +1,12 @@
 import { useState } from 'preact/hooks';
-import { Target, BookOpen, FileText, Layers, Pin, PenLine, GitBranch, MessageCircle, MessageCircleQuestion, FileEdit, Sparkles } from 'lucide-preact';
+import { Target, BookOpen, FileText, Layers, Pin, ListFilter, PenLine, GitBranch, MessageCircle, MessageCircleQuestion, FileEdit, Sparkles } from 'lucide-preact';
 import type { QuizType, QuizMode } from '../../types';
 import { useLanguage } from '../../hooks';
 import { getSelectedWordCount, getAvailableLevels, getChunkCount, getChunkWordCount, getLevelWordCount, isChunkEnabled } from '../../services/words';
-import { getPinnedWordCount, MIN_PINS_FOR_QUIZ, canPinInQuizType } from '../../services/storage';
+import { getPinnedWordCount, MIN_PINS_FOR_QUIZ, canPinInQuizType, getTypeFilter } from '../../services/storage';
+import { canFilterQuizType } from '../../services/typeFilter';
 import { WordPoolModal } from './WordPoolModal';
+import { TypeFilterModal } from './TypeFilterModal';
 import { SupportButton } from '../SupportButton';
 import { Badge } from '../commons';
 import { LanguageKeys } from '@/locales';
@@ -51,6 +53,7 @@ const quizDesc = (t: LanguageKeys, type: QuizType): string => ({
 export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA, onOpenWriting, hasNewChangelog }: MainMenuProps) {
   const { t, merge } = useLanguage();
   const [showWordPool, setShowWordPool] = useState(false);
+  const [filterQuizType, setFilterQuizType] = useState<QuizType | null>(null);
   const [, forceUpdate] = useState(0);
 
   const selectedCount = getSelectedWordCount();
@@ -64,6 +67,11 @@ export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA,
     }
     return { level, selected, total };
   });
+
+  const handleFilterSaved = () => {
+    setFilterQuizType(null);
+    forceUpdate(n => n + 1);
+  };
 
   const handleWordPoolClose = () => {
     setShowWordPool(false);
@@ -103,21 +111,49 @@ export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA,
           const canStartPinnedQuiz = pinCount >= MIN_PINS_FOR_QUIZ;
           const pinsNeeded = MIN_PINS_FOR_QUIZ - pinCount;
 
+          const canFilter = canFilterQuizType(type);
+          const filterCount = canFilter ? getTypeFilter(type).length : 0;
+          const isFiltered = filterCount > 0;
+
+          // Corner radii so main card, filter segment and pinned row read as one block
+          const mainRadius = [
+            'rounded-tl-xl',
+            canFilter ? 'rounded-tr-sm' : 'rounded-tr-xl',
+            canFilter || canHavePin ? 'rounded-br-sm' : 'rounded-br-xl',
+            canHavePin ? 'rounded-bl-sm' : 'rounded-bl-xl',
+          ].join(' ');
+          const filterRadius = `rounded-tl-sm rounded-bl-sm rounded-tr-xl ${canHavePin ? 'rounded-br-sm' : 'rounded-br-xl'}`;
+
           return (
             <div key={type} class="flex flex-col gap-1">
-              <button
-                class={`group flex items-center gap-6 p-6 bg-surface border border-border ${canHavePin ? 'rounded-[var(--radius-xl)_var(--radius-xl)_var(--radius-sm)_var(--radius-sm)]' : 'rounded-xl'} cursor-pointer text-left transition-all duration-(--transition-normal) hover:shadow-md hover:-translate-y-0.5 active:translate-y-0`}
-                style={{ '--card-color': color } as any}
-                onClick={() => onStartQuiz(type, 'normal')}
-              >
-                <div class="flex items-center justify-center w-14 h-14 rounded-lg bg-primary-light text-(--card-color,var(--color-primary)) shrink-0 transition-colors duration-(--transition-normal) group-hover:bg-(--card-color,var(--color-primary)) group-hover:text-white">
-                  <Icon size={32} />
-                </div>
-                <div class="flex-1 min-w-0">
-                  <h2 class="text-lg font-semibold text-text-primary mb-1">{quizTitle(t, type)}</h2>
-                  <p class="text-sm text-text-secondary leading-snug">{quizDesc(t, type)}</p>
-                </div>
-              </button>
+              <div class="flex gap-1">
+                <button
+                  class={`group flex-1 min-w-0 flex items-center gap-6 p-6 bg-surface border border-border ${mainRadius} cursor-pointer text-left transition-all duration-(--transition-normal) hover:shadow-md hover:-translate-y-0.5 active:translate-y-0`}
+                  style={{ '--card-color': color } as any}
+                  onClick={() => onStartQuiz(type, 'normal')}
+                >
+                  <div class="flex items-center justify-center w-14 h-14 rounded-lg bg-primary-light text-(--card-color,var(--color-primary)) shrink-0 transition-colors duration-(--transition-normal) group-hover:bg-(--card-color,var(--color-primary)) group-hover:text-white">
+                    <Icon size={32} />
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <h2 class="text-lg font-semibold text-text-primary mb-1">{quizTitle(t, type)}</h2>
+                    <p class="text-sm text-text-secondary leading-snug">{quizDesc(t, type)}</p>
+                  </div>
+                </button>
+
+                {canFilter && (
+                  <button
+                    class={`flex flex-col items-center justify-center gap-1 w-16 shrink-0 border ${filterRadius} cursor-pointer transition-all duration-(--transition-normal) ${isFiltered ? 'bg-(--card-color) border-(--card-color) text-white hover:brightness-110' : 'bg-surface border-border text-text-secondary hover:border-(--card-color) hover:text-(--card-color)'}`}
+                    style={{ '--card-color': color } as any}
+                    onClick={() => setFilterQuizType(type)}
+                    aria-label={t.typeFilter.button}
+                    title={t.typeFilter.button}
+                  >
+                    <ListFilter size={22} />
+                    {isFiltered && <span class="text-xs font-semibold leading-none">{filterCount}</span>}
+                  </button>
+                )}
+              </div>
 
               {canHavePin && (
                 <button
@@ -201,6 +237,15 @@ export function MainMenu({ onStartQuiz, onOpenChangelog, onOpenAIChat, onOpenQA,
         <span>Changelog</span>
         {hasNewChangelog && <Badge dot />}
       </button>
+
+      {filterQuizType && (
+        <TypeFilterModal
+          quizType={filterQuizType}
+          title={quizTitle(t, filterQuizType)}
+          onClose={() => setFilterQuizType(null)}
+          onSaved={handleFilterSaved}
+        />
+      )}
 
       {showWordPool && (
         <WordPoolModal onClose={handleWordPoolClose} />

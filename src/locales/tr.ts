@@ -86,6 +86,15 @@ export const tr: Locale = {
     pinnedWordsDisabled: 'Kilidini açmak için {count} kelime pinleyin',
   },
 
+  typeFilter: {
+    title: 'Kelime Türü Filtresi',
+    desc: 'Sadece seçili türlerdeki kelimeler sorulur. Hiçbirini seçmezsen tüm türler dahil olur.',
+    button: 'Kelime türüne göre filtrele',
+    clear: 'Temizle',
+    tooFew: 'Bu filtre için en az {count} kelime gerekli',
+    groups: { noun: 'İsimler', verb: 'Fiiller', adj: 'Sıfatlar', adv: 'Zarflar', other: 'Diğer' },
+  },
+
   wordPool: {
     title: 'Kelime Havuzu',
     desc: '{count} kelime seçili',

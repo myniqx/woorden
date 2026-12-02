@@ -86,6 +86,15 @@ export const ar: Locale = {
     pinnedWordsDisabled: 'ثبّت {count} كلمة لفتح هذا الاختبار',
   },
 
+  typeFilter: {
+    title: 'تصفية حسب نوع الكلمة',
+    desc: 'سيتم السؤال فقط عن كلمات الأنواع المحددة. لا تختر شيئًا لتضمين جميع الأنواع.',
+    button: 'تصفية حسب نوع الكلمة',
+    clear: 'مسح',
+    tooFew: 'يلزم {count} كلمات على الأقل لهذا التصفية',
+    groups: { noun: 'الأسماء', verb: 'الأفعال', adj: 'الصفات', adv: 'الظروف', other: 'أخرى' },
+  },
+
   wordPool: {
     title: 'مجموعة الكلمات',
     desc: '{count} كلمة مختارة',

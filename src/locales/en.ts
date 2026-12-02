@@ -84,6 +84,15 @@ export const en = {
     pinnedWordsDisabled: 'Pin {count} words to unlock',
   },
 
+  typeFilter: {
+    title: 'Word Type Filter',
+    desc: 'Only words of the selected types will be asked. Select none to include all types.',
+    button: 'Filter by word type',
+    clear: 'Clear',
+    tooFew: 'At least {count} words are needed for this filter',
+    groups: { noun: 'Nouns', verb: 'Verbs', adj: 'Adjectives', adv: 'Adverbs', other: 'Other' },
+  },
+
   wordPool: {
     title: 'Word Pool',
     desc: '{count} words selected',

@@ -1,6 +1,7 @@
 import type { Word, Language, SkillType, QuizMode } from '../types';
 import { words, wordsWithArticles, getLevelWords, getWordLevel, wordKey } from './words';
-import { getSkillProgress, getWordProgress, getOverallStats, getSkillStats, getSkillForQuizType, getPinnedWords } from './storage';
+import { getSkillProgress, getWordProgress, getOverallStats, getSkillStats, getSkillForQuizType, getPinnedWords, getTypeFilter } from './storage';
+import { filterByTypeGroups } from './typeFilter';
 
 const RECENT_THRESHOLD_MS = 60 * 1000; // 1 minute
 
@@ -68,6 +69,11 @@ export function selectWord(quizType: string = 'translation', mode: QuizMode = 'n
     const pinnedKeys = getPinnedWords(quizType);
     pool = pool.filter(w => pinnedKeys.includes(wordKey(w)));
   }
+
+  // Narrow by the quiz's word type filter; fall back to the unfiltered pool if it empties it
+  // (e.g. word packs changed after the filter was saved)
+  const typeFiltered = filterByTypeGroups(pool, getTypeFilter(quizType));
+  if (typeFiltered.length > 0) pool = typeFiltered;
 
   const scores = pool.map(word => buildWordScore(word, skill));
 
